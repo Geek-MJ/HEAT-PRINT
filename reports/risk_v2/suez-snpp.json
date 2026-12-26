@@ -1,0 +1,33 @@
+{
+  "name": "suez",
+  "pixels": 1133,
+  "days": 823,
+  "files": 25,
+  "sources": {
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-01_5d.csv": "cda0f060dfabf7baf6b379afd9ddc3bd5035730540b3868fb241ec9770554b47",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-06_5d.csv": "090faaca5eaac4cc54cc48dd1c7444cb39278fa97b0bf73d97335f3a83baa97e",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-11_5d.csv": "b1339af593fb46435f0d91bb6e41632c979ebaaf15c726df90a073921b7e36af",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-16_5d.csv": "a0557efe7044a1c66552cb8952a3e52b866f1cad22c517f288cce326de9fe5b4",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-21_5d.csv": "9d7148f34e791a41342be0bf76376e953960e8db5afc9a3cdd66a56678cb641a",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-26_5d.csv": "2ac2c249c532467ee7f9fd61f44c4c672b8e34a83f3caf70f3ce79df2f326150",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-31_5d.csv": "26ba976d63150fb54411f378e2b012f5774b4f4fe8d2b0fa6decf6df200dbf9c",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-05_5d.csv": "9967d52e8454937592d6772aee6598ba4c68fb0ac7025ba5d35b924c99c947c5",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-10_5d.csv": "415b8592f308acfcadd36871457db14c2444709da5b4dba7142eba7228152d03",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-15_5d.csv": "49d02ddb34df4d0dd75b765111272cd7ff2eb4c02074709433f059edda302a7e",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-20_5d.csv": "cf41de026ec5cbaae84f926465b3abab2256b7384146a80d0ba99a21cf0ebfb5",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-25_5d.csv": "a9d95758709c423c2ab7e1e67e397f0f40f43172894b92d0c2c983dfe2f09da4",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-30_5d.csv": "c5e725d812c52b7c84c4e422275ea65d5fd61029c81d69eae849fb75bf3b6875",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-04_5d.csv": "28d3c43c62de850f8bdfaab75c1a74cffef9d576ca72122536bf290b74bbd38e",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-09_5d.csv": "e8cddeacc6b5c73b180f9d33d92f9806ad13b194db35b6227c61ab30c0ebdf15",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-14_5d.csv": "71a4b04ecbc274e4dc2e4336faa3ba5c0ddefc957325a9ec0916f4bea3a337bb",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-19_5d.csv": "705017c7885714d5139d055b2a0087ca3ddce3d16bba62c29244942becf761ae",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-24_5d.csv": "53e3643e59c708418fb757a42b769671afebfe36dce369728602c9f4cec32046",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-01_5d.csv": "5c366132af33a55ac1f9661ce2eae979fdf6d3fbfbf75ca271557ca6f8b396fb",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-06_5d.csv": "85ce8ddd8d36b318989ea18b18c04a068614f38146a2bedc147aff589e102e74",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-11_5d.csv": "1eb930b96ec1be23b77db8c2eb4219633ff0c05de3a71d8b8b24d6917c5ad3af",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-16_5d.csv": "0a91ce804e5f7c8d714592668f1f61587625485e53670fd3110d521369bd461c",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-21_5d.csv": "e6355671ebd0f76d884162258420ad7e2780336ebff0b33e1077fc2b586cf30b",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-26_5d.csv": "284ea5421428c988dc3c29ab19356a89254aa6ce3b264178c239de9831e24ed0",
+    "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-31_1d.csv": "001c2cd17b541e926acd5e5a82da84e01740c0a3bc21fbf6392c614cbdd80db0"
+  }
+}

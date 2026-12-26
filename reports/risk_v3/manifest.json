@@ -1,0 +1,1810 @@
+{
+  "checked_at": "2026-12-24T22:44:35.703242+00:00",
+  "expected": 450,
+  "processed": 450,
+  "failures": [],
+  "files": [
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-06-01_5d.csv",
+      "sha256": "081e87751e381198a50f3e00fa8c1d59403cac4a07b7c96614b43cb292c2896d"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-06-01_5d.csv",
+      "sha256": "2abbac3126124503c4019c7af984e37ff2c548521e269b30dcc3bfa7a583ff4c"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "9c9ab453ef40afb867dfae1e889b80bfc02ac3bd0521d09beed22abfd0c7a638"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-06-06_5d.csv",
+      "sha256": "8bc5a67c452fbba528bcf0410d64c42a5255ce5976863cb76e661871d51be791"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-06-06_5d.csv",
+      "sha256": "8e4ba473c9b035305f597adff7aa3288494d12612474e6b9522d10b8d3a1e531"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "549ff1c8190cd463181091d885555eb27e932ea4d40efbbe1af2300001c553e1"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-06-11_5d.csv",
+      "sha256": "6fae4bf3d2635065f9e5d24e95fceccab19ebd3fbde940be9c4ae6b4ae5155d8"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-06-11_5d.csv",
+      "sha256": "6df6214e32402bcb02bcacefa21ce9d786d82a70873772534237a0e6baa6ab29"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "95168fb0cef5e3ac3da4c6032a39c59bf590c1002818aefc1b900e3a5062d376"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-06-16_5d.csv",
+      "sha256": "5c05e770d5810906d5ddc874d6ca1500fa2570e8b6cc660148414fd85977ff7e"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-06-16_5d.csv",
+      "sha256": "51cdc5de3d5c07119e0eadcf90e6027baa7a1208ae5734caaa7ceba03bd374af"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "20bf6b9a37b33fbd7b593b7e2e188b75c2318bb3389312deababb00d8475d900"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-06-21_5d.csv",
+      "sha256": "5a233d8bd2fd7e4d45746120545b1c297c8fcf992f1c86b05e930ae2bdd0627a"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-06-21_5d.csv",
+      "sha256": "295d6f99e94d54ffd27a4ccedca37bc6bfdd47055458ff7632d8dae2ef25bbfa"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "ca6dabbe7238110d5e703c23881859273c7e016a14a2686f4b8348ce06de50bc"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-06-26_5d.csv",
+      "sha256": "8945ce13d1915161c0ed90f99f445a44256a9778f895346ffce89e76c9ad4e66"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-06-26_5d.csv",
+      "sha256": "7725593ca772532b7d17eb43c0ed6c679719774ea1b6ee81f1af7ef94d34c920"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "b7c19e8a9f5d0fe4aa087f6963588ba64880d1cd7698611e939028f8db8f2416"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-07-01_5d.csv",
+      "sha256": "a4d3a41be9aea040063bc6a812d004b0a633a5148f06b1a92f5f9d68084fd6d1"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-07-01_5d.csv",
+      "sha256": "b8b1ddb6f39af61d05364e99b5ec6961ff64801d99e003dab9f8004ea2acbd2b"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "1eb462da5c01d186d60a2b3451e2b9beb746f6c9b64fe0d1b159fa848908faa6"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-07-06_5d.csv",
+      "sha256": "2eaa4f3cee024614563415646409a5d7276f3d6fe491359d362c4a2358428e4d"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-07-06_5d.csv",
+      "sha256": "a66e4bfb2f2dd47f275ae414cc1439d55d522bd8f19919654b9284a6d19341d1"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "406768991b1207c6b9f726939e02c83fb44a8003b055e9a307f0d5498d07dea8"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-07-11_5d.csv",
+      "sha256": "ee631306cf32aace9bec1e802c220777f4738aed36ab89511f44030cb066f48f"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-07-11_5d.csv",
+      "sha256": "23883308e556c9372f42f60e326a2d516c5be20eb5bd2d978586dc896ad00593"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-07-16_5d.csv",
+      "sha256": "d8ba18d470abd223baacf3e5fd7c8dc46d4a144399bb9832b199f29057780e42"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-07-16_5d.csv",
+      "sha256": "7b34d53ba5430a7f0c58dcf11142a656f3a5be48782eb23513ac0ebf498fb55b"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "80bc5f12a460936fbbcc18a411710721d771d846a03856b12de3c318113d6aef"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-07-21_5d.csv",
+      "sha256": "e18508952fe998795142e132f85f51695a165fef581366f1813ae32973ee2de1"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-07-21_5d.csv",
+      "sha256": "f7853be5b921cbde153e0573b974eaa53ec8b45d6370195e6567cbd8aaf5a092"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "1e896c57efdf4cb290c47fb570a9fa628ba9d789667332515ac59796fac36c79"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-07-26_5d.csv",
+      "sha256": "95720fdb4d38900fff5acf4951af47c5fa64a66975031d4f64970b7e13b311be"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-07-26_5d.csv",
+      "sha256": "5639ac902e0c6cb86b4009c070d1cd58028ab981d60990f3cc6a775394565681"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "95510980719156c248bf67fac0788bed865dc80220bd8420e307ab9a0da9842c"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-07-31_5d.csv",
+      "sha256": "032b294885a41b853b67c6d5d74d1cc138e214b00ae17e8c2f6ee2986d0f2974"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-07-31_5d.csv",
+      "sha256": "3973435d267bdf237c4a0b7d08f62209f359a14230d67989a88d8b5034e40492"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "07bc5deadc89d67cd164251b23c064afd8bd43f942daac4116d2a5e47cd602de"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-08-05_5d.csv",
+      "sha256": "189690771538e8f5c9b321bd18b0eee0e5b2369045149060babebe7edce85170"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-08-05_5d.csv",
+      "sha256": "3695dfa43c37649e3506798bb75840053dc6d02fde413276ad12ebf3245b5103"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "0a13cf367c227c42b139cdde438459f19096457f7b45a023d4504690244a7785"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-08-10_5d.csv",
+      "sha256": "508ff125c1c788dc26878f39477a419694e24db6e0ab18aef3ad8fd31873fac6"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-08-10_5d.csv",
+      "sha256": "d5336a9d69439173b74193d401b07f1bb5ceee75a121ca092413f6d1d35ba613"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "1a88aa7aebe7dfe2733cfe7f074046a1a9b3b42e5f837d51cd5691a23cfa793c"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-08-15_5d.csv",
+      "sha256": "71388641551ea3e3c762f611d860faf6af8bbb155e5d019642d736c51eaa0052"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-08-15_5d.csv",
+      "sha256": "6b084cf3fcf43f404898897a6169974bd3a138da1b03edf3f95db1bda3b0572f"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "091cecf633dd9a5d5f0bc0f2b8b30e9628d4bbf2a20990c7224a75acd6f2d0ad"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-08-20_5d.csv",
+      "sha256": "88cb28942f2507b3c262957f71e6932e19a920795295f59cfcea90060a0a4cc0"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-08-20_5d.csv",
+      "sha256": "7a4ea79995f907eebb10938b5c44c11a9a7a7b8d4edac5b03f2c6dd5880083a2"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "21dd9f712c24bda5e919fa4ad01991d33f46f0fccb78a1f4f024c3fa0f08e3c9"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-08-25_5d.csv",
+      "sha256": "2a789250c9a6b00b128676b3dfa947bc2060a5406a91e4f471e5e7d51977f4ba"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-08-25_5d.csv",
+      "sha256": "0bf4987abb965f7c6395255a05d628ac4984e9aa3360a4181f434cfbe6c4597a"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "7162b82bf221dad3bc10541be3c0bb34b74b5aea05e992e9d596bedddac6694f"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-08-30_5d.csv",
+      "sha256": "8a61e8cd3a11c5174e8fbaa53439c04f5d6dd1b65b5e80a4bade7c56a46859ac"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-08-30_5d.csv",
+      "sha256": "0c55f2461dd37e234b72fba23791ce823b51d76a18872f8928026bfaa80a74c0"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "a6bb4b38c2e3d17a6835cb52d05f7ce7d3132b061cb4ed4f30ed0e77783f6642"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-09-04_5d.csv",
+      "sha256": "cd18b7b675a29450ca02740f4c294dd2675c54b8cbc4dd6b56da9306a8126d11"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-09-04_5d.csv",
+      "sha256": "3a85432d095680946e7f650ddefcffba9cd514d03fa765475e73f7d0d31d9792"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "e377c3dd58d1b333deded2f36f2ffacc2c37b0cf4237da75af224884a987a7a5"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-09-09_5d.csv",
+      "sha256": "129ea8a505076521c8fa98f63b2001f5e0b2e4e0e4dca7167d55fe401d20e759"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-09-09_5d.csv",
+      "sha256": "9e355626441781e5517c5eefde6db0f7b519119d9f6b1cde72c90dabc537b6f2"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "2ba91fef11c6a16077af7b4568bfd316ca39d3b9392623310149098e073261e2"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-09-14_5d.csv",
+      "sha256": "72a4d343a04ee616af13161995f28c881aa7f92b0de6fe0db53baf22944bb6f4"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-09-14_5d.csv",
+      "sha256": "8ca1755a8d23dacbd819b1316b932e0bf9281469c032b8c4ec4eaa0e1d3ede6e"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "8eb3fb6719acae03fedee90fa391305e444c2cc6fb57533bcded667791753c6b"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-09-19_5d.csv",
+      "sha256": "f15974d6be5446697fd290d82adf4bb506950576a6494074140e09a65df3fa84"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-09-19_5d.csv",
+      "sha256": "0794c5392831309f357722b699bb4dcd4e526e96fce498f670e0a2518ec710aa"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "d06160013d8a39982852a71df90a1e6897a983c166dc2cabb86ed33e856c36d2"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-09-24_5d.csv",
+      "sha256": "83bf1d069ef4ef31e5f4994e6cb4c8028a9808262e8ef78aa67d0fe286c2af31"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-09-24_5d.csv",
+      "sha256": "9a0125c56112874f1797e243a441c5746c9e462267513691a3461cad9f4bdae5"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "d87dd916c438b0cd685bb7fcd5afffe05bd4251393611cf2ccc8333598c3c3f3"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA20_SP_2026-09-29_2d.csv",
+      "sha256": "b5190fbf845caa00aebc3e34d1197b59780125d178cf9dc34c678210d034f2c8"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_NOAA21_SP_2026-09-29_2d.csv",
+      "sha256": "2862b6d8d7e886acecf402608627557d663bc249d6ae4ae848fd106f42432fea"
+    },
+    {
+      "path": "data/raw/risk_v3/mexico_central/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "386b6c5c1424d6c13cc318b52fb4a3b32d4a9aa8dd79697b722357aa202e40f8"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-06-01_5d.csv",
+      "sha256": "9aca9353cc911b3b68d97959e8dc1248adcab24428720fd240c38372e9dc3573"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-06-01_5d.csv",
+      "sha256": "2bd040d0743822817ca394804c134a0e42cdb0e7b6d5f976989c6aed3fe87f52"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "d2c826d195086c44d4bf768232212bca8a28121b761f0ff0e06eb84d13fd6d8f"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-06-06_5d.csv",
+      "sha256": "45ecf9980b6fb0470d818386f8f060194782da8beb3763daa0c1da33502df7ce"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-06-06_5d.csv",
+      "sha256": "3c91dfbbad1ba676809716e6c04d755689dbd1df48a964af3254211871f980da"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "53929beda3e271a03920d7578597607409f07af54f5b9664e7222a2224771f0b"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-06-11_5d.csv",
+      "sha256": "dc033bd0a8b7f01cde91ae21160f2ef2e2dfbe78179e3206c17fa8550a3874a6"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-06-11_5d.csv",
+      "sha256": "d1aab5db9a5aded4bb98aa663ef9072a695f3667d712890415cc8faef77ad037"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "010fdf4198d82639f96637f1518b8976f676d888cac1627c41eb9b14f8a44e10"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-06-16_5d.csv",
+      "sha256": "07f76813d1a134c9afd03bf169eed9b477694f6957e023e7b5c8412414bf300b"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-06-16_5d.csv",
+      "sha256": "8a3fd603ea5981ad10eeea91cd6eae437c97bfd8c117f77e1a9a03868721f318"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "6f991eb7b10abe783e94a707da0face21620ca6aeef6713187f5c71df58c2d7a"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-06-21_5d.csv",
+      "sha256": "0c47b9e291ae3acdcd9330cdf53e472d2dfa59d5c6c15e5a853ea0d9bdc906e3"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-06-21_5d.csv",
+      "sha256": "2a990eaf87232b2bee720dce92672fd9d98bcfb42966d60963ed0d1e3f202ba6"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "8d93b24543ffb95abc27335221959e162648635b7cfe2f70b60c4760af989455"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-06-26_5d.csv",
+      "sha256": "3912753d254747b27fd9f03b5a67061a6420e6940b339ad79d056a3189f15531"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-06-26_5d.csv",
+      "sha256": "5a484bb9dbe8438f6243c5225d028b3a56a7cc2f7503358108a27dd7bbc26d08"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "c8a1f680636c1fdf73273c711fb348d5d402d3db1b839e98f7d3cfedd3334e3e"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-07-01_5d.csv",
+      "sha256": "64510a5177eab89908767cbc91e1f7b2875cfeb27e35ef9534d1f9e6c45bef89"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-07-01_5d.csv",
+      "sha256": "c4c0c659baaa91660a185cb2f31a8ad4a904e2489c7346a2f0b6df230693d391"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "91c60d1cbdf9d7b14b5c0f3b1e69a614767fbccf0e9c285b21f07cd1aa04c0b5"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-07-06_5d.csv",
+      "sha256": "fda3bc11129fcf0c9cebde11f134685ca69e2756c9cc043ab46c6c5a813d015f"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-07-06_5d.csv",
+      "sha256": "22a7adbbc5b53003c99cb937f81b28ba59d38d6f2e200ac61ac74ca417b2e0b4"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "74706da8d2a448307caa9e85a3247885a71f1dba800078796045d966bd8e9068"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-07-11_5d.csv",
+      "sha256": "5057703a3b7324f284b1f1fc9ac470171c4347e721f1ea253d8fd4af7dc73b59"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-07-11_5d.csv",
+      "sha256": "05c0b7d8487027c15b95fa6bc1829f12cd4e797def64c9ceaf3aec66e2898ef4"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-07-16_5d.csv",
+      "sha256": "ca6291f1c1703dcaea2eb2d222ae10aeeda18e52eb7a21d6b426019bbdf41026"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-07-16_5d.csv",
+      "sha256": "7d603298bdb4df60e3d4cca97d8f6bb0325861f7be1a9a6bf99fce111dd94fb1"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "cc2d8d232c625a7961dffdc07acb549aebd72c071d36eea2838e2b1c3bd22a1f"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-07-21_5d.csv",
+      "sha256": "0dd2e6de84928ad5f798f22b2aab30fdaf7c11bbb75ecbd19f13129d8727eb01"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-07-21_5d.csv",
+      "sha256": "af5ee95d264f911c82d7485d40105de44f98494143da0058f8899ba5a87865ea"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "8e78bb1f8e260a96c190fbe9d4eaeebc4c295edfa2a61eefea313ce961cdb549"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-07-26_5d.csv",
+      "sha256": "6d6b7d299c3a7a5bac8d216e58f7857578c3965554171ba3f540d3f1e9391e85"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-07-26_5d.csv",
+      "sha256": "a9617960cec2d9a424c90842c1fe0aa54429ff94e5048bccf720df22a0863ec5"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "28435cf767fa8271517dedfa1e675b1ec1976103219c869f4e63455ec6a29234"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-07-31_5d.csv",
+      "sha256": "952bde62c4a5c70e0bde6fa6fc7843647d48b3b0bd7e33d17d5b7f20b50311d6"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-07-31_5d.csv",
+      "sha256": "c80dcfd7d1d2b90b09409ff227ec1a0f95c945347603bb59eeaf2f9314bdd56e"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "addb58463bd832011e0f4515cd1e419f9d2caee48c4ddc1ab1e6832eaf04e23d"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-08-05_5d.csv",
+      "sha256": "6634275af35e831ae74e7237e96521874f740e5be9004ed9dbd5d9cdf0824cfa"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-08-05_5d.csv",
+      "sha256": "69782ea738c3172180b5904098a4600f4a82140d8787aa6ad27a1c3756b38c1b"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "b38dd8200470834f89d7e12bd59a21edf2949581d0c812e3ec63682de8ef9a1c"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-08-10_5d.csv",
+      "sha256": "df0d54211719bceb1809176e93f544d3fa67bce70538018315526784b9136bdd"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-08-10_5d.csv",
+      "sha256": "ed3cf7976ac67765fbf6adc7c0e7025b4b5575c444d3ab571f50559b6740e69e"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-08-15_5d.csv",
+      "sha256": "f115598dc736ced6536f990f7e53930cb47ff6900c6c3e8d1341f5af5f93ace8"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-08-15_5d.csv",
+      "sha256": "ab2e10ddf5a5e0ddba0cf55f16093f4f798e87b8775885da6fa4d56e4e19d983"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "0727449710343711720df553bc9e86bb765b77d33a6130d119f0cef36ffad6e5"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-08-20_5d.csv",
+      "sha256": "62f256d4dd2be909525a7ad09b9dd4824f39d788961f9d214b39f55ff56bfe9b"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-08-20_5d.csv",
+      "sha256": "1b2fea757476565cf5dc16376f480e2b9ffc4d7d3581a792cf76f612e7783327"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "35b85efd9c9e62dfe6e04a2d0d33255318c8631b939039e84d43cd5b78d4ca9d"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-08-25_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-08-25_5d.csv",
+      "sha256": "ed8031c6ac7a50935c0668ae457d9ea7af3e4224da632e1dfe3001ec5cdabf26"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "d540cd504dc941bda2db618d0a27a4f5b048e16cbd9e6c9c9a07e10fb8ef5103"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-08-30_5d.csv",
+      "sha256": "f222c86b4118164e0881d72f2dd3624f783af6f8c21592d7b7bc5da151a92aee"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-08-30_5d.csv",
+      "sha256": "7b7f201da199fd87c25ce3fd7bb78173f9ecd7e650bfefbfee58b22a2a808751"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "ae54a4924457daf8fa9d2f5ea1d1f3576dfbc55a908e0afa2945df9e2f1e0549"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-09-04_5d.csv",
+      "sha256": "22191c28e7a4db987f1bff838cfba49c78d19d111d13d03974aea5566b2e141b"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-09-04_5d.csv",
+      "sha256": "aa80efac698c56dda064916cf31ac26a997df4f8b20b4c05bdbd1759f5645008"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "340014fcb47d5964efdba1cc7e4148f62e4fcd6ad7004c29ded010c857a3a70c"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-09-09_5d.csv",
+      "sha256": "6fc09cc414771793dd9ad99b0c144164385b08e440626516eb23437af59b9bd4"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-09-09_5d.csv",
+      "sha256": "8160786676c28b29fa05c0ffd4fa612c16f17fbfe08d2f9f07482f75bf542dda"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "3f213f0e16f0ab6bcc2440c1bdf5fa9f51032b0401b4d44c1a19cf90585d5b37"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-09-14_5d.csv",
+      "sha256": "6630233208d4522a12be8e2aa5546c40ef91c8c6ac02767a426bccf32fdbe0e7"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-09-14_5d.csv",
+      "sha256": "056197b5f843f1e80eaa69823c2dd3a3e5d64eb335a82c3015f1fd1f99d5302f"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "5e0c3fac24cda24cbe10703817fcc320ef56eec6cc287d6257261261a250d6f1"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-09-19_5d.csv",
+      "sha256": "6e4bbce5cebd4eb6075bb973aa3af9145557b15e91a99a1f0bd506cad23b2fa1"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-09-19_5d.csv",
+      "sha256": "f8f90a6c695f763182d6f60a92398cc6b78446464617d2ca231d913b65e95324"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-09-24_5d.csv",
+      "sha256": "0f730acfc536da846d3a3e09807c2bdb93d91eedc8d7fad31d1dcbc9e7628aff"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-09-24_5d.csv",
+      "sha256": "be8ba7366c88e1e1d306425f211a471669e7e65064ff23afcb98e812c7a780b7"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "ba359443d5a6f01f316422f9c80fa048d5fe0cbe0edc0afc21ffcc2e107f0837"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA20_SP_2026-09-29_2d.csv",
+      "sha256": "410ffba8aa8cfceeffc83dd4df86796669b5e554ee012c2b29f3ba46fb552f29"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_NOAA21_SP_2026-09-29_2d.csv",
+      "sha256": "210a86d8348784157d6885be0489495c6197b358c99637b530d9411da7de6cc7"
+    },
+    {
+      "path": "data/raw/risk_v3/brazil_offshore/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "b60a4011516205a033cf96415fff1ce72d4d1c934fc291e187be03d1c0d7005e"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-06-01_5d.csv",
+      "sha256": "b021a8fb21dd28bfc83ce4a7c8325d20fe54171e93b448a2c95894acf93f9505"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-06-01_5d.csv",
+      "sha256": "b4cb4d584b1d11e133a85d7acc0fb6f3817cc82b6fd173356346ada41378f339"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "9b5f2d8107879d5e14cc64da64d7f0ec5f1892ca02bca93755146276e6c28a39"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-06-06_5d.csv",
+      "sha256": "b019594267ea2703b412e83b163bff003360e542d36d960e8af2f77a096359d2"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-06-06_5d.csv",
+      "sha256": "e44efeecf512ed2097d2041a0b3a15f882d7abf91403f364145a080eef271db4"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "fcd1913ab48915b616b5be001af3c495b58516c6ccacd363e2eddddfe341191c"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-06-11_5d.csv",
+      "sha256": "e5adc89a56e9c8b1923df051af9420989b040bb8d5b0451e5999cfeaf3ff7af4"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-06-11_5d.csv",
+      "sha256": "fb91e327bb1aac71b1468b4a6387990abaf0ee3297c23cde147258f916dacc58"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "05feea7c92935b6bf7d1c853974ab87f3d3f5dc67ac843e0854505115e55ccff"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-06-16_5d.csv",
+      "sha256": "46bc662c6043fe8c8acb2387f9a07d42d7520c88dfd9452ac09db9ebf3058499"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-06-16_5d.csv",
+      "sha256": "6c40af109b3cfb0725345b4fd09d1a464ab518974480d48d3cb3daf336c3403a"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "73035c6db6070fe7122582a5e8360dde37411f0d33260c15c1603e0cbd1477b4"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-06-21_5d.csv",
+      "sha256": "4fad215debe37ff1f6e4d0946de426cd3fcd0157f8bb8793b042a6730b8b36d0"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-06-21_5d.csv",
+      "sha256": "845acc1cbc33aecaa42db65b8597d673dc569369f3172df28cad1eb10a7dd4f0"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "2107acdd317f94cb577b6b55e19a63a509274e8ac9ae10c5c7c9f59e312cfb03"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-06-26_5d.csv",
+      "sha256": "aa6c1ec26013591754427b64caad1ceeb297b979aebd362644a4a6a8ea1746d9"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-06-26_5d.csv",
+      "sha256": "20a86351c47df2321756984c1be0c268f3f034b60c087b5949800ba47c2ad534"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "f2be3dadb55ae7af03307264e150a12898ef55997808e053f20ea953219fc6e1"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-07-01_5d.csv",
+      "sha256": "0cb126f44a3f297ab01f5239fb5682ba82e596db3f86e9bfd559a6f719c543d5"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-07-01_5d.csv",
+      "sha256": "3ff24297c23addd87a5394e656a0e8224b5975fc21843f3bb3ab3990d23ed723"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "aab8d506fa5ca07825d8d8c4f43c1d474646d17ba9923c3eefd8fd2fbb00dd85"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-07-06_5d.csv",
+      "sha256": "362e29e4fc5ccb2fe9f3ffbe88b29520ea356f7cd3311fcbe8d5c093d4d90d43"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-07-06_5d.csv",
+      "sha256": "4fcaa0ff2a310886246a617ea1de700872e4936ca51a88699007e94a062d42a7"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "cde20a72e557ec0d5faa32dd44993c06fb411f1b22bcc9fbae48a749686272a2"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-07-11_5d.csv",
+      "sha256": "4ecb7e38dc52412961b3f545e1b672afbf139665539c6c84052b768f6786d9c3"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-07-11_5d.csv",
+      "sha256": "954d856d6794e58df9b6b9522a3e4f9267e63c4c908ae2e2b06cb1fbd8dacd79"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-07-16_5d.csv",
+      "sha256": "af2fd2b77ce4b05929de1c3195fef8fbbd1d43c6ef58229bb975209182cf6f78"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-07-16_5d.csv",
+      "sha256": "0ba98dd388bf38147a66b4f0d1f30f07b94ba844bf1b71f185f8bf2ecb83e7ca"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "0617d38152a484ceaf6e67c72df5b117f8d84c8254a11a6d682462801a68e358"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-07-21_5d.csv",
+      "sha256": "0928d013e072b77a916de056fb844318a635d229b5a7e652bc43216d5b9b6890"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-07-21_5d.csv",
+      "sha256": "466a1f10af0d5674f2e80180c68aebc8283f80c321567b2f2798b0a8d5705b30"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "b1be15ed0183651698bd351e0508aa247458e134fa1acdf5a259a2c62c160b64"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-07-26_5d.csv",
+      "sha256": "73f757eaf61766c5fcaf9ccb877d72a762979db484d004128bf381e13600da7f"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-07-26_5d.csv",
+      "sha256": "88882ad62373500e870836a938adab6ef49eb809f9564d9e1b9288dfe747dc32"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "0f710648cc4c29777d4393e769c35aa4e5fe88857e532947658204a37d7d045f"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-07-31_5d.csv",
+      "sha256": "6dbcc83ce55fa8224c8426b76f3bbab37f187fda0090354bfda353cb938585a1"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-07-31_5d.csv",
+      "sha256": "e7a311a1752ade9352b56623e1c1b27a19fe09f5740bd3c4db78bd3ffb8c3b74"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "ce53cc0dcdf67dc6bf045557fef5cc1b6e63e3d70fdd0ec1fb32b0f29dc419a4"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-08-05_5d.csv",
+      "sha256": "d48a41ffc147cd5b61c9752b669635918b2bd9c612c1da80b66a703c30a94467"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-08-05_5d.csv",
+      "sha256": "eee8d86ed5be083bad9c3fd014d9d371983447d7fd01de117e4ba64fcea9184a"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "df0a4772d3f9dfd18fe011e0b2fbb863ec1f411ebb04d6ade108cd7a69f8782a"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-08-10_5d.csv",
+      "sha256": "c28ef9e718d020f1eed213ead237df944e6295bc097a9e9764e069776872341b"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-08-10_5d.csv",
+      "sha256": "9054fb9ad72d10ae8abc7a1e643a6ad368d34ec06614577aa609f3aa8895943c"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "85ebfa2f5556aa03054cba1fc3f168e67ffc4982f4798cd58fb9b69391674b4a"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-08-15_5d.csv",
+      "sha256": "f966f747a55f5f7ecb16ef87dc4edfd7dbdffc00a2b563d30703419174b57119"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-08-15_5d.csv",
+      "sha256": "7437c48af529c04389ad503fa32847d3b6d0d4efa9db2c8d7c608b70dcc39daa"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "2658dc9f03304f31549edf31aa18b73bccdb190cdb51de628131ce5eb9e07ae1"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-08-20_5d.csv",
+      "sha256": "a33a2d8cb6ef9d933f4552c7e66afdc710888ade738be80c54def672dcbdc703"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-08-20_5d.csv",
+      "sha256": "9dd8a66406f6e0cdacf075078d4eeee5ec7abaadf875d569278ab3301b1560b7"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "218c0bfd1e17012fed3d4e9ec759d71b76e447e635a6e01d497b98faba08698e"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-08-25_5d.csv",
+      "sha256": "7f6adf84a0f8829819f0e9faece1e8be5d4548792e85c81616f91f7b01acabd5"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-08-25_5d.csv",
+      "sha256": "18bceb5c2604aff1b50e7b65cc56c46c986b95d81b6bb0a9bc38dd9b1a198f12"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "dd62795dec03a0a7932c70f3372c1fdf77dbaac290873ad64c551266b99600fd"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-08-30_5d.csv",
+      "sha256": "6e56de79168d3b058c1ca51eeb12bcb27c18ed6d01d7b5b711f98d1464dffe0a"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-08-30_5d.csv",
+      "sha256": "b44928ccc312386737bea801fd595d716f942bef293d76650c9b722ae5b5831d"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "0b7488a70f4763322dbf3eb779b8c2ab91d0e8b9acf55fb0a61d61e473031493"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-09-04_5d.csv",
+      "sha256": "c3949e26a19e490578ce4babf7f37c5baa6fee9d82c5cdb595a7b406dbe4badc"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-09-04_5d.csv",
+      "sha256": "86af60529377998be1edfd8b51056f26d51ef03daf8256cfe4f000d3eafa68ed"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "d647676f34aa7939c05d5412f0a7bb801d86d2d54525d8d8df7dc48f38d012d8"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-09-09_5d.csv",
+      "sha256": "59e13232eb3f2f2e54eaaca87a2c7553d8503be7373c754b4587a6fbe5ec2f5b"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-09-09_5d.csv",
+      "sha256": "db40cc02deb5df2b99ea0ab3343b8f24453662953289fedf4380cd30c4fb98c1"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "127f91bb96a306ee30676e1970c43a2a2ca61e2c27c80945e78e726f68e7614c"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-09-14_5d.csv",
+      "sha256": "4321e1aacee87ae1abb4779208e7e5a6d66c08d1bb9f8d3eb46241e5b81ad382"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-09-14_5d.csv",
+      "sha256": "ebcba87931a76f2546c14d26c166c53879bccec4472687266837a92f208fc98e"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "fead2e546bc13f082dcaf6f6840150ea816a75dd2df709fe67599c8d35ea31dd"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-09-19_5d.csv",
+      "sha256": "fd7b8d32b74a49c47d789e2fd7a6aaed5c12080873cb8a31a8725a85d5bdffb6"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-09-19_5d.csv",
+      "sha256": "3758933377b092440313aa15ac5c1966ba6a05b444084908329531aeb300af69"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "911b884df03388965f59ed42d402a7885c21b4d20ab07e0619977df226e5e9e8"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-09-24_5d.csv",
+      "sha256": "709a5d5d284e23405af33c92155985fa2b9bb7f5670fce8952576b97d0a7b92f"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-09-24_5d.csv",
+      "sha256": "8245f59a34ff6b62da0e87eb30bc2ab02a14888156478ed368da782d00786976"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "aeefc2910f08ea333db46d86e608015fd1f9f80d092858d48e7eb950cf6e7b73"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA20_SP_2026-09-29_2d.csv",
+      "sha256": "267962d799fcbf234b1cd91ba02661eba3f4c8d4f7614764eccf3ed8d3ef9fe8"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_NOAA21_SP_2026-09-29_2d.csv",
+      "sha256": "582a305ffa40d93f8508d47cba6728d8263ba09addd4f7e7831bbdcb20ce827c"
+    },
+    {
+      "path": "data/raw/risk_v3/libya_east/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "5e15a281a127c621b6a0a2e6811eb1da485fd0626ab2dd588d99e2f5d5a0ae35"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-06-01_5d.csv",
+      "sha256": "ffa7a87dc83152533b30da090184c8ed2c740a4326935c41873b80777e79de49"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-06-01_5d.csv",
+      "sha256": "a5d14331c2bb2caf3ec76ebe2f3929a98fed9d2dd16d79c05a3511312eb4554e"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "b63aafcecc2ec20b438eed6231dd4b681b4f38bd5c8a8de693b7218789d154d6"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-06-06_5d.csv",
+      "sha256": "caf4ba1cb98b2920b33f8b1e34dddfb3d6dd17f1abbaa5d2233573f4cbaf3094"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-06-06_5d.csv",
+      "sha256": "3ec1e981fd29d5ed480215fbeabf61f7188c1288baf54a5a9cb7168d5660ce05"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "691e21d3efcb7554a76d90e934bc5dfdafc8f540848f2f427409d89c17103625"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-06-11_5d.csv",
+      "sha256": "82af6472d7f26d29fa03702c0465010ec8603e307912c8eca92a256fd1d36511"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-06-11_5d.csv",
+      "sha256": "2e2e8dc583211defff8ede087a75881417b73b50d07231cd6cf0289ec637cc9e"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "6ae303ca18845e71d025e03afcab86ab744afc658d2a3f971e1fed0d0baaee16"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-06-16_5d.csv",
+      "sha256": "62536905df7269fcb6efbbdf79818b9d6c58c9fc9a08154ccc0ebba655df4cf6"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-06-16_5d.csv",
+      "sha256": "cb4f38e80f45d59f63568e3af689fda88961886a676996ef585df7c0f6e6724b"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "840b4cca9ed3ed2f8837f163551b2033f955e7743ea6c452cb718a39557f7405"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-06-21_5d.csv",
+      "sha256": "518d0f8bea558bb59ed98d764a87532bf60ed46007580783a66673b848562d5e"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-06-21_5d.csv",
+      "sha256": "e54ce408bb1965bc0645e9586e173b1ed06fcc7cacd98a4bc88a025feb78210f"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "f0ff67bcd43478029ea4c7cbc09902a8eddc1fb2fd70470e985b18f4741926f5"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-06-26_5d.csv",
+      "sha256": "05f57de93d37fa83de6e41a3566535739325550339dd7885b1c1a145b0696a29"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-06-26_5d.csv",
+      "sha256": "6f77bca985e1001b4e3a623e7660fd5bbf439314dc17b7ab7ab09c00915a4134"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "769f4e38659bf022ca65fd74b6cf48c7c93d6822e9541273d1220f19f9c5a507"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-07-01_5d.csv",
+      "sha256": "84c68cdb9a882ab8b74b25776ba349d2c95ee6e4330accdcfc4dd56c6f1e72a9"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-07-01_5d.csv",
+      "sha256": "20e6348f60bca11a57c2e27696a360805c636b6c13981f1b90aec711040ffe5e"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "954fc9ada8a4fd8d88d4ad306dd69e3c2e968a7e21729cb3bdc88a5b38ef8b9b"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-07-06_5d.csv",
+      "sha256": "cd9a9b6609bf6f1cdf69345e52853057f4cfc34cbac8b05e7ebaf5559abbac4f"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-07-06_5d.csv",
+      "sha256": "d8b738583e7923b4e67106ec2ae8bc1141739509dab4567398aca4fd8d202d44"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "41a5e3bde20dbed8d93f1c1b19ea79aa157cf6efdca375f30f45c6c82567f875"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-07-11_5d.csv",
+      "sha256": "ad467d599e9a1e894d048c798b2ac0a9c7fb4ca4b4df1334b0a7cfefd45cade2"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-07-11_5d.csv",
+      "sha256": "be814b955f387958551dcc2e7e24b0ce03d033f67270cd6ce2cf37841032b7e4"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-07-16_5d.csv",
+      "sha256": "e7a9ab4f96b06d333791324fd0bcef08feb77857d2ad316c42958cbfe1735cf5"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-07-16_5d.csv",
+      "sha256": "119d3714daf0e582ad62f738fe142d2829a27d3e0bf94c802a7d2dce2da204d9"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "fc2b20eab877eec62269dd85b2ec10172517e21dedf4e8afd0ae0970d6e3c00e"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-07-21_5d.csv",
+      "sha256": "789a1969aded110e384045999af53688f2e8f81a6d3d7e5f14865922c3a206fc"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-07-21_5d.csv",
+      "sha256": "c6aeeabc74ddb90f8251f31d78a56c2f11b072cf87800ff0e92c670cc1209c41"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "82434a1d6c0af64a95cc7ecb5e505cd399c084996b58cc92c4d1792ac13bf90c"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-07-26_5d.csv",
+      "sha256": "0d03e3abb63d4e15bca627da570b56007530e32ceff9fe576eb00d29d66b582a"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-07-26_5d.csv",
+      "sha256": "0d30589c414dfbfa91272e51aa9a74a8ec8dbde650cba58040214533313677ca"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "7ed8adc0282ee14b7a97e371a261c5097fd52f4ce3ff332f2385cab29f89cb02"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-07-31_5d.csv",
+      "sha256": "85f13580a124907e7adcf9ae6e11e0f9920b22e164d53b2126acb1b2b4978f8d"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-07-31_5d.csv",
+      "sha256": "7f7be514c2baf955c1bb22824a03dd4cd293a1471efe1064edb11ea9f36c466f"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "8d3471ec91353f2d1afee0da5901132d62cc9841054c53acf0603c51664eb6e0"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-08-05_5d.csv",
+      "sha256": "d7868705be056850e7f582ffd061766d08f31f2c164f0ca6081bdd7fa6bb2e57"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-08-05_5d.csv",
+      "sha256": "f7b67f3f79ec38edfb2e73ca53b0a0b7f68bd990b723d3cf6036b87ca188a933"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "55bb23ab842bd405123a3d470b2719be53a7d990ef461d9506ff33bc8de0852a"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-08-10_5d.csv",
+      "sha256": "47950688ac1b83db55166f7bdf1068b13b85dfc13075531b580a422bcae85274"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-08-10_5d.csv",
+      "sha256": "1a067c54d0bb98ea5ddb443a6b40d5696582fb6063cff84fbb353110c898520c"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "3eea60f1c727d56de1488077415f3a111a1b965a7ff9df9764dd3b3db369b286"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-08-15_5d.csv",
+      "sha256": "c356295a5e21350bb14c9f8bd7aa938aca6390fce17dcdab4f5ac2789611c8e9"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-08-15_5d.csv",
+      "sha256": "ac97d74c5906995390970805ed3dcae65f97a85cf87cd3dd4f48cfa1c85941ef"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "77f0e9d4416ad50330a4dca99ad0b5e80540db6e8dfded351f7ab8af10f63005"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-08-20_5d.csv",
+      "sha256": "36df08b5379375b115fd166250edb379a952a9f359a642a203f86c91a6b94647"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-08-20_5d.csv",
+      "sha256": "b17f5926a2bb01ad7dda97710ca3c6a47b4f44cd0ad25281a568dd2f33351dbf"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "d814316df8c58a7c6e7e9a66199c00734554095b22fda2c3d901075fb5447360"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-08-25_5d.csv",
+      "sha256": "5d6822817575f419dbb3a8fa7e753c089512d73b95ad09619bd771e49c4f19d4"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-08-25_5d.csv",
+      "sha256": "867ec2aa540a62a31f63b6404a7aa9188baf86dadb7e2821e21f091c00ceb86a"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "cfa6f53c39cfef891b05c2e8d4404a42083e5e7784e4004c1b9ae01e0b4c000e"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-08-30_5d.csv",
+      "sha256": "fc0eb4a04af8517b1dddf23ad9c24709e582a4d6bcc301a1ef10d2051a74ab04"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-08-30_5d.csv",
+      "sha256": "f02c5cfbd4ee1f70a21800e27709bd9dd756194915f5bf7b93f3c8045efa1e47"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "d975cc72b2f339e16674dab2f1c0c61e374f9605df513f630f373e4fbfda80e7"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-09-04_5d.csv",
+      "sha256": "a1a7b4d58ef17e1173b0dceeab586dcda6d6c4411cbf72ee148160b975e37b84"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-09-04_5d.csv",
+      "sha256": "752b20c45c1301b40d81bc6ac84f3eafd8a33390728d21433ba16fc71d137064"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "e6a2ca22b5565701a6e8bc7be81bb3d3242a575a1078c5b00b81cbdcd119371c"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-09-09_5d.csv",
+      "sha256": "858120b944e72df695152f1e598244e781e1c6211cc0779573e220214ec76257"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-09-09_5d.csv",
+      "sha256": "cdb52d1d2a190108371388cae19702e2e78ec14e425b1970c7f96fb196a3010e"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "80a6ae9fd6bf557d32c0d1339c5fa1137076a49b758dc8658728f8d697a95d19"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-09-14_5d.csv",
+      "sha256": "e5c4abc7dfa220bd4799710efad3a48f8d2c529c6f1d6b14c8a18da78a2b37ca"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-09-14_5d.csv",
+      "sha256": "38109a2a2c89feb85fd36b961118d5dbc9f5f00b76818c469c2a087e18b73e03"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "1a9429e45ea64f5eecb1fd0829134284ea91d396c68cc82dd9e040eccbb8fe9a"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-09-19_5d.csv",
+      "sha256": "4c8533f81b1dcc05c8df085c6a693ad2f66aa8e12bdcb72b41ef8a576d6e5cbf"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-09-19_5d.csv",
+      "sha256": "0459cdd3d6e98e9a1a6b20124a0f4ebff54d2ef0cf75df6a57b106fd50c54c21"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "50735c576b6cda87b8dd9773b45235042de551fd24312b08c52454df892d98b1"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-09-24_5d.csv",
+      "sha256": "a01713348a697ea26e063c3f588f6624a61ba26e7a0ab4ee6c4d5335e73064fe"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-09-24_5d.csv",
+      "sha256": "5491b4d35c4f19be5b263f704830389b336205b29c3e857cd79ae4ddb37fb5d9"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "d5948ca0e1eee40b2d788db599e659b363c65628f98304eb01adb70b348c19b7"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA20_SP_2026-09-29_2d.csv",
+      "sha256": "450dcfefa16e52e4d15ecad1da8288b4cc3ca30e2624b151caba219fff3e4920"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_NOAA21_SP_2026-09-29_2d.csv",
+      "sha256": "08d567c07d53c20a8cca195e43a9369881696fe1036fee43aeee74da5188eb2c"
+    },
+    {
+      "path": "data/raw/risk_v3/upper_mesopotamia/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "901459234c5e53c3cae79183b8c65bfeed5e032d371845725f2d3d79bf25b749"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-06-01_5d.csv",
+      "sha256": "e49e7e9177cd281dce268ec699d7f11c5e829aa5f6b51b9fae64c25f9fb8114b"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-06-01_5d.csv",
+      "sha256": "936963b7ce77122d02fe6d41e1ff68f7a27b2d1f99ed2f45a2c64032ac0a8557"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "b8275d1f07b1dd0bf38f9169f7e465a1c56165bb346183f0531457b04dcc52ca"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-06-06_5d.csv",
+      "sha256": "b1cc977b67e285b72db4d5695a48578b00f767d0e844ef026ffd2c28d1f5005e"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-06-06_5d.csv",
+      "sha256": "05f2fa65896895d8663974cb8fb174ed5bf5ccf946c329362dffbe686250649a"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "8697b35d052c6f3572cd30550424bdf98394b8772f69cdcc824a8911ee9ff94b"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-06-11_5d.csv",
+      "sha256": "efd98f021dab122a971ef175812a65640d8066ce1612af340cfe6802ff9ee8ad"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-06-11_5d.csv",
+      "sha256": "50f7c8f8afb751a75e632e7c62c4d067cb1eabc20e3dc57abfba922e4c7fc025"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "18d68b2c94e6e87c75ebe63b6ef47faec86a72c8355d2337c466c718a5eaa4ad"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-06-16_5d.csv",
+      "sha256": "7abebde25426322c81375b2b4058ebdc694a561931db587c0a1115ee58311509"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-06-16_5d.csv",
+      "sha256": "eba367ac18ccff9c5e18a1000b8a2185d833ca00f74adb330946d1317e345e1e"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "2e0623f70f249c4182359466cd473a727581b27488ce2caeec0da2a330782b49"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-06-21_5d.csv",
+      "sha256": "1b73e1cd3a134ff8b89f98ff093f21f552dc4ab72185b33a311e1657623fb34b"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-06-21_5d.csv",
+      "sha256": "9c3aa0d3c4ea8784fa5d42849a564e643062ec36f8d555e9adefed5b06663d20"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "dd39d42724d1fb7b4e7c6f52bdf1df9c5260905916022e58bc44274f11fa07ac"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-06-26_5d.csv",
+      "sha256": "d439a238ad5ceec0ca555b54beaef81cfc192b0b4296c4b84daa4fd9faa9d9d5"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-06-26_5d.csv",
+      "sha256": "13aa5b702bb2efe6c229ef750c9712569d1633e9d7b6203809b2ee8e3a77d8db"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "ec2b18936d1952e1998cdb010654af0b81178a404c09b4cbbfbf9de7e79bc6b4"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-07-01_5d.csv",
+      "sha256": "d2a1f697c3ba171043d0cde08d87abe2fb3995507d571f35ad9144e7a67037da"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-07-01_5d.csv",
+      "sha256": "9ca5ceab1011feef9d0927a8a0aa43ad6789dbf8000c64ff7c704e9d2bd397e3"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "822a6b0db1392b02e1fa1003873388413dc980750bf81c32f508dfa113ac96c0"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-07-06_5d.csv",
+      "sha256": "6bab5fdf110896ca39225f399543d396913f77590b1a24f74f6b499e28e69de6"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-07-06_5d.csv",
+      "sha256": "9214672d2938fd6373fc7bfaa2276efe6ca58c85f639008df8926b33f14493bb"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "e9225bab014800c170bbf4defbb9b513113468a85dbdfbc7654701e824dddc75"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-07-11_5d.csv",
+      "sha256": "2a024392ac5927d30d47e4f338760dfbece0722ebf5dc7b19cdca9a438889bac"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-07-11_5d.csv",
+      "sha256": "a4f44be2c5a0bb7108f436dff468e55d9419a8a76c2254aafd7671b387eb6643"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-07-16_5d.csv",
+      "sha256": "7924f35a6db0d1d6834fc3630b0ebd1655e5f93e3aed6bf14a80c59cc8419f51"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-07-16_5d.csv",
+      "sha256": "f7911a52d178e8afd57c2f21eae7263f192e0eef0101212164c68044ff79f456"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "1a600bc4c04923d8cb1419c02f1c2470795a83311018a5b9d9b483541593cd9a"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-07-21_5d.csv",
+      "sha256": "77c5d14ce342b2563cc6d4acac303e40180cf427247ba7e4a9de921198bc9ef2"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-07-21_5d.csv",
+      "sha256": "f9bb61d7ba27cf29e016f994f3b168f69588c777e954b2da1e8f5abc44449110"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "2314061affcb17b4fd983e3696cdc595cc9900721d514ac8287bdb651f7bdb80"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-07-26_5d.csv",
+      "sha256": "030a3acd8dfb8382858a616a4ad6ffa75a1c62138f00acb3e1ddcd28288b52eb"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-07-26_5d.csv",
+      "sha256": "625cc8fcd52bcee859bd4c83213fdf93f0ff57b4631ef8e8329aa2926367d32c"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "58b2ee8650661e54526a8b999ed8320a564ac18c6b22815732119675a0dd3f73"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-07-31_5d.csv",
+      "sha256": "eca59a7db5d09a233ce9b5e3bcebaa063cc6f56bbf2df13cb5e6bfe0bb35d17b"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-07-31_5d.csv",
+      "sha256": "d782940a54830fe449470a25620217a21d1c50f778d8edbe18aaf65c47383ffb"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "bbd6ca95543d2f13a1833cc9f51342d2ab000d3680a92231f5c53ac49749589c"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-08-05_5d.csv",
+      "sha256": "e328c0a823ef792335ada3649be66a98a4fac715403ed171f82e0b39e37415a5"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-08-05_5d.csv",
+      "sha256": "652b6dc0e04700b68bd07c2aa7ea47c81b678c6c79cc47acd2949c9de7fe0b38"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "6d652c62b1b3a1fd9e470fb235de1b5f4a86526bfefe2080a6f5e3c6ab74776d"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-08-10_5d.csv",
+      "sha256": "d4770df23792af0ce803609353053e219383c244f907ac6290f6d4326862401e"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-08-10_5d.csv",
+      "sha256": "a9ae547ac0238f97259f8f5805d4e14eb13fa034b0753c41575cf7504708a051"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "b6ab8a889a87e6f6f25592cf3e3eefa8e09d7c9ed56a92e9d0343b1c992784ec"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-08-15_5d.csv",
+      "sha256": "439c958cc2ee4b92cf1f88474df62faf8e9df294540d0dc003fadebeeffc8466"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-08-15_5d.csv",
+      "sha256": "b742e4d7a1440f1f3d44af08c269d836e85edf450011be6d57ee13bbf7e83e93"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "1caf063ee666a2452d546e323f031a90053eabd65ee5ee0c671e966f504ca7f7"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-08-20_5d.csv",
+      "sha256": "4044b1135615b888180d14b45d42b107aad1a109435bb246a6a3d32c4d67ecb0"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-08-20_5d.csv",
+      "sha256": "fc4bb46137d1a6cc390d570329b9d519a5e18e9cd5255fdc32a0c36e135f1160"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "4500ef0ff1923c4882675280539a9ad451bd1d72bb069b8e80116e4d81d5097d"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-08-25_5d.csv",
+      "sha256": "32acd3ecba057a2844cf46c8a5dad58fd36b929dea270ff46b979377d11c445d"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-08-25_5d.csv",
+      "sha256": "9efc9c6fcce2e3043e590a655f850b4d05d24dd046eab8a4a67342d51563813d"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "2fea69860e7eb63b2088015edcab225a5312457f01e3cb0cb21e9ac9a3d845b4"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-08-30_5d.csv",
+      "sha256": "50a0f0ae1e7d4fe888917b23072f6c0d4c6ceea97c344547dbe231141703ad1b"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-08-30_5d.csv",
+      "sha256": "add1d688fb12d70cc418600540c51de70091be9fd65405862027542d615b658f"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "4db6d473fc3ecb1ecc1648f2ba30091b08c8a9243d33a6a0e5bdf60f60a21616"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-09-04_5d.csv",
+      "sha256": "6ce1abea1b02b83cf15d10f003ddb8b224324ae467af8d0d7ae5fb195a2eee37"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-09-04_5d.csv",
+      "sha256": "69ba9a7364e6108dd40094a5490472bcb9a6dbe5f91a0efa59a4b10ff9c74c23"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "96ac0ff08f8bdc881f747f6ce26f66503a3e21a1f23258a03b2c684868335f3e"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-09-09_5d.csv",
+      "sha256": "098b78b6cbb82787b76e0f6f60dc60b6ced0e11c4df69622d7a8f7a0b46e5360"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-09-09_5d.csv",
+      "sha256": "0c4d2dc4bda2c4b09251508c62e87a3fc2d5a6bdf06b56c280ac14bec4333c43"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "11f5019875b45816a6cfa7034b5fbceeb60192136dcd9c9d6661544782999840"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-09-14_5d.csv",
+      "sha256": "245deebfd1fbca787a6383e53a4e6c2129acb1cb028c09a776ad5ee8f68f2175"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-09-14_5d.csv",
+      "sha256": "c56d5ecee13e7361a988327b96cd43c276010c4f5a770e257a2239fbb4b1f471"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "43a605c3c1c92aee9fee397b75ff53327717b06064b69b94f5814ff5237620cf"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-09-19_5d.csv",
+      "sha256": "8846d9d627b7047186c2d20848ed414583882967a082c5dd66e78453e2ec2c59"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-09-19_5d.csv",
+      "sha256": "95f93c6ee774150a624258f47d5a0b24a37ecc44a664ef787ca80d1a5df857ea"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "eb99ccd2056d95140ac714a652d3394a781b361fda2f0f818696c43777dc7714"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-09-24_5d.csv",
+      "sha256": "90ae39be5c39c65e02d44c6c786f3aba45619f084e6fbdccc801aa362dad7d8f"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-09-24_5d.csv",
+      "sha256": "dbf2b8cb237629001ac79165fe1cc8b54029282e656ae6a7218aa39a5e2741da"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "813d2500db79c07762a46ae96324cb528bc322a9c53349e4859e5ef83ba75dd0"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA20_SP_2026-09-29_2d.csv",
+      "sha256": "64e8743ca9b25de32348cb875747e138fcfcaac227e4e7c0a24036cce3045e7e"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_NOAA21_SP_2026-09-29_2d.csv",
+      "sha256": "064b402ea095428ab848a5cc3af75a2ddf0f3145fe458158cdd5328783dceed1"
+    },
+    {
+      "path": "data/raw/risk_v3/persian_gulf/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "47d5b2f8b57a87a38704702c11bfb27457d040ba379d0549f5a65b7f8e082aa4"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-06-01_5d.csv",
+      "sha256": "21abab0cce45ae31f735339dad02670c3d7f8f211cd1667926b8e6f120c3661b"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-06-01_5d.csv",
+      "sha256": "d3c6a8fd74b9bb43c4c1456e9e8274d9c0ca9ec6876c580a8997e55b20b14921"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "5c15623cf6fb8d051a22feafc40fe01da92bf5f9ee4de23581abd50d2265a40f"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-06-06_5d.csv",
+      "sha256": "edd96fdb155f118ed6cb5c3a4149a3d8455dc5199db63b3558d4dd0845a66f16"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-06-06_5d.csv",
+      "sha256": "776e2054f2fdbd57704235d5536d12113ccbc3a1099eafbe34b17a659999a02a"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "51af459caa89695080c2fe43bc782a49ae8076d86dde006087160c2a986fe7ea"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-06-11_5d.csv",
+      "sha256": "0100781afc6156bc192a463512707104ed73f929ab1a08d438071f050bb20d3f"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-06-11_5d.csv",
+      "sha256": "0a07e51e769d907336871694ded42ace3627126e7f5d84ef8775429edfaa367b"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "35dcc6284ced7ecd1675f29ef8a175767d298912c0075cc06e9e9e95b32c5ec1"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-06-16_5d.csv",
+      "sha256": "a9a4e83a7e8248e0c03d8ca94889eeea395bac771c11e65bcf9f99a9ebb78268"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-06-16_5d.csv",
+      "sha256": "072d0ca3d201a63ebf5224d43d7145f5f17e3d8a6dd60c66fda376bf6adfe656"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "1c60ad428f8cb905b568bad8ac4c6843bd34705201a0920614f3e0606c39281d"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-06-21_5d.csv",
+      "sha256": "84a6d4a24feeeb52a4fec1c6576e74ae72fd19026a54cabe9db5121f177d86cf"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-06-21_5d.csv",
+      "sha256": "2014a2d85bec9f3eef43bef064d3b63069a88df81365588f544f39512ef3c956"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "32437418e9c9e4afb5ac6b801ef52db6674cbcd24aa6f56b5a01d26f55a4071b"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-06-26_5d.csv",
+      "sha256": "783e2d0e2c5069ab7fe09c40f454af0ff1a519eec9275aaf5e38b6348844d5ec"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-06-26_5d.csv",
+      "sha256": "390ade8a093e8c693f22a9871a11880ef37e3637f98d709f779073fb08a15824"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "71e6c401cec3650ac0740989663f2d80b0cff2e09d37ab8156ef530adcbe7d18"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-07-01_5d.csv",
+      "sha256": "10ff83e1b0870427473adc5861bea1e2fb0600d87c2937a2baec7a94780e7bc6"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-07-01_5d.csv",
+      "sha256": "e106f97d8a082f2ec259a559bcbaf38996cda0e8fa7d5187b63fb41e4538a85b"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "2f726bee8238c4d60c7ee6cabb83fe6979e5dfcdb84dc4bff17eedc33585b6a2"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-07-06_5d.csv",
+      "sha256": "26888e2e39772c200cb3fb8f73048b87c8a05ca447e125d504554a9783b20b2f"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-07-06_5d.csv",
+      "sha256": "9a843ae8b5be43f1ca0e09c5ff7ee6250647e898dd24e2f6fbe55ee069614b7f"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "057c227635e87b54c38510df119fd873d4ab96a9d1fe54397529fb5eeffd45af"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-07-11_5d.csv",
+      "sha256": "4ee5f091f4e59f6ff173de9898a8c919b76f97d383154d3bfda222c1f020b83d"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-07-11_5d.csv",
+      "sha256": "4abfd99f349a3f4f89044d8a337e7cd874407cdcd0162977f9cd7ee94026c70e"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-07-16_5d.csv",
+      "sha256": "cc55d7f8b472b73cf463184348f312d7338f844f8c966b7c742274c34da8e580"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-07-16_5d.csv",
+      "sha256": "2bf781aac4d3228227ee0740052d5aa8ccfc769cc52da992d198d89997ebb0ac"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "81b22d37953a2911d9e011c9086f61efce56c42ed99b25733aaa461285e411e0"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-07-21_5d.csv",
+      "sha256": "0b835669fb9a347ea153a11916fbaaf557e4b5f5419592e66912e58f8c1d48fb"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-07-21_5d.csv",
+      "sha256": "c5082fe4fab5a45907dd72ed4849c20dcd7495ef6102740f8c2d81f36ca2af11"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "3acfac6747a98433350826c3d293d782199acff910338e94fe431253f4694770"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-07-26_5d.csv",
+      "sha256": "048fc332f8017ce9f90b5b7f3258989415dd25b04faba1fbec2f5a1fed3aa991"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-07-26_5d.csv",
+      "sha256": "c5049c61b721b4fffc2c08cd054e9ee3739df7a0684e2abb5741a4f19661f4d6"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "52b143a353e6467003d04fe8c20717b9fb2a2939b17467a6186564395d7a9d5b"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-07-31_5d.csv",
+      "sha256": "d39c56e3b5519139f4fbb7587515ff4126010936b5b65c063584fe2c53a15352"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-07-31_5d.csv",
+      "sha256": "3c5f7dccc358e75e42090fa2a8b78639e724edb0000795f71c857f645a23ec6c"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "e32431461d14cf8f682fe1ffdae1013ff92f50efeb54fd68bf5a42de9ec6fc51"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-08-05_5d.csv",
+      "sha256": "2d3530ad77a3686598b675a61e73c7c23796bffdd71d6aa47ae0c28315e16f65"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-08-05_5d.csv",
+      "sha256": "200019b83335306c8c48a5ff7df43520c4b6b0d16102d3d9680469f02cf3c9fc"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "d798c137483c8a9dfb705a5c40efa5c881fc9e88b81427687ef27c2ece2251ca"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-08-10_5d.csv",
+      "sha256": "848ad8f89371e2d2d6cc07f41f25938440073060dd9edcfad8eb78b85fe43b43"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-08-10_5d.csv",
+      "sha256": "8d47d99b522acc47f1308c78e9039a395c3024b40e4f38f32f36cb610ad07095"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "916e864539c26301054174153fea390b60023eaed39d34c5a5ad78255f3dfac9"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-08-15_5d.csv",
+      "sha256": "f9778b84cb69287616668a8e144260caffe8d18b699afd5e17e7dff8bd1cc67c"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-08-15_5d.csv",
+      "sha256": "d8e38bc00de76c765d2c5667462582735bf3d514e19b5c1dff545f50e8759030"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "01c53b929902f77e905ccf9d2e3eba4c4037e47f0e8275ce12f55ac800777016"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-08-20_5d.csv",
+      "sha256": "00cd34c868373bee93c2db784a9fcb4efc24e23b159989003c725cc5a3fd41b1"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-08-20_5d.csv",
+      "sha256": "a344dae3d9166f50f9a4d79c21d640839950733b608c10eb5fc5f737bac4b935"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "bfc21fc6a35fc8588dc62dc740a30d6eba137bb2e5bb4ed1621636073aabf218"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-08-25_5d.csv",
+      "sha256": "022c9436c59f5ad4158eb2db0a3e04b77433d8f7c4504e4ebb29487773e1e2fd"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-08-25_5d.csv",
+      "sha256": "96eac35380b436c7158b2b42cf7c145db36f698123281a57e8489f9aee644956"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "bd49a4b4e21c20cd4ec70d694e89b407ecd6f157457e1476e7b8bceb008cae1f"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-08-30_5d.csv",
+      "sha256": "125c0e7fbe33a8de115d421f3c69723f7195d152dda1824e307261306222d8c2"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-08-30_5d.csv",
+      "sha256": "3b69d05ecf942564cc7c0700ebf3441a3d2ad2e546553704d161f6e112c12db7"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "a4d9bdc33bdbdf72a6312daab3050eeb2c03e7b26e31f8a55b10ceefaa08e71a"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-09-04_5d.csv",
+      "sha256": "1fc4e851ba7c0e7e717a5f70af49135cfe09273c31ef48ab7cf87a6a33f26d48"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-09-04_5d.csv",
+      "sha256": "4c55ed11d9d38c928891ec310df313e146d96eab085c44ba93443e389fee0439"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "c2c7cd6a5069ba828bcefbb6b32f70397940c5ebd49ddd18b44b1c5f64d70a2e"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-09-09_5d.csv",
+      "sha256": "1a3cc10f77ca3d31540b8e0187f18f2e3ff2932fd57f364351a18b7bf2929af0"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-09-09_5d.csv",
+      "sha256": "fcd3a6e551127a00a0e837f5fb7cedac95fa01ff647bfca6235164b94590fabb"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "7ec5aaa0f8193a0d5f9c99a9a27035d8b2ab2813d2c87c2f52ea06922d38a7c7"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-09-14_5d.csv",
+      "sha256": "c69e04faed958523cc1d79cc6937b88e76714dc2298a677f810698c3993824f5"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-09-14_5d.csv",
+      "sha256": "a6224c783238af9a8e4f10541ab255c520b163cf802148e31f3ac4efe49add84"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "4ba2caa6d4975ababacfb712d192d856df182c04f32bad74072f8409da86f0b0"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-09-19_5d.csv",
+      "sha256": "1c506da38397ba9e4cdb3b1f72b417d2c208506aa1a19302bbaab3b0f5613758"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-09-19_5d.csv",
+      "sha256": "9fc39d7fe279734d7aff6c76503b7096d7d0a8ec7da99f2d1440e31bfaabccd8"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "f2d9ee78b86b7c7f3f578827ad6a5bc98b594830e8184c099c100375d9add4e9"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-09-24_5d.csv",
+      "sha256": "3187256d655a997f2639befea401d37dfffd275a3344824e04b02fb766544d8c"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-09-24_5d.csv",
+      "sha256": "f1b7864996822421875aac77c4c11d3711c6a467ea3db25806b49db22af0e467"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "6aba3d4b04b5b58371f58a23d3dcdc5563ac911bbcb956236015b58cff8af9a8"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA20_SP_2026-09-29_2d.csv",
+      "sha256": "f4bace1c1c1bafc5ce653f4cbc28644d5c06691a558944ee87a768ab75091258"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_NOAA21_SP_2026-09-29_2d.csv",
+      "sha256": "b30316a5b1ed533fb3a464f279680090cc7c081906ecacd1a09b7dc5e9cde873"
+    },
+    {
+      "path": "data/raw/risk_v3/east_siberia/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "924d3c83eb080bab0537edc0f16fbd1e74ee85d3d34f29edcdad0927217700dd"
+    }
+  ],
+  "provider": "https://firms.modaps.eosdis.nasa.gov",
+  "protocol_sha256": "c76aa8b0fc4ae25f3716ca16e9a38c70acfe7410de220b420683ae42e1b577b4"
+}

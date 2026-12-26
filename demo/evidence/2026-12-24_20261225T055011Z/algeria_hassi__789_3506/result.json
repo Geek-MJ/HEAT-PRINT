@@ -1,0 +1,209 @@
+{
+ "status": "available",
+ "checked_utc": "2026-12-25T04:41:59+00:00",
+ "context": {
+  "layers": {
+   "s2_natural": {
+    "bounds": [
+     6.017983065237485,
+     31.62228716954673,
+     6.087983065237485,
+     31.69228716954673
+    ],
+    "window": [
+     "2026-12-21",
+     "2026-12-21"
+    ],
+    "retrieved_utc": "2026-12-25T04:41:59.105643+00:00",
+    "valid_fraction": 1.0,
+    "cloud_fraction": 0.00420379638671875,
+    "source": "Copernicus Sentinel-2 L2A",
+    "resolution": "about 15 m per raster pixel as cached (native 10\u201320 m)",
+    "label": "Natural colour",
+    "bands": "B04 / B03 / B02",
+    "note": "Contrast stretched for display.",
+    "acquired_utc": "2026-12-21T10:23:00Z",
+    "tile_cloud_percent": 0.0,
+    "days_before_observation": 3
+   },
+   "s2_swir": {
+    "bounds": [
+     6.017983065237485,
+     31.62228716954673,
+     6.087983065237485,
+     31.69228716954673
+    ],
+    "window": [
+     "2026-12-21",
+     "2026-12-21"
+    ],
+    "retrieved_utc": "2026-12-25T04:41:59.105643+00:00",
+    "valid_fraction": 1.0,
+    "cloud_fraction": 0.00420379638671875,
+    "source": "Copernicus Sentinel-2 L2A",
+    "resolution": "about 15 m per raster pixel as cached (native 10\u201320 m)",
+    "label": "Shortwave infrared",
+    "bands": "B12 / B11 / B04",
+    "note": "Fixed stretch. Very bright orange means high shortwave-infrared signal: hot surfaces do this, and so can some reflective ones.",
+    "acquired_utc": "2026-12-21T10:23:00Z",
+    "tile_cloud_percent": 0.0,
+    "days_before_observation": 3
+   },
+   "s5p_no2": {
+    "label": "NO\u2082",
+    "description": "Nitrogen dioxide tropospheric column",
+    "units": "mol/m\u00b2",
+    "bounds": [
+     4.5,
+     30.0,
+     6.5,
+     32.0
+    ],
+    "window": [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    "retrieved_utc": "2026-12-25T04:41:01.473526+00:00",
+    "valid_fraction": 1.0,
+    "stats": {
+     "min": -3.664971245598281e-06,
+     "median": 1.5687604900449514e-05,
+     "max": 6.44487954559736e-05,
+     "legend": [
+      3.34581659444666e-06,
+      2.3244059889293567e-05,
+      4.3142303184140474e-05
+     ]
+    },
+    "qa_min_percent": 75,
+    "source": "Copernicus Sentinel-5P TROPOMI L2",
+    "resolution": "native footprint about 5.5 \u00d7 3.5 km; shown on the cached 48 \u00d7 48 grid, nearest neighbour",
+    "note": "Regional column above the ground. Not a site measurement or an emission rate."
+   },
+   "s5p_so2": {
+    "label": "SO\u2082",
+    "description": "Sulphur dioxide column",
+    "units": "mol/m\u00b2",
+    "bounds": [
+     4.5,
+     30.0,
+     6.5,
+     32.0
+    ],
+    "window": [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    "retrieved_utc": "2026-12-25T04:41:03.486811+00:00",
+    "valid_fraction": 1.0,
+    "stats": {
+     "min": -0.001203232677653432,
+     "median": 6.122725608292967e-05,
+     "max": 0.0016009806422516704,
+     "legend": [
+      -0.0007168393931351602,
+      7.397963781841099e-05,
+      0.0008647986687719822
+     ]
+    },
+    "qa_min_percent": 50,
+    "source": "Copernicus Sentinel-5P TROPOMI L2",
+    "resolution": "native footprint about 5.5 \u00d7 3.5 km; shown on the cached 48 \u00d7 48 grid, nearest neighbour",
+    "note": "Regional column above the ground. Not a site measurement or an emission rate."
+   },
+   "s5p_co": {
+    "label": "CO",
+    "description": "Carbon monoxide column",
+    "units": "mol/m\u00b2",
+    "bounds": [
+     4.5,
+     30.0,
+     6.5,
+     32.0
+    ],
+    "window": [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    "retrieved_utc": "2026-12-25T04:41:02.481437+00:00",
+    "valid_fraction": 0.9522569444444444,
+    "stats": {
+     "min": 0.02976478822529316,
+     "median": 0.03361900523304939,
+     "max": 0.03794088587164879,
+     "legend": [
+      0.030249005705118178,
+      0.03382655166089535,
+      0.037404097616672516
+     ]
+    },
+    "qa_min_percent": 50,
+    "source": "Copernicus Sentinel-5P TROPOMI L2",
+    "resolution": "native footprint about 5.5 \u00d7 7 km; shown on the cached 48 \u00d7 48 grid, nearest neighbour",
+    "note": "Regional column above the ground. Not a site measurement or an emission rate."
+   },
+   "s5p_ch4": {
+    "label": "CH\u2084",
+    "description": "Methane dry-air column mixing ratio",
+    "units": "ppb",
+    "bounds": [
+     4.5,
+     30.0,
+     6.5,
+     32.0
+    ],
+    "window": [
+     "2026-12-24",
+     "2026-12-24"
+    ],
+    "retrieved_utc": "2026-12-25T04:41:00.270028+00:00",
+    "valid_fraction": 0.9665798611111112,
+    "stats": {
+     "min": 1934.9764404296875,
+     "median": 1959.680419921875,
+     "max": 1987.7586669921875,
+     "legend": [
+      1942.246337890625,
+      1961.8194213867187,
+      1981.3925048828125
+     ]
+    },
+    "qa_min_percent": 50,
+    "source": "Copernicus Sentinel-5P TROPOMI L2",
+    "resolution": "native footprint about 5.5 \u00d7 7 km; shown on the cached 48 \u00d7 48 grid, nearest neighbour",
+    "note": "Regional column above the ground. Not a site measurement or an emission rate."
+   }
+  },
+  "swir_check": {
+   "rule": "Raster pixels with B12 reflectance above 0.5 and above B11, clustered; reported when the peak is at least 1.0 within 1 km of the cell center.",
+   "clusters_near_cell": [
+    {
+     "latitude": 31.664745,
+     "longitude": 6.051658,
+     "raster_pixels": 606,
+     "peak_b12_reflectance": 1.51,
+     "distance_to_nearest_latest_pixel_m": 394,
+     "distance_to_cell_center_m": 839
+    },
+    {
+     "latitude": 31.662971,
+     "longitude": 6.05737,
+     "raster_pixels": 589,
+     "peak_b12_reflectance": 1.51,
+     "distance_to_nearest_latest_pixel_m": 166,
+     "distance_to_cell_center_m": 756
+    },
+    {
+     "latitude": 31.660921,
+     "longitude": 6.060826,
+     "raster_pixels": 53,
+     "peak_b12_reflectance": 1.51,
+     "distance_to_nearest_latest_pixel_m": 300,
+     "distance_to_cell_center_m": 845
+    }
+   ],
+   "candidates_in_scene": 61,
+   "meaning": "Descriptive check added by this app on the cached scene. Not part of the exported ranking, not source identification. One scene without a bright spot does not show that heat was absent."
+  }
+ }
+}

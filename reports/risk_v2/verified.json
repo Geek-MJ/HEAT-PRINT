@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "frozen_hashes": "verified",
+  "test_regions": [
+    "campeche",
+    "monagas",
+    "khuzestan",
+    "west_siberia"
+  ],
+  "origins": 18048,
+  "paired": 12218,
+  "missing": 5830,
+  "forecast_replay_through": "2026-07-31",
+  "holdout_hash": "ab8ed1afd8182ef301bd701832606d279aa6364a515d255044ea77e6e97675a2"
+}

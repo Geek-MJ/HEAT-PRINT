@@ -1,0 +1,66 @@
+{
+  "noaa_sha": "a6622f74503e91ecad990fbac30873d2cecbb74b37c1565c36bdcd9a5b1e3c7c",
+  "utc": "2026-12-24T22:44:47.937784+00:00",
+  "selection": "v2_complete",
+  "weights": {
+    "local_complete": 0.5,
+    "v2": 0.5
+  },
+  "thresholds": {
+    "v3": {
+      "accuracy": 0.43,
+      "review": 0.19
+    },
+    "v2": {
+      "accuracy": 0.44,
+      "review": 0.19
+    },
+    "v1": {
+      "accuracy": 0.52,
+      "review": 0.1
+    },
+    "noaa": {
+      "accuracy": 0.41,
+      "review": 0.18
+    }
+  },
+  "candidates": 28,
+  "train_by_component": {
+    "local_complete": 37317,
+    "aux_xgb": 30970,
+    "aux_compact": 30970,
+    "curve_xgb": 30970,
+    "curve_cat": 30970
+  },
+  "calibration_by_component": {
+    "local_complete": 3365,
+    "aux_xgb": 9712,
+    "aux_compact": 9712,
+    "curve_xgb": 9712,
+    "curve_cat": 9712
+  },
+  "model": "a422c2287c8088f22716cadf95b4d569705a20cdd44c899c001009af92b3b2cc",
+  "v2": "f909df968b95ce5d908a46aed255dbc3e5a1645c9157a58fefe33a24e3043619",
+  "v2_lock": "e97b61c8f7e36a992c59e40ad5991cc66da9da2d578484e20bf161d17f6e56bc",
+  "regions": [
+    "mexico_central",
+    "brazil_offshore",
+    "libya_east",
+    "upper_mesopotamia",
+    "persian_gulf",
+    "east_siberia"
+  ],
+  "protocol": "c76aa8b0fc4ae25f3716ca16e9a38c70acfe7410de220b420683ae42e1b577b4",
+  "manifest": "9ab8bd11d2edcbd8d2fb97abe30ec622f833c5b7b041d159e392b4acd584cff2",
+  "development": "2f9888e7244f57ab3941fbace50c23afb852c4efd8197d12bd693ca51814007a",
+  "rule": "Same two-stage selection as V2 using earlier-month thresholds on later development months. No model selection on external results.",
+  "code": {
+    "fit.py": "fcc1c63e9844c615ce5a0a1e8e9f1da19fdded29ae9cdd21926e08fdaaa27655",
+    "audit.py": "92f6ae01080d0128ce7e10a597ce49b619dd7ada93f1ee6e3192203c2339cbc9",
+    "local.py": "0d6d04039741646e38b74ae158635f5f03d9bd936b08fb71fd53675094ecac68",
+    "regions.py": "6f99ab88c62deadea3e03fa401c2fd786194f4880909c16ce0e2d512acb08521",
+    "noaa_config.py": "2b1afeeee367951bb1ede792dd269bdeb01989521e96f9a8cce15cb53b0141b4",
+    "test_external.py": "a346231f868723c6318a4e6019339834f481307218dd107e442cfe77719cbc18",
+    "lock.py": "44c592cbc1849b8b1a2a15ab3be956a408bc45eef41c2b58cca3e1fa4da63425"
+  }
+}

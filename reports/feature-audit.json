@@ -1,0 +1,34 @@
+{
+  "grid": "EPSG:32613, 1km approximate grid cells (not facility boundaries)",
+  "records": 20297,
+  "candidate_match_counts": {
+    "near_single_candidate": 16705,
+    "no_candidate_within_750m": 2684,
+    "ambiguous_near_candidates": 908
+  },
+  "daily_cells": 12874,
+  "unique_cells": 1967,
+  "forecast_label_rows_2025": 3707,
+  "split_rows": {
+    "train": 1903,
+    "validation": 834,
+    "test": 970
+  },
+  "split_target_dates": {
+    "train": [
+      "2025-01-02",
+      "2025-08-29"
+    ],
+    "validation": [
+      "2025-09-01",
+      "2025-10-31"
+    ],
+    "test": [
+      "2025-11-01",
+      "2025-12-31"
+    ]
+  },
+  "descriptive_clusters": 469,
+  "persistent_unmatched_candidates": 29,
+  "limitations": "No satellite coverage masks for FIRMS detections. No-detection is unknown, not zero; forecast only observed next-day median FRP conditional on detections. World Bank source is retrospective; candidate filter uses historical positive volume only. GEM current registry is display context only. Unmatched cluster is not an undisclosed factory or verified flare."
+}

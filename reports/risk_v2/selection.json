@@ -1,0 +1,73 @@
+{
+  "model": "cross_sensor_curve",
+  "selected": {
+    "aux_xgb": 0.25,
+    "aux_compact": 0.25,
+    "curve_xgb": 0.25,
+    "curve_cat": 0.25
+  },
+  "thresholds": {
+    "accuracy": 0.44,
+    "review": 0.19
+  },
+  "v1_thresholds": {
+    "accuracy": 0.52,
+    "review": 0.1
+  },
+  "test_regions": [
+    "campeche",
+    "monagas",
+    "khuzestan",
+    "west_siberia"
+  ],
+  "model_hash": "f909df968b95ce5d908a46aed255dbc3e5a1645c9157a58fefe33a24e3043619",
+  "protocol_hash": "0ed71f67777ba0e581dc9c953d9beee6f5bd364645f483e511ffcf39212266a6",
+  "created_utc": "2026-12-24T22:35:53.401671+00:00",
+  "choice": "Apply earlier development-month cutoffs to Feb and Mar. Within 0.1 percentage point of highest forward accuracy among nontrivial models beating V1 development AP, maximize full Q1 AP. Lock two Q1 cutoffs for max accuracy and max F1.",
+  "software": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0",
+    "catboost": "1.2.10",
+    "xgboost": "3.5.0",
+    "pyproj": "3.8.0"
+  },
+  "scripts": {
+    "sequence_model.py": "9b5b1907bdc28884e18ae1e9aa1fc9ee0b5544d87f90e26b11eea955542d35bf",
+    "temporal.py": "c535a4cd782d7f4c8bbcb7b668789c82804c51b59ada17ac84b9724e7888caf8",
+    "choose.py": "b4889a5c4bed3c695a39c532bfac3b7b088b0eb1d52bdb537198e4020b1de877",
+    "acquire.py": "3aabc6821d9eb5e4189c2fd8d3b66471ee058198af65b17e83c02ee5613ae35a",
+    "checks.py": "ebca166da32156bc4abd7ce4f70eb11f7205fb0e63db5548261675c09a43650c",
+    "scoring.py": "3a1ece94c4ffda20b9ffd9612ec3cc6ffa126ac6e13d641a7a83b1b0e6ba6047",
+    "features.py": "1a5f0094874cc89acad0e7f29341493b690e7c2f935ac1d4b8961c5313dedc61",
+    "independent.py": "15bb80947b26dce5eb683fe4098851fb591a1d3c831a328fc07884e37dd87f99",
+    "distribution.py": "79775eeeccea8f2bbf400dd812d83cc975775f9ae0ee0aaa94a135f41541cdb4",
+    "audit_results.py": "3ab25060e7ece5c5606148df1d041a9ec2e4009b2acef1ff412a896aab3bd5f4",
+    "train.py": "3f4b6da4675af6afc615fd5fded84fc51170e410b576f4a03267ae96a5b9f44b",
+    "aux_download.py": "a129f34b8fe3d506b83246762dcdca1ba49153a06aed575520e375900ef9a05b",
+    "auxiliary.py": "e304d86965be1f73c2cd653cca7112519526f1a0dcfa8cef34f2801c9a5e5f9d",
+    "expand.py": "1d28e1a3b6b0ece2485c865512675ddd3825c91dd542c2f542c84b1d0fe6477f",
+    "distribution_run.py": "7352457fe570eb846fd5c031761b6c6bd35598d4bca74d29a62c3b5d585dd9a6",
+    "neural_run.py": "f132ce46c394f19c688ec89e9d56f687e3c89925fafbb42471e85bf5d5585d15"
+  },
+  "data": {
+    "manifest.json": "ce33a6c9eaa21aa3397a5397f59800d0b51d2c60a7d95ad0ca2f3df0cae3ed01",
+    "aux/manifest.json": "ff1377dd82221b25706111f5ce6b1accdf118ab380a984612b4610f49b93934f",
+    "expansion/manifest.json": "a764e91a8394960e9d6dbfa9749bb678092ff092f03175769ae2c7d3edf8ae87",
+    "expansion/audit.json": "8d2c30f5cb9e02fec3da936f986e34bf644e7dfaf03908ad7827f7fd214a7605",
+    "expansion/regions.json": "6170bb0532888cba21c2913cca80a4be6b169179e109023d4324c9872973bc38",
+    "checks_aux.json": "4b859a505a5a34683599b4c879c0a347b109f3455637f0317c3625615d20b267",
+    "development.json": "3658244d282701b4eec46f176110bf335df36545ea910f053664ea10e021c32a"
+  },
+  "candidates": 48,
+  "training_rows_by_component": {
+    "aux_xgb": 30970,
+    "aux_compact": 30970,
+    "curve_xgb": 30970,
+    "curve_cat": 30970
+  },
+  "base_training_rows": 30970,
+  "calibration_rows": 9712,
+  "development_rows": 3866
+}

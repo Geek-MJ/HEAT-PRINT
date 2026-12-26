@@ -1,0 +1,6 @@
+{
+  "duplicate_site_year_groups": 448,
+  "numeric_conflicts_excluded": 0,
+  "clean_measurements": 383096,
+  "policy": "If measurement fields consistent, collapse one record per site-year, preserve repeat flag; exclude numeric conflicts. Metadata kept in raw source only, not selected arbitrarily."
+}

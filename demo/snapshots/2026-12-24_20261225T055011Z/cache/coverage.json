@@ -1,0 +1,112 @@
+{
+ "permian": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 1734,
+  "days_with_readings": 35,
+  "last_reading": "2026-12-24",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "eagle_ford": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 888,
+  "days_with_readings": 34,
+  "last_reading": "2026-12-24",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "kuwait": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 6090,
+  "days_with_readings": 35,
+  "last_reading": "2026-12-24",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "algeria_hassi": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 2947,
+  "days_with_readings": 36,
+  "last_reading": "2026-12-25",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "oman": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 582,
+  "days_with_readings": 35,
+  "last_reading": "2026-12-24",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "alberta": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 62,
+  "days_with_readings": 9,
+  "last_reading": "2026-12-20",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "kazakhstan": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 6,
+  "days_with_readings": 4,
+  "last_reading": "2026-12-02",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "neuquen": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 1340,
+  "days_with_readings": 35,
+  "last_reading": "2026-12-24",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "libya": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 1849,
+  "days_with_readings": 36,
+  "last_reading": "2026-12-25",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ },
+ "saudi_east": {
+  "files": 24,
+  "window_start": "2026-11-20",
+  "readings": 3590,
+  "days_with_readings": 35,
+  "last_reading": "2026-12-24",
+  "satellites": [
+   "N20",
+   "N21"
+  ]
+ }
+}

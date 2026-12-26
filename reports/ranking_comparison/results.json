@@ -1,0 +1,392 @@
+{
+  "created_utc": "2026-12-25T04:38:15+00:00",
+  "protocol_sha256": "d09e36dc062497e3d6ee57b90dc737b6aae71e04aee01ec7bc47b61d5f361324",
+  "script_sha256": "b8cc4b6bc1166188fe99776d12c6d8b0bd957d5b808be2167c6afbfe7b14e661",
+  "model_sha256": "a6622f74503e91ecad990fbac30873d2cecbb74b37c1565c36bdcd9a5b1e3c7c",
+  "cohort": {
+    "regions": 6,
+    "region_names": [
+      "mexico_central",
+      "brazil_offshore",
+      "libya_east",
+      "upper_mesopotamia",
+      "persian_gulf",
+      "east_siberia"
+    ],
+    "places": 333,
+    "origins": 13480,
+    "pairs": 9563,
+    "not_seen_again": 3917,
+    "elevated": 797,
+    "share_elevated": 0.08334204747464184,
+    "target_days": [
+      "2026-07-01",
+      "2026-09-30"
+    ]
+  },
+  "reproduction": {
+    "rows_equal_to_stored_evaluation": 13480,
+    "largest_probability_difference": 0.0,
+    "checks": {
+      "pairs are 9,563": true,
+      "elevated are 797": true,
+      "budget is 957 for every method": true,
+      "ML finds 296": true,
+      "ratio finds 201": true,
+      "ML AUROC matches the locked report": true,
+      "ratio AUROC matches the locked report": true
+    }
+  },
+  "pooled": {
+    "intensity": {
+      "auroc": 0.4999851141529767,
+      "average_precision": 0.094681090670956,
+      "reviewed": 957,
+      "elevated_found": 99,
+      "precision": 0.10344827586206896,
+      "recall": 0.12421580928481807
+    },
+    "anomaly": {
+      "auroc": 0.5831179179509288,
+      "average_precision": 0.17924370119998756,
+      "reviewed": 957,
+      "elevated_found": 201,
+      "precision": 0.21003134796238246,
+      "recall": 0.2521957340025094
+    },
+    "ml": {
+      "auroc": 0.7878460494250199,
+      "average_precision": 0.30044413598853553,
+      "reviewed": 957,
+      "elevated_found": 296,
+      "precision": 0.30929989550679204,
+      "recall": 0.3713927227101631
+    },
+    "heatprint": {
+      "auroc": 0.6944382181526607,
+      "average_precision": 0.1607768476892761,
+      "reviewed": 957,
+      "elevated_found": 112,
+      "precision": 0.11703239289446186,
+      "recall": 0.14052697616060225
+    },
+    "rise": {
+      "auroc": 0.5766485145212868,
+      "average_precision": 0.13269377795451615,
+      "reviewed": 957,
+      "elevated_found": 168,
+      "precision": 0.1755485893416928,
+      "recall": 0.2107904642409034
+    }
+  },
+  "bootstrap95": {
+    "precision": {
+      "intensity": [
+        0.07824969316341986,
+        0.13398964575435163
+      ],
+      "anomaly": [
+        0.16910080828610183,
+        0.25343262114653864
+      ],
+      "ml": [
+        0.2656992823875327,
+        0.3517554289465924
+      ],
+      "heatprint": [
+        0.09245155568588197,
+        0.1425511341013347
+      ],
+      "rise": [
+        0.1418148590539895,
+        0.20773856912609379
+      ]
+    },
+    "ml_minus": {
+      "intensity": [
+        0.1644280178211762,
+        0.25
+      ],
+      "anomaly": [
+        0.06986209943614823,
+        0.1256467464444346
+      ],
+      "heatprint": [
+        0.1578933704978958,
+        0.2242327788223112
+      ],
+      "rise": [
+        0.09901768525272332,
+        0.1731161443619561
+      ]
+    },
+    "heatprint_minus": {
+      "intensity": [
+        -0.01786092615012107,
+        0.04479752945026174
+      ],
+      "anomaly": [
+        -0.1256547290478341,
+        -0.06029811922683962
+      ],
+      "ml": [
+        -0.2242327788223112,
+        -0.15789337049789584
+      ],
+      "rise": [
+        -0.08830463768433507,
+        -0.02545631002718995
+      ]
+    }
+  },
+  "daily_tenth": {
+    "intensity": {
+      "listed": 1391,
+      "seen_again": 1028,
+      "unknown": 363,
+      "elevated_found": 98,
+      "precision_among_seen_again": 0.09533073929961089
+    },
+    "anomaly": {
+      "listed": 1391,
+      "seen_again": 921,
+      "unknown": 470,
+      "elevated_found": 195,
+      "precision_among_seen_again": 0.21172638436482086
+    },
+    "ml": {
+      "listed": 1391,
+      "seen_again": 829,
+      "unknown": 562,
+      "elevated_found": 263,
+      "precision_among_seen_again": 0.3172496984318456
+    },
+    "heatprint": {
+      "listed": 1391,
+      "seen_again": 906,
+      "unknown": 485,
+      "elevated_found": 111,
+      "precision_among_seen_again": 0.12251655629139073
+    },
+    "rise": {
+      "listed": 1391,
+      "seen_again": 970,
+      "unknown": 421,
+      "elevated_found": 150,
+      "precision_among_seen_again": 0.15463917525773196
+    }
+  },
+  "daily_ten_places": {
+    "intensity": {
+      "listed": 920,
+      "seen_again": 658,
+      "unknown": 262,
+      "elevated_found": 73,
+      "precision_among_seen_again": 0.11094224924012158
+    },
+    "anomaly": {
+      "listed": 920,
+      "seen_again": 593,
+      "unknown": 327,
+      "elevated_found": 154,
+      "precision_among_seen_again": 0.2596964586846543
+    },
+    "ml": {
+      "listed": 920,
+      "seen_again": 541,
+      "unknown": 379,
+      "elevated_found": 189,
+      "precision_among_seen_again": 0.34935304990757854
+    },
+    "heatprint": {
+      "listed": 920,
+      "seen_again": 566,
+      "unknown": 354,
+      "elevated_found": 91,
+      "precision_among_seen_again": 0.1607773851590106
+    },
+    "rise": {
+      "listed": 920,
+      "seen_again": 632,
+      "unknown": 288,
+      "elevated_found": 113,
+      "precision_among_seen_again": 0.1787974683544304
+    }
+  },
+  "by_region": {
+    "brazil_offshore": {
+      "pairs": 151,
+      "elevated": 17,
+      "intensity": {
+        "reviewed": 16,
+        "elevated_found": 3,
+        "auroc": 0.42142230026338884
+      },
+      "anomaly": {
+        "reviewed": 16,
+        "elevated_found": 5,
+        "auroc": 0.54828797190518
+      },
+      "ml": {
+        "reviewed": 16,
+        "elevated_found": 5,
+        "auroc": 0.7809482001755925
+      },
+      "heatprint": {
+        "reviewed": 16,
+        "elevated_found": 1,
+        "auroc": 0.3753292361720808
+      }
+    },
+    "east_siberia": {
+      "pairs": 1911,
+      "elevated": 142,
+      "intensity": {
+        "reviewed": 192,
+        "elevated_found": 19,
+        "auroc": 0.49163607990509484
+      },
+      "anomaly": {
+        "reviewed": 192,
+        "elevated_found": 40,
+        "auroc": 0.5900206211832897
+      },
+      "ml": {
+        "reviewed": 192,
+        "elevated_found": 71,
+        "auroc": 0.8456118281196506
+      },
+      "heatprint": {
+        "reviewed": 192,
+        "elevated_found": 66,
+        "auroc": 0.8356037866543524
+      }
+    },
+    "libya_east": {
+      "pairs": 2977,
+      "elevated": 202,
+      "intensity": {
+        "reviewed": 298,
+        "elevated_found": 28,
+        "auroc": 0.505881723307466
+      },
+      "anomaly": {
+        "reviewed": 298,
+        "elevated_found": 53,
+        "auroc": 0.5993336901257694
+      },
+      "ml": {
+        "reviewed": 298,
+        "elevated_found": 74,
+        "auroc": 0.7708143787351707
+      },
+      "heatprint": {
+        "reviewed": 298,
+        "elevated_found": 29,
+        "auroc": 0.7197805726518598
+      }
+    },
+    "mexico_central": {
+      "pairs": 517,
+      "elevated": 83,
+      "intensity": {
+        "reviewed": 52,
+        "elevated_found": 14,
+        "auroc": 0.5231108766864694
+      },
+      "anomaly": {
+        "reviewed": 52,
+        "elevated_found": 16,
+        "auroc": 0.47210038309921715
+      },
+      "ml": {
+        "reviewed": 52,
+        "elevated_found": 24,
+        "auroc": 0.735328410415857
+      },
+      "heatprint": {
+        "reviewed": 52,
+        "elevated_found": 22,
+        "auroc": 0.5631558492032647
+      }
+    },
+    "persian_gulf": {
+      "pairs": 3671,
+      "elevated": 343,
+      "intensity": {
+        "reviewed": 368,
+        "elevated_found": 34,
+        "auroc": 0.4606558540311729
+      },
+      "anomaly": {
+        "reviewed": 368,
+        "elevated_found": 90,
+        "auroc": 0.5986273372673245
+      },
+      "ml": {
+        "reviewed": 368,
+        "elevated_found": 110,
+        "auroc": 0.7663626233460418
+      },
+      "heatprint": {
+        "reviewed": 368,
+        "elevated_found": 54,
+        "auroc": 0.6321817531957838
+      }
+    },
+    "upper_mesopotamia": {
+      "pairs": 336,
+      "elevated": 10,
+      "intensity": {
+        "reviewed": 34,
+        "elevated_found": 2,
+        "auroc": 0.5918711656441717
+      },
+      "anomaly": {
+        "reviewed": 34,
+        "elevated_found": 3,
+        "auroc": 0.561963190184049
+      },
+      "ml": {
+        "reviewed": 34,
+        "elevated_found": 7,
+        "auroc": 0.8929447852760736
+      },
+      "heatprint": {
+        "reviewed": 34,
+        "elevated_found": 6,
+        "auroc": 0.762883435582822
+      }
+    }
+  },
+  "queue_tiers": {
+    "review_first": {
+      "pairs": 1828,
+      "elevated": 217,
+      "share_elevated": 0.1187089715536105
+    },
+    "routine_observed": {
+      "pairs": 6554,
+      "elevated": 372,
+      "share_elevated": 0.05675923100396704
+    },
+    "watch": {
+      "pairs": 1181,
+      "elevated": 208,
+      "share_elevated": 0.17612193056731584
+    }
+  },
+  "review_first_routes": {
+    "confirmed_rise": {
+      "pairs": 263,
+      "elevated": 105,
+      "share_elevated": 0.39923954372623577
+    },
+    "persistent_uncatalogued": {
+      "pairs": 1565,
+      "elevated": 112,
+      "share_elevated": 0.07156549520766774
+    }
+  },
+  "limits": "Environmental violations, flaring confirmed on the ground, source identity, emissions, or the usefulness of the full evidence file. No ground-truth investigation verdicts exist."
+}

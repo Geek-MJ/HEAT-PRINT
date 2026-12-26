@@ -1,0 +1,47 @@
+{
+  "generated_at_utc": "2026-12-24T21:45:26.464748+00:00",
+  "origin_date": "2026-12-23",
+  "region_status": {
+    "permian": {
+      "observed_cells": 15,
+      "eligible": 6
+    },
+    "eagle_ford": {
+      "observed_cells": 6,
+      "eligible": 2
+    },
+    "kuwait": {
+      "observed_cells": 82,
+      "eligible": 71
+    },
+    "algeria_hassi": {
+      "observed_cells": 12,
+      "eligible": 12
+    },
+    "oman": {
+      "observed_cells": 7,
+      "eligible": 6
+    },
+    "alberta": {
+      "observed_cells": 0,
+      "eligible": 0
+    },
+    "kazakhstan": {
+      "observed_cells": 0,
+      "eligible": 0
+    },
+    "neuquen": {
+      "observed_cells": 25,
+      "eligible": 18
+    },
+    "libya": {
+      "observed_cells": 19,
+      "eligible": 19
+    },
+    "saudi_east": {
+      "observed_cells": 28,
+      "eligible": 25
+    }
+  },
+  "warning": "Experimental conditional forecast; separate NOAA and SNPP observation families, no non-detection zeroes; no site attribution; interval coverage not guaranteed in unseen geography."
+}

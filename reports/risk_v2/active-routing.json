@@ -1,0 +1,11 @@
+{
+  "changed": 153,
+  "regional_v2_noaa": 153,
+  "priority_changes": 11,
+  "permian_catboost_v1": 12,
+  "unavailable": 29,
+  "v1_snapshot_retained": true,
+  "risk_v2_active": true,
+  "all_frozen_and_active_hashes_match": true,
+  "cases": 194
+}

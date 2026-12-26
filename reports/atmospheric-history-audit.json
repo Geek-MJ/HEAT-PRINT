@@ -1,0 +1,15 @@
+{
+  "copernicus_rows": 2446,
+  "copernicus_valid_rows": 2302,
+  "copernicus_by_source": {
+    "S5P": 2208,
+    "S2": 238
+  },
+  "cams_rows": 61304,
+  "cams_by_kind": {
+    "reanalysis": 48224,
+    "issued_forecast": 13080
+  },
+  "errors": [],
+  "note": "No units mixed. Reanalysis retrospective; forecast initialization and lead times must be checked before joining. S5P retrieval publication latency must be respected before operational forecasting. Regional averages do not identify individual facilities."
+}

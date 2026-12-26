@@ -1,0 +1,25 @@
+{
+  "task": "Same conditional next-day observed median FRP task as original benchmark",
+  "status": "Exploratory post-benchmark comparison; original test already seen; no independent confirmation and no change to original selection",
+  "counts": {
+    "train": 1903,
+    "validation": 834,
+    "test": 970
+  },
+  "model": "TemporalFusionLSTM",
+  "parameters": 39009,
+  "best_epoch": 28,
+  "validation": {
+    "mae_mw": 0.7405181527137756,
+    "rmse_mw": 3.335930585861206,
+    "r2": 0.15284669399261475,
+    "mae_log1p": 0.2050953209400177
+  },
+  "exploratory_test": {
+    "mae_mw": 0.6423167586326599,
+    "rmse_mw": 1.0523518323898315,
+    "r2": 0.517074704170227,
+    "mae_log1p": 0.20765277743339539
+  },
+  "fit_seconds": 2.5919570922851562
+}

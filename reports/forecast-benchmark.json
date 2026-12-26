@@ -1,0 +1,156 @@
+{
+  "task": "Forecast next calendar day observed cell median FRP (MW), conditional on at least one detection on both days; no forecast of actual gas volume or event occurrence",
+  "split_by": "target_date; train Jan-Aug, validation Sep-Oct, final test Nov-Dec 2025",
+  "features": [
+    "frp_median",
+    "frp_max",
+    "frp_mean",
+    "detections",
+    "night_share",
+    "high_conf_share",
+    "prior_count",
+    "days_since_prev",
+    "year_sin",
+    "year_cos",
+    "grid_x",
+    "grid_y",
+    "frp_median_lag1",
+    "detections_lag1",
+    "frp_median_lag2",
+    "detections_lag2",
+    "frp_median_lag3",
+    "detections_lag3",
+    "frp_median_lag4",
+    "detections_lag4",
+    "frp_median_lag5",
+    "detections_lag5",
+    "frp_median_lag6",
+    "detections_lag6",
+    "days_ago1",
+    "days_ago2",
+    "days_ago3",
+    "days_ago4",
+    "days_ago5",
+    "days_ago6",
+    "rolling_mean_3",
+    "rolling_median_3",
+    "rolling_mean_7",
+    "rolling_median_7",
+    "rolling_mean_14",
+    "rolling_median_14"
+  ],
+  "counts": {
+    "train": 1903,
+    "validation": 834,
+    "test": 970
+  },
+  "model_selection": "minimum validation MAE in original MW units",
+  "winner": "RandomForest",
+  "baseline": "Rolling median (7 observations)",
+  "models": {
+    "Persistence": {
+      "validation": {
+        "mae_mw": 0.7990107913669064,
+        "rmse_mw": 3.0280097053641315,
+        "r2": 0.30202084345448,
+        "mae_log1p": 0.21887915661049534
+      },
+      "test": {
+        "mae_mw": 0.7408969072164949,
+        "rmse_mw": 1.2665339707126184,
+        "r2": 0.30049352590746825,
+        "mae_log1p": 0.23366007112838988
+      },
+      "test_heldout": true,
+      "fit_seconds": 0
+    },
+    "Rolling median (7 observations)": {
+      "validation": {
+        "mae_mw": 0.7261690647482014,
+        "rmse_mw": 2.8639104522553023,
+        "r2": 0.37562314338284886,
+        "mae_log1p": 0.20247782875763448
+      },
+      "test": {
+        "mae_mw": 0.6361030927835052,
+        "rmse_mw": 1.047307630639573,
+        "r2": 0.5216931635955004,
+        "mae_log1p": 0.20871841597462487
+      },
+      "test_heldout": true,
+      "fit_seconds": 0
+    },
+    "Ridge": {
+      "validation": {
+        "mae_mw": 0.8387157390695122,
+        "rmse_mw": 3.612182722998756,
+        "r2": 0.006729927741742414,
+        "mae_log1p": 0.2149147151311066
+      },
+      "test": {
+        "mae_mw": 0.6574509025310378,
+        "rmse_mw": 1.127547183310837,
+        "r2": 0.4455945364909345,
+        "mae_log1p": 0.21108959452825515
+      },
+      "test_heldout": true,
+      "fit_seconds": 0.021514177322387695
+    },
+    "HistGradientBoosting": {
+      "validation": {
+        "mae_mw": 0.7495322704558632,
+        "rmse_mw": 3.376176892911465,
+        "r2": 0.13228258388624636,
+        "mae_log1p": 0.2071574929609462
+      },
+      "test": {
+        "mae_mw": 0.6640553694756542,
+        "rmse_mw": 1.1233641774458034,
+        "r2": 0.4497004038880601,
+        "mae_log1p": 0.21433830784379904
+      },
+      "test_heldout": true,
+      "fit_seconds": 0.2407209873199463
+    },
+    "RandomForest": {
+      "validation": {
+        "mae_mw": 0.7174078423725669,
+        "rmse_mw": 3.2957387781043126,
+        "r2": 0.17313712719609675,
+        "mae_log1p": 0.19674297985657935
+      },
+      "test": {
+        "mae_mw": 0.638822439879207,
+        "rmse_mw": 1.0865128385619442,
+        "r2": 0.4852127552482477,
+        "mae_log1p": 0.20577293263999827
+      },
+      "test_heldout": true,
+      "fit_seconds": 3.581963062286377
+    },
+    "TemporalFusionGRU": {
+      "validation": {
+        "mae_mw": 0.7212890184754661,
+        "rmse_mw": 3.2928078992571677,
+        "r2": 0.17460712072053075,
+        "mae_log1p": 0.1978584626118117
+      },
+      "test": {
+        "mae_mw": 0.6370744935040622,
+        "rmse_mw": 1.0582826420301654,
+        "r2": 0.5116160327438524,
+        "mae_log1p": 0.20540367979388177
+      },
+      "test_heldout": true,
+      "fit_seconds": 1.9453420639038086
+    }
+  },
+  "neural_parameters": 31713,
+  "neural_best_epoch": 20,
+  "test_mae_improvement_vs_baseline_mw": -0.002719347095701692,
+  "date_block_bootstrap_95pct_ci_mw": [
+    -0.030928108184156373,
+    0.02652472854666868
+  ],
+  "limitations": "Sample conditional on detections both days; no coverage/absence labels, fixed pilot only. Observed FRP is not flare volume. No temporal gas features due to insufficient aligned history. No test tuning."
+}

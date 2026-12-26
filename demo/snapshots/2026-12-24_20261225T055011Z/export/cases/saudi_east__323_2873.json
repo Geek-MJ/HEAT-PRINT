@@ -1,0 +1,104 @@
+{
+  "risk_model_version": "unavailable",
+  "case_id": "saudi_east__323_2873",
+  "region": "saudi_east",
+  "cell_id": "323_2873",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 25.969540647271447,
+  "longitude": 49.236996956750986,
+  "observation_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "priority": "insufficient_history",
+  "reason": "Not enough earlier observed days",
+  "next_step": "Acquire more observations before ranking.",
+  "latest_observed_mw": 24.6,
+  "prior_7_observed_median_mw": null,
+  "prior_observation_days": 0,
+  "historical_max_mw": null,
+  "historical_p90_mw": null,
+  "recent_distinct_observed_days": 1,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "near_catalog",
+  "latest_catalog": {
+    "distance_m": 274.1909333918819,
+    "catalog_id": "s_9265",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": 12.9709681404535,
+    "pixel_observed_utc": "2026-12-24T09:17:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 274.1909333918819,
+    "catalog_id": "s_9265",
+    "year": 2023,
+    "pixel_observed_utc": "2026-12-24T09:17:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Ain dar Oil Field (Saudi Arabia)",
+    "id": "L100000319627",
+    "distance_km": 18.812283027257422,
+    "location_accuracy": "approximate",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": null,
+  "risk_rank_within_region_sensor": null,
+  "risk_eligible_count": 34,
+  "forecast": {
+    "value_mw": null,
+    "target_date": "2026-12-25",
+    "interval_low_mw": null,
+    "interval_high_mw": null,
+    "historical_interval_nominal": null,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Insufficient observation history",
+    "status": "unavailable",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [],
+  "cautions": [
+    "A 2012\u20132025 catalog flare estimate is within 274 m of at least one recent recorded pixel; source attribution is unverified.",
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day.",
+    "Fewer than five earlier observed days; no learned forecast should be trusted."
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "observed_median_mw": 24.6,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-24T09:17:00+00:00",
+      "latitude": 25.96654,
+      "longitude": 49.23235,
+      "satellite": "N20",
+      "confidence": "l",
+      "frp_mw": 24.6,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-20_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "saudi_east",
+      "day": "2026-12-24",
+      "lon": 49.236996956750986,
+      "lat": 25.969540647271447
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 279
+}

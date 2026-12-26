@@ -1,0 +1,119 @@
+{
+  "task": "Identical V1 next-day elevated observed FRP criterion. All paired 1 km NOAA-20/21 observation days with >=5 earlier observed days. No imputed unobserved values. No score-based region filtering.",
+  "scope": "Second external cohort, report both experiments. Six previously unused 3-by-3 degree tiles. 2023 flare catalog used only to select study areas. Test July 1 to September 30 2026 after June history. No fitting, calibration or threshold selection from these regions or previously opened V1/V2 tests.",
+  "design": "One highest total 2023 BCM tile per predetermined broad geographic box, at least ten unique catalog coordinates and 0.25 degree buffer from previous boxes. Geographic boxes are search windows, not national boundaries. No selection using any test labels.",
+  "windows": [
+    [
+      -130,
+      15,
+      -52,
+      65
+    ],
+    [
+      -83,
+      -55,
+      -35,
+      15
+    ],
+    [
+      -17,
+      -35,
+      42,
+      35
+    ],
+    [
+      -12,
+      36,
+      45,
+      68
+    ],
+    [
+      45,
+      15,
+      90,
+      68
+    ],
+    [
+      90,
+      -46,
+      155,
+      64
+    ]
+  ],
+  "downloads": {
+    "mexico_central": [
+      "test",
+      [
+        -99,
+        18,
+        -96,
+        21
+      ],
+      32614,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "brazil_offshore": [
+      "test",
+      [
+        -45,
+        -27,
+        -42,
+        -24
+      ],
+      32723,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "libya_east": [
+      "test",
+      [
+        21,
+        27,
+        24,
+        30
+      ],
+      32634,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "upper_mesopotamia": [
+      "test",
+      [
+        39,
+        36,
+        42,
+        39
+      ],
+      32637,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "persian_gulf": [
+      "test",
+      [
+        51,
+        27,
+        54,
+        30
+      ],
+      32639,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "east_siberia": [
+      "test",
+      [
+        105,
+        57,
+        108,
+        60
+      ],
+      32648,
+      "2026-06-01",
+      "2026-09-30"
+    ]
+  },
+  "primary": "Pooled classification accuracy at full paired coverage, 95% target. Also report score for every region including any with zero pairs, always-normal, frozen V1 and V2, false alarms, recall, precision, AP, top 10%, AUROC and paired 7-day block uncertainty. No tuning on this test.",
+  "data": "Standard NASA FIRMS VIIRS NOAA-20 and -21 for predictions and targets plus separate S-NPP predictor data through the UTC origin only."
+}

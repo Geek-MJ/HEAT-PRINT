@@ -1,0 +1,116 @@
+{
+  "task": "Next UTC day with paired NOAA-20/21 detections in a 1 km cell, >=5 earlier observed days. Median FRP >=2x origin rolling seven-observation median and >=1 MW above it. Missing tomorrow excluded from scores.",
+  "source": "NASA FIRMS VIIRS_NOAA20_SP and VIIRS_NOAA21_SP. Retrospective archive, no NRT or SNPP outcomes.",
+  "split": "Model fitting through 2025-08-31. Probability calibration 2025-09-01 to 2025-11-30. Decision threshold and model development 2026-01-01 to 2026-03-31. Independent test on all four new regions, 2026-07-01 through 2026-09-30, June available for history. V1 holdouts and transfer regions excluded.",
+  "target": "95% pooled accuracy at full eligible coverage. Report majority baseline, recall, precision, confusion counts, AUROC, AP, top-decile precision, Brier and regional results. Never drop hard regions, alter label or tune on final outcomes. Report a secondary operating point for alerting.",
+  "downloads": {
+    "uae": [
+      "fit",
+      [
+        52,
+        22.5,
+        55,
+        25.5
+      ],
+      32639,
+      "2025-04-01",
+      "2025-11-30"
+    ],
+    "kuwait": [
+      "fit",
+      [
+        46.5,
+        28.5,
+        48.5,
+        30.5
+      ],
+      32638,
+      "2025-07-01",
+      "2025-11-30"
+    ],
+    "algeria_hassi": [
+      "fit",
+      [
+        4.5,
+        30,
+        6.5,
+        32
+      ],
+      32631,
+      "2025-07-01",
+      "2025-11-30"
+    ],
+    "kirkuk": [
+      "dev",
+      [
+        43,
+        34,
+        45.5,
+        36.5
+      ],
+      32638,
+      "2025-12-01",
+      "2026-03-31"
+    ],
+    "suez": [
+      "dev",
+      [
+        32,
+        27,
+        34,
+        30
+      ],
+      32636,
+      "2025-12-01",
+      "2026-03-31"
+    ],
+    "campeche": [
+      "test",
+      [
+        -94,
+        17.5,
+        -91,
+        20.5
+      ],
+      32615,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "monagas": [
+      "test",
+      [
+        -65,
+        8,
+        -62,
+        11
+      ],
+      32620,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "khuzestan": [
+      "test",
+      [
+        48.8,
+        30.6,
+        51,
+        32.6
+      ],
+      32639,
+      "2026-06-01",
+      "2026-09-30"
+    ],
+    "west_siberia": [
+      "test",
+      [
+        73,
+        59,
+        77,
+        62
+      ],
+      32643,
+      "2026-06-01",
+      "2026-09-30"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "boost_blend",
+  "weights": {
+    "xgb_full": 0.25,
+    "cat_compact": 0.25,
+    "cat_full": 0.25,
+    "xgb_shallow": 0.25
+  },
+  "thresholds": {
+    "accuracy": 0.41,
+    "review": 0.18
+  },
+  "sha": "a6622f74503e91ecad990fbac30873d2cecbb74b37c1565c36bdcd9a5b1e3c7c",
+  "reason": "No S-NPP observations in current NRT archive. Same V2 forward selection rule, NOAA-only branch chosen on development before six-region evaluation.",
+  "development": {
+    "n": 3866,
+    "positive": 249,
+    "prevalence": 0.0644076564924987,
+    "always_normal": 0.9355923435075013,
+    "auroc": 0.8194947331487964,
+    "ap": 0.2855739816113273,
+    "brier": 0.05259117177668825,
+    "top_k": 387,
+    "top_hits": 108,
+    "top_precision": 0.27906976744186046,
+    "top_recall": 0.43373493975903615,
+    "accuracy": {
+      "n": 3866,
+      "tp": 34,
+      "fp": 20,
+      "tn": 3597,
+      "fn": 215,
+      "accuracy": 0.9392136575271599,
+      "recall": 0.13654618473895583,
+      "precision": 0.6296296296296297,
+      "specificity": 0.9944705557091512,
+      "balanced_accuracy": 0.5655083702240535,
+      "f1": 0.22442244224422442,
+      "cutoff": 0.41
+    },
+    "review": {
+      "n": 3866,
+      "tp": 93,
+      "fp": 185,
+      "tn": 3432,
+      "fn": 156,
+      "accuracy": 0.9117951370926022,
+      "recall": 0.37349397590361444,
+      "precision": 0.3345323741007194,
+      "specificity": 0.9488526403096489,
+      "balanced_accuracy": 0.6611733081066317,
+      "f1": 0.35294117647058826,
+      "cutoff": 0.18
+    }
+  }
+}

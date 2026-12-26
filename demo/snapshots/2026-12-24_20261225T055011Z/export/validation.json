@@ -1,0 +1,27 @@
+{
+ "checks_passed": 20,
+ "checks_total": 20,
+ "checks": {
+  "schema complete": true,
+  "unique case ids": true,
+  "queue and case files agree": true,
+  "counts match summary": true,
+  "every observed cell exported": true,
+  "every monitored region reported": true,
+  "queue ranks contiguous": true,
+  "one observation date": true,
+  "pixels belong to the observation date": true,
+  "latest median matches pixels": true,
+  "history has no future dates": true,
+  "coordinates inside monitored regions": true,
+  "known model routes only": true,
+  "probabilities bounded": true,
+  "no forecast without history": true,
+  "forecast intervals and target date valid": true,
+  "limits stated on every case": true,
+  "observation date is the last complete UTC day": true,
+  "no observation after retrieval": true,
+  "every requested file present": true
+ },
+ "interpretation": "Contract/integrity checks, not scientific accuracy or evidence of violations."
+}

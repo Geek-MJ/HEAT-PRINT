@@ -1,0 +1,23 @@
+{
+  "version": "heatprint-ai-v1-2026-12-24",
+  "artifacts": {
+    "models/snpp_aux_full/temporal_residual.pt": "4e49587bb5742b335837aec1163905351ada9f1d89bffbf6308aa81421e4a1ad",
+    "models/snpp_aux_full/temporal_preprocessor.joblib": "62281cbabb5792246539f56c4396055fd3019e7ac2c622671d3f08f7e59e5350",
+    "models/snpp_aux_full/XGB_MAE_recentweighted.joblib": "50d10c5d0fad986b7316549f296895f579c795c7e7607d92d62377d9ae52f1fb",
+    "models/snpp_aux_full/selection.json": "84ae7563194c65b0c32021714d31b82cbf763c23b2dc96fe64815c6a59b86e87",
+    "models/elevated_activity/risk_bundle.joblib": "30ea83397532c43f3ef8d8809b428feee5f4b00ec4eb8ec1d478cf11355c045e",
+    "models/global_engine/global_bundle.joblib": "e7d23bce175a724219bfeb124ff4c6ba75a69347880a6a06d29ecc6d51da98af",
+    "ml/28_investigation_engine.py": "9e8207922f0dffc6f7f75f02e5b0ce4bea53e54b4451c5c153dadfead4e7469b",
+    "ml/29_frozen_track_record.py": "81c50ae5f62b38d860c9691fcc27aea20677b7bebbe03e1ffd5b86682ed9c722",
+    "ml/30_validate_investigation.py": "07407ed59551819dedbfa39d39ed80d88bc1403b579de1c1c5bd6efb70255a81",
+    "ml/31_export_replay.py": "bd56eee0c74f75810164a0a171c871d21a1342859c25960e9bb47a4fd60747ab"
+  },
+  "reports": [
+    "reports/final-holdout-benchmark.json",
+    "reports/final-risk-holdout-benchmark.json",
+    "reports/global-engine-benchmark.json",
+    "reports/frozen-ai-track-record.json",
+    "reports/investigation-validation.json"
+  ],
+  "decision": "Freeze after measured geographic and chronological benchmarks; no new model selection on opened holdouts."
+}

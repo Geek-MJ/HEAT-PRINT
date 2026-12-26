@@ -1,0 +1,232 @@
+{
+  "risk_model_version": "permian_catboost_v1",
+  "case_id": "permian__661_3554",
+  "region": "permian",
+  "cell_id": "661_3554",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 32.115311107407905,
+  "longitude": -103.28816291983588,
+  "observation_date": "2026-12-23",
+  "generated_utc": "2026-12-24T21:45:26.464748+00:00",
+  "priority": "watch",
+  "reason": "Elevated forecast rank or catalog context warrants observation",
+  "next_step": "Wait for another clear satellite pass and compare source records.",
+  "latest_observed_mw": 0.87,
+  "prior_7_observed_median_mw": 6.64,
+  "prior_observation_days": 21,
+  "historical_max_mw": 17.26,
+  "historical_p90_mw": 8.73,
+  "recent_distinct_observed_days": 4,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "near_catalog",
+  "latest_catalog": {
+    "distance_m": 268.26650267084005,
+    "catalog_id": "s_17132",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": 0.2072276448603,
+    "pixel_observed_utc": "2026-12-08T08:54:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 268.26650267084005,
+    "catalog_id": "s_17132",
+    "year": 2022,
+    "pixel_observed_utc": "2026-12-08T08:54:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Phantom (Wolfcamp) - Ameredev Operating Oil and Gas Asset (Texas, United States)",
+    "id": "L100000321959",
+    "distance_km": 16.791937498325588,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": 0.11214857711219228,
+  "risk_rank_within_region_sensor": 2,
+  "risk_eligible_count": 12,
+  "forecast": {
+    "value_mw": 2.2726190090179443,
+    "target_date": "2026-12-24",
+    "interval_low_mw": 0.8422265362739563,
+    "interval_high_mw": 3.7030114817619326,
+    "historical_interval_nominal": 0.9,
+    "pilot_holdout_empirical_coverage": 0.8584236085169966,
+    "model": "SNPP auxiliary trained TCN-attention/XGB; CatBoost risk (Permian NOAA pilot)",
+    "status": "retrospective_same_target_day_conditional",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "Conditional elevated-activity model rank 2 of 12 eligible cells in this region and sensor family."
+  ],
+  "cautions": [
+    "A 2012\u20132025 catalog flare estimate is within 268 m of at least one recent recorded pixel; source attribution is unverified.",
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day.",
+    "An earlier observed day reached 17.26 MW, at least as high as today."
+  ],
+  "timeline": [
+    {
+      "date": "2021-08-06",
+      "observed_median_mw": 1.58,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2021-08-11",
+      "observed_median_mw": 3.7,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.58
+    },
+    {
+      "date": "2021-10-06",
+      "observed_median_mw": 1.84,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.64
+    },
+    {
+      "date": "2021-10-31",
+      "observed_median_mw": 2.94,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.84
+    },
+    {
+      "date": "2021-12-04",
+      "observed_median_mw": 0.42,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.39
+    },
+    {
+      "date": "2022-03-04",
+      "observed_median_mw": 1.47,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.84
+    },
+    {
+      "date": "2022-08-04",
+      "observed_median_mw": 1.51,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.71
+    },
+    {
+      "date": "2023-07-12",
+      "observed_median_mw": 3.36,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.58
+    },
+    {
+      "date": "2023-11-01",
+      "observed_median_mw": 0.89,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.84
+    },
+    {
+      "date": "2024-04-11",
+      "observed_median_mw": 1.54,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.51
+    },
+    {
+      "date": "2024-05-01",
+      "observed_median_mw": 5.08,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.51
+    },
+    {
+      "date": "2024-07-06",
+      "observed_median_mw": 2.38,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.51
+    },
+    {
+      "date": "2024-07-29",
+      "observed_median_mw": 0.95,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.54
+    },
+    {
+      "date": "2025-02-19",
+      "observed_median_mw": 1.04,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.54
+    },
+    {
+      "date": "2026-08-10",
+      "observed_median_mw": 17.26,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.54
+    },
+    {
+      "date": "2026-08-24",
+      "observed_median_mw": 3.96,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.54
+    },
+    {
+      "date": "2026-09-03",
+      "observed_median_mw": 8.73,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.38
+    },
+    {
+      "date": "2026-09-08",
+      "observed_median_mw": 14.28,
+      "pixel_count": 1,
+      "prior_reference_mw": 3.96
+    },
+    {
+      "date": "2026-12-08",
+      "observed_median_mw": 6.64,
+      "pixel_count": 1,
+      "prior_reference_mw": 3.96
+    },
+    {
+      "date": "2026-12-10",
+      "observed_median_mw": 1.39,
+      "pixel_count": 1,
+      "prior_reference_mw": 6.64
+    },
+    {
+      "date": "2026-12-14",
+      "observed_median_mw": 2.73,
+      "pixel_count": 1,
+      "prior_reference_mw": 6.64
+    },
+    {
+      "date": "2026-12-23",
+      "observed_median_mw": 0.87,
+      "pixel_count": 1,
+      "prior_reference_mw": 6.64
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-23T08:30:00+00:00",
+      "latitude": 32.11408,
+      "longitude": -103.28941,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp_mw": 0.87,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-19_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "permian",
+      "day": "2026-12-23",
+      "lon": -103.28816291983588,
+      "lat": 32.115311107407905
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 65
+}

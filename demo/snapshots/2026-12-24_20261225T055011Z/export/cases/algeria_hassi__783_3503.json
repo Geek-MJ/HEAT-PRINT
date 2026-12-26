@@ -1,0 +1,207 @@
+{
+  "risk_model_version": "regional_v2_noaa",
+  "case_id": "algeria_hassi__783_3503",
+  "region": "algeria_hassi",
+  "cell_id": "783_3503",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 31.631754746460352,
+  "longitude": 5.98891733056773,
+  "observation_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "priority": "routine_observed",
+  "reason": "No escalation or priority condition met",
+  "next_step": "Continue monitoring; not a determination of safety.",
+  "latest_observed_mw": 0.44,
+  "prior_7_observed_median_mw": 0.56,
+  "prior_observation_days": 14,
+  "historical_max_mw": 0.83,
+  "historical_p90_mw": 0.801,
+  "recent_distinct_observed_days": 12,
+  "today_pixel_count": 3,
+  "today_approx_pass_count": 3,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "near_catalog",
+  "latest_catalog": {
+    "distance_m": 243.2683542179628,
+    "catalog_id": "m_315",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": 132.104050559722,
+    "pixel_observed_utc": "2026-12-21T00:41:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 243.2683542179628,
+    "catalog_id": "m_315",
+    "year": 2016,
+    "pixel_observed_utc": "2026-12-21T00:41:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Hassi Messaoud Oil and Gas Field (Algeria)",
+    "id": "L100000312632",
+    "distance_km": 6.777467420194226,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": 0.00807036695675114,
+  "risk_rank_within_region_sensor": 32,
+  "risk_eligible_count": 33,
+  "forecast": {
+    "value_mw": 0.48,
+    "target_date": "2026-12-25",
+    "interval_low_mw": 0.0,
+    "interval_high_mw": 1.5186122945830798,
+    "historical_interval_nominal": 0.9,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Rolling historical median with NOAA-only XGBoost/CatBoost risk blend (V2, experimental NRT transfer)",
+    "status": "retrospective_same_target_day_conditional",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "Corroboration: 3 approximate independent satellite passes today; 0 earlier elevated observed days within 30 days."
+  ],
+  "cautions": [
+    "A 2012\u20132025 catalog flare estimate is within 243 m of at least one recent recorded pixel; source attribution is unverified.",
+    "An earlier observed day reached 0.83 MW, at least as high as today."
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-22",
+      "observed_median_mw": 0.5,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2026-11-23",
+      "observed_median_mw": 0.54,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.5
+    },
+    {
+      "date": "2026-11-24",
+      "observed_median_mw": 0.33,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.52
+    },
+    {
+      "date": "2026-11-27",
+      "observed_median_mw": 0.45,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.5
+    },
+    {
+      "date": "2026-11-28",
+      "observed_median_mw": 0.69,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.475
+    },
+    {
+      "date": "2026-12-01",
+      "observed_median_mw": 0.78,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.5
+    },
+    {
+      "date": "2026-12-05",
+      "observed_median_mw": 0.56,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.52
+    },
+    {
+      "date": "2026-12-06",
+      "observed_median_mw": 0.81,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.54
+    },
+    {
+      "date": "2026-12-08",
+      "observed_median_mw": 0.31,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.56
+    },
+    {
+      "date": "2026-12-12",
+      "observed_median_mw": 0.48,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.56
+    },
+    {
+      "date": "2026-12-13",
+      "observed_median_mw": 0.56,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.56
+    },
+    {
+      "date": "2026-12-17",
+      "observed_median_mw": 0.83,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.56
+    },
+    {
+      "date": "2026-12-21",
+      "observed_median_mw": 0.475,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.56
+    },
+    {
+      "date": "2026-12-22",
+      "observed_median_mw": 0.77,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.56
+    },
+    {
+      "date": "2026-12-24",
+      "observed_median_mw": 0.44,
+      "pixel_count": 3,
+      "prior_reference_mw": 0.56
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-24T01:26:00+00:00",
+      "latitude": 31.63399,
+      "longitude": 5.98864,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp_mw": 0.44,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-20_5d.csv"
+    },
+    {
+      "observed_utc": "2026-12-24T00:28:00+00:00",
+      "latitude": 31.63344,
+      "longitude": 5.98754,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 0.98,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-20_5d.csv"
+    },
+    {
+      "observed_utc": "2026-12-24T02:08:00+00:00",
+      "latitude": 31.63124,
+      "longitude": 5.98799,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 0.43,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-20_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "algeria_hassi",
+      "day": "2026-12-24",
+      "lon": 5.98891733056773,
+      "lat": 31.631754746460352
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 249
+}

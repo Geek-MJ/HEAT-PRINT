@@ -1,0 +1,41 @@
+{
+  "selected": "rolling",
+  "dev_geography": "kazakhstan",
+  "development": {
+    "rolling": {
+      "pairs": 144,
+      "mae_mw": 0.6959375,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": 0.0
+    },
+    "direct": {
+      "pairs": 144,
+      "mae_mw": 0.719122508664926,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": -0.033314785688263626
+    },
+    "residual": {
+      "pairs": 144,
+      "mae_mw": 0.704255810938216,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": -0.011952669511581249
+    },
+    "blend": {
+      "pairs": 144,
+      "mae_mw": 0.7091679559700848,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": -0.019010982983507452
+    }
+  },
+  "train_pairs": 41054,
+  "calibration_pairs": 4567,
+  "train_regions": {
+    "permian": 27073,
+    "kuwait": 7951,
+    "algeria_hassi": 5209,
+    "oman": 481,
+    "eagle_ford": 340
+  },
+  "interval_q90_relative": 0.7017650639074864,
+  "scope": "Regional geographic tests; no claim of worldwide validated site-level generalization. Prior Basra diagnostic overlaps Kuwait training bbox; not a new geographic holdout."
+}

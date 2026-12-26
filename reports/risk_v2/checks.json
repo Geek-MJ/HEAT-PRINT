@@ -1,0 +1,128 @@
+{
+  "frozen_hashes": 10,
+  "separated_regions": [
+    "campeche",
+    "monagas",
+    "khuzestan",
+    "west_siberia"
+  ],
+  "v1_parity": {
+    "n": 72729,
+    "features": 113
+  },
+  "targets": {
+    "permian": {
+      "records": 72729,
+      "pairs": 16465,
+      "events": 1189
+    },
+    "eagle_ford": {
+      "records": 1922,
+      "pairs": 372,
+      "events": 32
+    },
+    "kuwait": {
+      "records": 20453,
+      "pairs": 13062,
+      "events": 1139
+    },
+    "algeria_hassi": {
+      "records": 13062,
+      "pairs": 8518,
+      "events": 847
+    },
+    "oman": {
+      "records": 680,
+      "pairs": 388,
+      "events": 35
+    },
+    "alberta": {
+      "records": 489,
+      "pairs": 3,
+      "events": 0
+    },
+    "kazakhstan": {
+      "records": 778,
+      "pairs": 190,
+      "events": 10
+    },
+    "uae": {
+      "records": 7240,
+      "pairs": 3135,
+      "events": 453
+    },
+    "kirkuk": {
+      "records": 5333,
+      "pairs": 2627,
+      "events": 221
+    },
+    "suez": {
+      "records": 1445,
+      "pairs": 727,
+      "events": 21
+    }
+  },
+  "prefix": [
+    {
+      "region": "kirkuk",
+      "cutoff": "2026-02-08",
+      "observed_days": 3004,
+      "n_features": 372,
+      "aux": false
+    },
+    {
+      "region": "suez",
+      "cutoff": "2026-03-10",
+      "observed_days": 1221,
+      "n_features": 372,
+      "aux": false
+    },
+    {
+      "region": "uae",
+      "cutoff": "2025-08-15",
+      "observed_days": 4155,
+      "n_features": 372,
+      "aux": false
+    }
+  ],
+  "fit": {
+    "pairs": 30970,
+    "events": 2810,
+    "first": "2018-04-09",
+    "last": "2025-08-31",
+    "regions": [
+      "alberta",
+      "algeria_hassi",
+      "eagle_ford",
+      "kazakhstan",
+      "kuwait",
+      "oman",
+      "permian",
+      "uae"
+    ]
+  },
+  "cal": {
+    "pairs": 9712,
+    "events": 833,
+    "first": "2025-09-01",
+    "last": "2025-11-30",
+    "regions": [
+      "algeria_hassi",
+      "kuwait",
+      "permian",
+      "uae"
+    ]
+  },
+  "dev": {
+    "pairs": 3866,
+    "events": 249,
+    "first": "2026-01-01",
+    "last": "2026-03-31",
+    "regions": [
+      "kirkuk",
+      "permian",
+      "suez"
+    ]
+  },
+  "status": "pass"
+}

@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-12-24T21:05:28.502766+00:00",
+  "origin_date": "2026-12-23",
+  "forecast_date": "2026-12-24",
+  "latest_observation_date": "2026-12-24",
+  "origin_observed_cells": 15,
+  "today_observed_cells_partial": 33,
+  "eligible_forecasts": 12,
+  "region": "Permian pilot (-104,31,-102,33)",
+  "sources": "NOAA20/21 NASA FIRMS standard archive + NRT; late-arriving rows may change recent days",
+  "status": "provisional_conditional_forecast",
+  "risk_definition": "conditional next-day observed median FRP >=2x rolling reference and +1 MW; at least five prior observed days",
+  "interpretation": "MW is fire radiative power, not gas concentration or emissions; no detection is not zero; empirical historical 90% interval, not guaranteed; current UTC day partial."
+}

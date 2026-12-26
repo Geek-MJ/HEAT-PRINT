@@ -1,0 +1,71 @@
+{
+  "specification": "HEATPRINT autonomous evidence-first environmental investigation. Human verdict required.",
+  "origin_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "cases": 282,
+  "by_priority": {
+    "routine_observed": 120,
+    "watch": 90,
+    "review_first": 45,
+    "insufficient_history": 27
+  },
+  "regions_observed": [
+    "algeria_hassi",
+    "eagle_ford",
+    "kuwait",
+    "libya",
+    "neuquen",
+    "oman",
+    "permian",
+    "saudi_east"
+  ],
+  "regional_coverage": {
+    "permian": {
+      "observed_cells": 33,
+      "eligible": 11
+    },
+    "eagle_ford": {
+      "observed_cells": 27,
+      "eligible": 9
+    },
+    "kuwait": {
+      "observed_cells": 90,
+      "eligible": 73
+    },
+    "algeria_hassi": {
+      "observed_cells": 37,
+      "eligible": 33
+    },
+    "oman": {
+      "observed_cells": 7,
+      "eligible": 6
+    },
+    "alberta": {
+      "observed_cells": 0,
+      "eligible": 0
+    },
+    "kazakhstan": {
+      "observed_cells": 0,
+      "eligible": 0
+    },
+    "neuquen": {
+      "observed_cells": 23,
+      "eligible": 14
+    },
+    "libya": {
+      "observed_cells": 17,
+      "eligible": 17
+    },
+    "saudi_east": {
+      "observed_cells": 48,
+      "eligible": 34
+    }
+  },
+  "known_catalog_coverage": "2012\u20132025 annual flare estimate locations; 375 m candidate radius applied to actual recent pixels, not cell centers.",
+  "forecast_scope": "Conditional next-day observed median FRP; generated during target day; no detection or illegality prediction.",
+  "risk_models": {
+    "regional_v2_noaa": 186,
+    "unavailable": 68,
+    "permian_catboost_v1": 28
+  }
+}

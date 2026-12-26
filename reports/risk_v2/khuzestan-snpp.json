@@ -1,0 +1,33 @@
+{
+  "name": "khuzestan",
+  "pixels": 10130,
+  "days": 4810,
+  "files": 25,
+  "sources": {
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-01_5d.csv": "2b91d9820af1f26a18ca483ab84b121b31144ef59bba0bb300bb4453166f8ab6",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-06_5d.csv": "e5a4ac0969d3e683234aea16f9206c8a7a52ce4ee726cfa4eb59528d47706bba",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-11_5d.csv": "5f1a29ac1aaaa26936638e61df2925c55b78556b71dc5cbc4f33fbcdf8870657",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-16_5d.csv": "51f553d62d8bd76957800b54926630f683d17bcbc2e5422de621ebee93e5cbb1",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-21_5d.csv": "e5ce00868d18eebff8bd603de82c1dab0bfcdf098140f2fbc3d4c636ae525af7",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-26_5d.csv": "3eae8a6891aeb9c6e93f5c8df4e737fb7629f5fc48a3ae6b79b7e64b74470e31",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-01_5d.csv": "9b02a9cd50abcdb9d3703939ed95cfa6d97e13c0dc59a050e4f97f30f0030d0a",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-06_5d.csv": "aef85d6d8e69a6a2840a2abcced2d9f2840a75d599c9d856dfe698d780404d35",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-11_5d.csv": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-16_5d.csv": "e5e2e716be089adb354a75cac4e0e1bc790d3c4dcb786962bde5e71d3098b4a9",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-21_5d.csv": "da59597542a467768825f4a6173b62a862c6a28d92e3a6c220cffe28240cce95",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-26_5d.csv": "ac3b34e0f036eb2cc0d2fd776f50a392593438092b860c43dad7df7572992d95",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-31_5d.csv": "0baf03f42463ef8b6f034696730c18267d12d5dcd8c8851cbc983fab5a2e4de9",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-05_5d.csv": "466124c1fae68a4dd3c0dd94ddc0733342ad3efd078e2894e8bb2d903072c024",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-10_5d.csv": "f08f22a1c17598f93273c6480be30f099e3a79f1ffc079db64cabe7bcea12911",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-15_5d.csv": "49331ad54ad82682ab234d63d893a149127ba7fddf4cd65b03de0d82491fbc74",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-20_5d.csv": "6e6a01c084166cd00cb824e9709b23065afe0a3e39de420093b86cb4418fb76a",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-25_5d.csv": "e45e632a85e48308f33a240a49900e4a871a631344b4839be18978e4835ec467",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-30_5d.csv": "dbc5e20e08612161c8088d928eddac879ceeaf9d48507b0d0aa6a766b2ef6888",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-04_5d.csv": "ae9ba0854d74958ef8bc873c9c115e63d5804ce4d2c300ee8146eb81164c12cb",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-09_5d.csv": "4ec8a7e684f0ce39257266d6062e6130853039a1e792c7d8101f619d5b3fc6b9",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-14_5d.csv": "faed17b13b3d513ff29994c4fc24b928baf06beb082f114c396cc76b97a50828",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-19_5d.csv": "508d27c0ce09d6593478603f0f0a74a95187be0ad3e7e1e52a563f101c727808",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-24_5d.csv": "b306d9e58c06be1ca439da924c2b133c108044c033ef952393ae1df360283357",
+    "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-29_2d.csv": "7b711d40844af18a0f561beb0488bfd70292629b242a1fb6f5c5a0b963bf6113"
+  }
+}

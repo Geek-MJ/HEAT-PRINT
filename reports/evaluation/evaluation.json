@@ -1,0 +1,425 @@
+{
+ "created_utc": "2026-12-26T01:54:23+00:00",
+ "command": ".venv/bin/python scripts/evaluate.py",
+ "model": {
+  "file": "models/risk_v2/selected_noaa.joblib",
+  "sha256": "a6622f74503e91ecad990fbac30873d2cecbb74b37c1565c36bdcd9a5b1e3c7c",
+  "used_for": "Every scored location outside the Permian in the current dataset"
+ },
+ "label": "Elevated the next day: median power at least twice the median of the seven most recent observed days, and at least 1 MW higher.",
+ "data": "NASA FIRMS VIIRS 375 m, NOAA-20 and NOAA-21, standard processing. The app applies the model to near-real-time files, which this test does not cover.",
+ "cohort": {
+  "regions": [
+   "mexico_central",
+   "brazil_offshore",
+   "libya_east",
+   "upper_mesopotamia",
+   "persian_gulf",
+   "east_siberia"
+  ],
+  "cells": 333,
+  "sites": 124,
+  "pairs": 9563,
+  "elevated": 797,
+  "base_rate": 0.0833,
+  "base_rate_ci95": [
+   0.0657,
+   0.0984
+  ],
+  "not_seen_again": 3917,
+  "target_days": [
+   "2026-07-01",
+   "2026-09-30"
+  ]
+ },
+ "test_history": "The model was chosen without these regions. They have been scored before, so this run reproduces a known result and is not a new blind test.",
+ "uncertainty": "2,000 bootstrap draws of whole sites (groups of touching cells), seed 2026. The top 10% is chosen again in every draw.",
+ "ranking": {
+  "model": {
+   "label": "Frozen model",
+   "elevated_in_top_tenth": 296,
+   "selected": 957,
+   "rate": 0.3093,
+   "ci95": [
+    0.258,
+    0.3535
+   ],
+   "lift_over_base": 3.71,
+   "auroc": 0.7878,
+   "average_precision": 0.3004
+  },
+  "logistic": {
+   "label": "Logistic regression, five features",
+   "elevated_in_top_tenth": 215,
+   "selected": 957,
+   "rate": 0.2247,
+   "ci95": [
+    0.1687,
+    0.2646
+   ],
+   "lift_over_base": 2.7,
+   "auroc": 0.6225,
+   "average_precision": 0.1895,
+   "model_minus_this_ci95": [
+    0.0632,
+    0.1166
+   ]
+  },
+  "ratio": {
+   "label": "Ratio to own median",
+   "elevated_in_top_tenth": 201,
+   "selected": 957,
+   "rate": 0.21,
+   "ci95": [
+    0.1562,
+    0.2639
+   ],
+   "lift_over_base": 2.52,
+   "auroc": 0.5831,
+   "average_precision": 0.1792,
+   "model_minus_this_ci95": [
+    0.062,
+    0.1405
+   ]
+  },
+  "days30": {
+   "label": "Days detected in 30",
+   "elevated_in_top_tenth": 62,
+   "selected": 957,
+   "rate": 0.0648,
+   "ci95": [
+    0.0299,
+    0.0965
+   ],
+   "lift_over_base": 0.78,
+   "auroc": 0.4249,
+   "average_precision": 0.0701,
+   "model_minus_this_ci95": [
+    0.1981,
+    0.2992
+   ]
+  },
+  "power": {
+   "label": "Current thermal power",
+   "elevated_in_top_tenth": 99,
+   "selected": 957,
+   "rate": 0.1034,
+   "ci95": [
+    0.0673,
+    0.1406
+   ],
+   "lift_over_base": 1.24,
+   "auroc": 0.5,
+   "average_precision": 0.0947,
+   "model_minus_this_ci95": [
+    0.1697,
+    0.2402
+   ]
+  },
+  "queue": {
+   "label": "Priority order in the app (rules, records and model rank)",
+   "elevated_in_top_tenth": 112,
+   "selected": 957,
+   "rate": 0.117,
+   "ci95": [
+    0.0752,
+    0.1709
+   ],
+   "lift_over_base": 1.4,
+   "auroc": 0.6944,
+   "average_precision": 0.1608,
+   "model_minus_this_ci95": [
+    0.131,
+    0.2447
+   ]
+  }
+ },
+ "calibration": {
+  "bins": [
+   {
+    "from": 0,
+    "to": 0.02,
+    "n": 1180,
+    "mean_predicted": 0.015,
+    "observed_rate": 0.0085,
+    "ci95": [
+     0.0038,
+     0.0147
+    ]
+   },
+   {
+    "from": 0.02,
+    "to": 0.05,
+    "n": 3500,
+    "mean_predicted": 0.0332,
+    "observed_rate": 0.0271,
+    "ci95": [
+     0.0186,
+     0.0357
+    ]
+   },
+   {
+    "from": 0.05,
+    "to": 0.1,
+    "n": 2427,
+    "mean_predicted": 0.0707,
+    "observed_rate": 0.0787,
+    "ci95": [
+     0.0659,
+     0.0899
+    ]
+   },
+   {
+    "from": 0.1,
+    "to": 0.2,
+    "n": 1597,
+    "mean_predicted": 0.1389,
+    "observed_rate": 0.1403,
+    "ci95": [
+     0.1173,
+     0.158
+    ]
+   },
+   {
+    "from": 0.2,
+    "to": 0.3,
+    "n": 469,
+    "mean_predicted": 0.2417,
+    "observed_rate": 0.2537,
+    "ci95": [
+     0.2203,
+     0.3012
+    ]
+   },
+   {
+    "from": 0.3,
+    "to": 0.5,
+    "n": 295,
+    "mean_predicted": 0.3769,
+    "observed_rate": 0.339,
+    "ci95": [
+     0.2772,
+     0.4052
+    ]
+   },
+   {
+    "from": 0.5,
+    "to": 1,
+    "n": 95,
+    "mean_predicted": 0.6033,
+    "observed_rate": 0.6105,
+    "ci95": [
+     0.4643,
+     0.732
+    ]
+   }
+  ],
+  "expected_calibration_error": 0.0071,
+  "mean_predicted": 0.0846,
+  "observed_rate": 0.0833,
+  "brier": 0.0674,
+  "brier_of_always_base_rate": 0.0764,
+  "predicted_over_observed_by_region": {
+   "brazil_offshore": 1.14,
+   "east_siberia": 1.07,
+   "libya_east": 1.16,
+   "mexico_central": 0.67,
+   "persian_gulf": 0.96,
+   "upper_mesopotamia": 1.68
+  },
+  "bins_outside_interval": [
+   "0 to 0.02"
+  ],
+  "percentages_supported": false,
+  "rule": "A percentage is shown in the app only if every bin mean lies inside its 95% interval and every region is within 0.75 to 1.33 of its observed rate. Otherwise the app shows a rank."
+ },
+ "by_region": {
+  "brazil_offshore": {
+   "pairs": 151,
+   "elevated": 17,
+   "base_rate": 0.1126,
+   "mean_predicted": 0.1279,
+   "selected": 16,
+   "auroc": 0.7809,
+   "elevated_in_top_tenth": {
+    "model": 5,
+    "logistic": 6,
+    "ratio": 5,
+    "days30": 0,
+    "power": 3,
+    "queue": 1
+   }
+  },
+  "east_siberia": {
+   "pairs": 1911,
+   "elevated": 142,
+   "base_rate": 0.0743,
+   "mean_predicted": 0.0794,
+   "selected": 192,
+   "auroc": 0.8456,
+   "elevated_in_top_tenth": {
+    "model": 71,
+    "logistic": 45,
+    "ratio": 40,
+    "days30": 10,
+    "power": 19,
+    "queue": 66
+   }
+  },
+  "libya_east": {
+   "pairs": 2977,
+   "elevated": 202,
+   "base_rate": 0.0679,
+   "mean_predicted": 0.0788,
+   "selected": 298,
+   "auroc": 0.7708,
+   "elevated_in_top_tenth": {
+    "model": 74,
+    "logistic": 53,
+    "ratio": 53,
+    "days30": 18,
+    "power": 28,
+    "queue": 29
+   }
+  },
+  "mexico_central": {
+   "pairs": 517,
+   "elevated": 83,
+   "base_rate": 0.1605,
+   "mean_predicted": 0.1081,
+   "selected": 52,
+   "auroc": 0.7353,
+   "elevated_in_top_tenth": {
+    "model": 24,
+    "logistic": 15,
+    "ratio": 16,
+    "days30": 6,
+    "power": 14,
+    "queue": 22
+   }
+  },
+  "persian_gulf": {
+   "pairs": 3671,
+   "elevated": 343,
+   "base_rate": 0.0934,
+   "mean_predicted": 0.0901,
+   "selected": 368,
+   "auroc": 0.7664,
+   "elevated_in_top_tenth": {
+    "model": 110,
+    "logistic": 84,
+    "ratio": 90,
+    "days30": 13,
+    "power": 34,
+    "queue": 54
+   }
+  },
+  "upper_mesopotamia": {
+   "pairs": 336,
+   "elevated": 10,
+   "base_rate": 0.0298,
+   "mean_predicted": 0.0502,
+   "selected": 34,
+   "auroc": 0.8929,
+   "elevated_in_top_tenth": {
+    "model": 7,
+    "logistic": 3,
+    "ratio": 3,
+    "days30": 1,
+    "power": 2,
+    "queue": 6
+   }
+  }
+ },
+ "priority_groups": {
+  "about": "What followed each group of the live queue. This is a different question from ranking next-day rises: steady heat with no catalogued flare is meant to be found even though it is rarely followed by a rise.",
+  "corroborated_rise": {
+   "pairs": 263,
+   "elevated": 105,
+   "rate": 0.3992,
+   "ci95": [
+    0.3214,
+    0.4491
+   ]
+  },
+  "persistent_uncatalogued": {
+   "pairs": 1565,
+   "elevated": 112,
+   "rate": 0.0716,
+   "ci95": [
+    0.0481,
+    0.1
+   ]
+  },
+  "watch": {
+   "pairs": 1181,
+   "elevated": 208,
+   "rate": 0.1761,
+   "ci95": [
+    0.1462,
+    0.2034
+   ]
+  },
+  "routine": {
+   "pairs": 6554,
+   "elevated": 372,
+   "rate": 0.0568,
+   "ci95": [
+    0.0455,
+    0.0664
+   ]
+  }
+ },
+ "logistic_baseline": {
+  "features": [
+   "log_power",
+   "log_ratio",
+   "days30",
+   "log_pixels",
+   "log_reference"
+  ],
+  "training_rows": 30970,
+  "training_elevated": 2810,
+  "training_regions": [
+   "permian",
+   "eagle_ford",
+   "kuwait",
+   "algeria_hassi",
+   "oman",
+   "alberta",
+   "kazakhstan",
+   "uae"
+  ],
+  "last_training_day": "2025-08-31"
+ },
+ "leakage_audit": {
+  "features use no later data": {
+   "passed": true,
+   "how": "Predictions for all rows up to 3 August 2026 are identical when all later data is removed first. The check stops the run if any differ."
+  },
+  "the 30-day count uses no later data": {
+   "passed": true,
+   "how": "Counted over the 30 days that end on the origin day."
+  },
+  "training is earlier than testing": {
+   "passed": true,
+   "how": "Last training target 2025-08-31, calibration to 30 November 2025, model choice on January to March 2026, first test origin 2026-06-30."
+  },
+  "no test region was used before": {
+   "passed": true,
+   "how": "Trained on 8 regions, chosen on 2 others, tested on 6 more."
+  },
+  "the model was fixed before the test was opened": {
+   "passed": true,
+   "how": "Locked 2026-12-24T22:44, scored 2026-12-24T22:45 UTC. The file checksum still matches the lock."
+  },
+  "the flare catalogue is older than the test": {
+   "passed": true,
+   "how": "It ends in 2025, which the run checks. It is used by the queue order, not by the model."
+  }
+ },
+ "reproduction": {
+  "rows_equal_to_stored_evaluation": 13480,
+  "largest_probability_difference": 0.0
+ }
+}

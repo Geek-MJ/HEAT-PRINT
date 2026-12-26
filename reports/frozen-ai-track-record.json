@@ -1,0 +1,398 @@
+{
+  "interpretation": "All risk metrics conditional on next-day detected observation; not verified industrial anomalies or illegal activity. No holdout model tuning. Bootstrap uncertain with sparse region events.",
+  "pilot_risk": {
+    "samples": 2547,
+    "positives": 231,
+    "prevalence": 0.09069493521790342,
+    "methods": {
+      "learned_ranker": {
+        "top_k": 255,
+        "hits": 93,
+        "precision": 0.36470588235294116,
+        "recall": 0.4025974025974026,
+        "average_precision": 0.3729579057896005,
+        "auroc": 0.7997256054250874,
+        "brier": 0.06951496390786885
+      },
+      "ratio_prior_reference": {
+        "top_k": 255,
+        "hits": 87,
+        "precision": 0.3411764705882353,
+        "recall": 0.37662337662337664,
+        "average_precision": 0.28870134004804643,
+        "auroc": 0.6579441715452078
+      },
+      "ratio_rolling_reference": {
+        "top_k": 255,
+        "hits": 88,
+        "precision": 0.34509803921568627,
+        "recall": 0.38095238095238093,
+        "average_precision": 0.29269249557899446,
+        "auroc": 0.6707405289011507
+      },
+      "absolute_rise": {
+        "top_k": 255,
+        "hits": 81,
+        "precision": 0.3176470588235294,
+        "recall": 0.35064935064935066,
+        "average_precision": 0.22461120372678933,
+        "auroc": 0.6462394111357841
+      },
+      "previous_elevated_frequency": {
+        "top_k": 255,
+        "hits": 34,
+        "precision": 0.13333333333333333,
+        "recall": 0.1471861471861472,
+        "average_precision": 0.13504790957058718,
+        "auroc": 0.6527572168763879
+      }
+    },
+    "precision_difference_vs_prior_ratio_date_bootstrap_95pct": [
+      -0.022902956918487306,
+      0.06393133122585176
+    ]
+  },
+  "geographic_risk": {
+    "neuquen": {
+      "samples": 243,
+      "positives": 29,
+      "prevalence": 0.11934156378600823,
+      "methods": {
+        "learned_ranker": {
+          "top_k": 25,
+          "hits": 11,
+          "precision": 0.44,
+          "recall": 0.3793103448275862,
+          "average_precision": 0.5034299199940637,
+          "auroc": 0.8253303254914599,
+          "brier": 0.08697307854890823
+        },
+        "ratio_prior_reference": {
+          "top_k": 25,
+          "hits": 12,
+          "precision": 0.48,
+          "recall": 0.41379310344827586,
+          "average_precision": 0.32105219154027365,
+          "auroc": 0.632452465356107
+        },
+        "ratio_rolling_reference": {
+          "top_k": 25,
+          "hits": 10,
+          "precision": 0.4,
+          "recall": 0.3448275862068966,
+          "average_precision": 0.3300538181125377,
+          "auroc": 0.6380921688688366
+        },
+        "absolute_rise": {
+          "top_k": 25,
+          "hits": 6,
+          "precision": 0.24,
+          "recall": 0.20689655172413793,
+          "average_precision": 0.23758878231898561,
+          "auroc": 0.6207702223654528
+        },
+        "previous_elevated_frequency": {
+          "top_k": 25,
+          "hits": 2,
+          "precision": 0.08,
+          "recall": 0.06896551724137931,
+          "average_precision": 0.13698338300046917,
+          "auroc": 0.5366580728327426
+        }
+      },
+      "precision_difference_vs_prior_ratio_date_bootstrap_95pct": [
+        -0.125,
+        0.19047619047619047
+      ]
+    },
+    "libya": {
+      "samples": 457,
+      "positives": 31,
+      "prevalence": 0.06783369803063458,
+      "methods": {
+        "learned_ranker": {
+          "top_k": 46,
+          "hits": 11,
+          "precision": 0.2391304347826087,
+          "recall": 0.3548387096774194,
+          "average_precision": 0.254548950919927,
+          "auroc": 0.7740421020748145,
+          "brier": 0.057165052741765976
+        },
+        "ratio_prior_reference": {
+          "top_k": 46,
+          "hits": 8,
+          "precision": 0.17391304347826086,
+          "recall": 0.25806451612903225,
+          "average_precision": 0.1593108787925978,
+          "auroc": 0.5199151900651218
+        },
+        "ratio_rolling_reference": {
+          "top_k": 46,
+          "hits": 8,
+          "precision": 0.17391304347826086,
+          "recall": 0.25806451612903225,
+          "average_precision": 0.16587970006226255,
+          "auroc": 0.5357413296986218
+        },
+        "absolute_rise": {
+          "top_k": 46,
+          "hits": 8,
+          "precision": 0.17391304347826086,
+          "recall": 0.25806451612903225,
+          "average_precision": 0.15242939551564458,
+          "auroc": 0.5318415871573527
+        },
+        "previous_elevated_frequency": {
+          "top_k": 46,
+          "hits": 15,
+          "precision": 0.32608695652173914,
+          "recall": 0.4838709677419355,
+          "average_precision": 0.2286871476595689,
+          "auroc": 0.781197940330153
+        }
+      },
+      "precision_difference_vs_prior_ratio_date_bootstrap_95pct": [
+        -0.06521739130434781,
+        0.2093889163780306
+      ]
+    },
+    "saudi_east": {
+      "samples": 321,
+      "positives": 44,
+      "prevalence": 0.13707165109034267,
+      "methods": {
+        "learned_ranker": {
+          "top_k": 33,
+          "hits": 15,
+          "precision": 0.45454545454545453,
+          "recall": 0.3409090909090909,
+          "average_precision": 0.4243329473805617,
+          "auroc": 0.7169346898588775,
+          "brier": 0.1032848209142685
+        },
+        "ratio_prior_reference": {
+          "top_k": 33,
+          "hits": 12,
+          "precision": 0.36363636363636365,
+          "recall": 0.2727272727272727,
+          "average_precision": 0.3783474630656516,
+          "auroc": 0.6471939612733836
+        },
+        "ratio_rolling_reference": {
+          "top_k": 33,
+          "hits": 14,
+          "precision": 0.42424242424242425,
+          "recall": 0.3181818181818182,
+          "average_precision": 0.3863880480700277,
+          "auroc": 0.6695109944207417
+        },
+        "absolute_rise": {
+          "top_k": 33,
+          "hits": 12,
+          "precision": 0.36363636363636365,
+          "recall": 0.2727272727272727,
+          "average_precision": 0.28743830218412164,
+          "auroc": 0.6519937643583854
+        },
+        "previous_elevated_frequency": {
+          "top_k": 33,
+          "hits": 5,
+          "precision": 0.15151515151515152,
+          "recall": 0.11363636363636363,
+          "average_precision": 0.18491059834487797,
+          "auroc": 0.5978011158516574
+        }
+      },
+      "precision_difference_vs_prior_ratio_date_bootstrap_95pct": [
+        -0.06456989247311827,
+        0.20689655172413796
+      ]
+    }
+  },
+  "pilot_forecast": {
+    "tag": "snpp_aux_full",
+    "selected": "Validation_blend",
+    "baseline": "Rolling median 7",
+    "samples": 2677,
+    "cells": 334,
+    "unique_target_days": 173,
+    "target": [
+      "2026-04-01",
+      "2026-09-30"
+    ],
+    "selected_mae_mw": 0.8742574453353882,
+    "selected_rmse_mw": 1.9087210893630981,
+    "baseline_mae_mw": 0.9103128502054539,
+    "relative_mae_reduction": 0.03960777977659472,
+    "date_block_bootstrap_95pct_ci_mw": [
+      0.010993237972606365,
+      0.06176440968125167
+    ],
+    "absolute_error_p90_mw": 2.0147091712951672,
+    "historical_calibration_q90_mw": 1.430392472743988,
+    "final_empirical_coverage": 0.8584236085169966,
+    "decision": "If held-out improvement is inconclusive, retain baseline with experimental ML alongside; do not tune on final test. Conditional on satellite detections, not actual occurrence or emissions."
+  },
+  "global_forecast_selection": "rolling",
+  "global_benchmark": {
+    "selected": "rolling",
+    "dev_geography": "kazakhstan",
+    "development": {
+      "rolling": {
+        "pairs": 144,
+        "mae_mw": 0.6959375,
+        "baseline_mae_mw": 0.6959375,
+        "improvement": 0.0
+      },
+      "direct": {
+        "pairs": 144,
+        "mae_mw": 0.719122508664926,
+        "baseline_mae_mw": 0.6959375,
+        "improvement": -0.033314785688263626
+      },
+      "residual": {
+        "pairs": 144,
+        "mae_mw": 0.704255810938216,
+        "baseline_mae_mw": 0.6959375,
+        "improvement": -0.011952669511581249
+      },
+      "blend": {
+        "pairs": 144,
+        "mae_mw": 0.7091679559700848,
+        "baseline_mae_mw": 0.6959375,
+        "improvement": -0.019010982983507452
+      }
+    },
+    "train_pairs": 41054,
+    "calibration_pairs": 4567,
+    "train_regions": {
+      "permian": 27073,
+      "kuwait": 7951,
+      "algeria_hassi": 5209,
+      "oman": 481,
+      "eagle_ford": 340
+    },
+    "interval_q90_relative": 0.7017650639074864,
+    "test": {
+      "neuquen": {
+        "0": {
+          "pairs": 243,
+          "mae_mw": 1.8786111111111112,
+          "baseline_mae_mw": 1.8786111111111112,
+          "improvement": 0.0,
+          "coverage_empirical_90": 0.8724279835390947,
+          "risk_prevalence": 0.11934156378600823,
+          "risk_top10_precision": 0.44,
+          "risk_ap": 0.5034299199940637,
+          "risk_auroc": 0.8253303254914599,
+          "risk_brier": 0.08697307854890823
+        },
+        "1": {
+          "pairs": 148,
+          "mae_mw": 1.4701351351351353,
+          "baseline_mae_mw": 1.4701351351351353,
+          "improvement": 0.0,
+          "coverage_empirical_90": 0.8851351351351351,
+          "risk_prevalence": 0.12837837837837837,
+          "risk_top10_precision": 0.4,
+          "risk_ap": 0.3732213274858265,
+          "risk_auroc": 0.7164422684618523,
+          "risk_brier": 0.0998968705534935
+        }
+      },
+      "libya": {
+        "0": {
+          "pairs": 457,
+          "mae_mw": 4.572822757111597,
+          "baseline_mae_mw": 4.572822757111597,
+          "improvement": 0.0,
+          "coverage_empirical_90": 0.8730853391684902,
+          "risk_prevalence": 0.06783369803063458,
+          "risk_top10_precision": 0.2391304347826087,
+          "risk_ap": 0.254548950919927,
+          "risk_auroc": 0.7740421020748145,
+          "risk_brier": 0.057165052741765976
+        },
+        "1": {
+          "pairs": 332,
+          "mae_mw": 5.518750000000001,
+          "baseline_mae_mw": 5.518750000000001,
+          "improvement": 0.0,
+          "coverage_empirical_90": 0.8042168674698795,
+          "risk_prevalence": 0.13253012048192772,
+          "risk_top10_precision": 0.4411764705882353,
+          "risk_ap": 0.39205993989004684,
+          "risk_auroc": 0.7245107323232323,
+          "risk_brier": 0.10201731324195862
+        }
+      },
+      "saudi_east": {
+        "0": {
+          "pairs": 321,
+          "mae_mw": 2.2670638629283486,
+          "baseline_mae_mw": 2.2670638629283486,
+          "improvement": 0.0,
+          "coverage_empirical_90": 0.8442367601246106,
+          "risk_prevalence": 0.13707165109034267,
+          "risk_top10_precision": 0.45454545454545453,
+          "risk_ap": 0.4243329473805617,
+          "risk_auroc": 0.7169346898588775,
+          "risk_brier": 0.1032848209142685
+        },
+        "1": {
+          "pairs": 202,
+          "mae_mw": 2.957772277227723,
+          "baseline_mae_mw": 2.957772277227723,
+          "improvement": 0.0,
+          "coverage_empirical_90": 0.8564356435643564,
+          "risk_prevalence": 0.1188118811881188,
+          "risk_top10_precision": 0.42857142857142855,
+          "risk_ap": 0.47718779460041905,
+          "risk_auroc": 0.7617041198501873,
+          "risk_brier": 0.08674999326467514
+        }
+      }
+    },
+    "prior_transfer_diagnostics": {
+      "bakken": {
+        "pairs": 134,
+        "mae_mw": 0.31929104477611936,
+        "baseline_mae_mw": 0.31929104477611936,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.9701492537313433,
+        "risk_prevalence": 0.03731343283582089,
+        "risk_top10_precision": 0.14285714285714285,
+        "risk_ap": 0.09377275994355372,
+        "risk_auroc": 0.5689922480620155,
+        "risk_brier": 0.03661433607339859
+      },
+      "basra": {
+        "pairs": 3216,
+        "mae_mw": 4.602004819651741,
+        "baseline_mae_mw": 4.602004819651741,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8526119402985075,
+        "risk_prevalence": 0.10074626865671642,
+        "risk_top10_precision": 0.2950310559006211,
+        "risk_ap": 0.2602795941856053,
+        "risk_auroc": 0.719217978928675,
+        "risk_brier": 0.08452171832323074
+      },
+      "niger_delta": {
+        "pairs": 45,
+        "mae_mw": 1.7447777777777778,
+        "baseline_mae_mw": 1.7447777777777778,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8,
+        "risk_prevalence": 0.17777777777777778,
+        "risk_top10_precision": 0.6,
+        "risk_ap": 0.5500819459557533,
+        "risk_auroc": 0.8412162162162162,
+        "risk_brier": 0.12633270025253296
+      }
+    },
+    "scope": "Regional geographic tests; no claim of worldwide validated site-level generalization. Prior Basra diagnostic overlaps Kuwait training bbox; not a new geographic holdout."
+  },
+  "anomaly_validation": "No verified labels for true unexplained heat or regulation breaches. Evidence rules are deterministic; previous perturbation experiments are synthetic sensitivity only."
+}

@@ -1,0 +1,98 @@
+{
+  "status": "Untouched geographical diagnostic; frozen models trained only in Permian, standard products, September test with July-August local history. No model selection or tuning on these results.",
+  "regions": {
+    "bakken": {
+      "samples": 161,
+      "cells": 48,
+      "unique_days": 22,
+      "adaptive": {
+        "mae_mw": 0.3204084952348954,
+        "rmse_mw": 0.45309247350732523
+      },
+      "previous_ensemble": {
+        "mae_mw": 0.323269560418514,
+        "rmse_mw": 0.44755712484140625
+      },
+      "rolling": {
+        "mae_mw": 0.3480590062111801,
+        "rmse_mw": 0.5124670493876406
+      },
+      "persistence": {
+        "mae_mw": 0.3833850931677018,
+        "rmse_mw": 0.6240367732833842
+      },
+      "relative_improvement_vs_rolling": 0.07944202127471489,
+      "elevated_activity": {
+        "samples": 134,
+        "positive": 5,
+        "prevalence": 0.03731343283582089,
+        "average_precision": 0.10050312432665374,
+        "auroc": 0.6728682170542636,
+        "brier": 0.037129331113267154,
+        "precision_top_10pct": 0.14285714285714285
+      }
+    },
+    "basra": {
+      "samples": 3286,
+      "cells": 239,
+      "unique_days": 30,
+      "adaptive": {
+        "mae_mw": 4.6937933209097205,
+        "rmse_mw": 8.13415558617179
+      },
+      "previous_ensemble": {
+        "mae_mw": 6.1510314906281955,
+        "rmse_mw": 10.559778838035108
+      },
+      "rolling": {
+        "mae_mw": 4.624595252586732,
+        "rmse_mw": 7.820050167381224
+      },
+      "persistence": {
+        "mae_mw": 5.603784236153378,
+        "rmse_mw": 9.348843021868268
+      },
+      "relative_improvement_vs_rolling": -0.014963053963324313,
+      "elevated_activity": {
+        "samples": 3216,
+        "positive": 324,
+        "prevalence": 0.10074626865671642,
+        "average_precision": 0.17420022743610758,
+        "auroc": 0.6165977238187934,
+        "brier": 0.09222965666121194,
+        "precision_top_10pct": 0.20186335403726707
+      }
+    },
+    "niger_delta": {
+      "samples": 50,
+      "cells": 27,
+      "unique_days": 15,
+      "adaptive": {
+        "mae_mw": 1.838177465605878,
+        "rmse_mw": 2.416288321672856
+      },
+      "previous_ensemble": {
+        "mae_mw": 1.8232118704318998,
+        "rmse_mw": 2.394316092417734
+      },
+      "rolling": {
+        "mae_mw": 1.7466,
+        "rmse_mw": 2.2972801309374526
+      },
+      "persistence": {
+        "mae_mw": 2.1005,
+        "rmse_mw": 2.619839212623553
+      },
+      "relative_improvement_vs_rolling": -0.05243184793649269,
+      "elevated_activity": {
+        "samples": 45,
+        "positive": 8,
+        "prevalence": 0.17777777777777778,
+        "average_precision": 0.5518961648306813,
+        "auroc": 0.7432432432432432,
+        "brier": 0.12904228549260324,
+        "precision_top_10pct": 0.8
+      }
+    }
+  }
+}

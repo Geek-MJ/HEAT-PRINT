@@ -1,0 +1,27 @@
+{
+  "written_utc": "2026-12-25T04:37:17Z",
+  "written_before_results": true,
+  "question": "When a reviewer can check only a fixed share of observed places, which ordering puts the most next-day elevated thermal observations in front of them?",
+  "cohort": "Six external 3-by-3 degree regions from experiments/risk_v3/protocol.json. NOAA-20/21, UTC days 2026-06-30 to 2026-09-29, 1 km cells with at least five earlier observed days. Same rows, labels and budgets for every method.",
+  "label": "Among cells detected again the next UTC day: next-day median FRP at least twice the current seven-observation median and at least 1 MW higher. Cells not detected the next day have no label and are never counted as normal.",
+  "not_measured": "Environmental violations, flaring confirmed on the ground, source identity, emissions, or the usefulness of the full evidence file. No ground-truth investigation verdicts exist.",
+  "methods": {
+    "intensity": "Current daily median FRP, highest first.",
+    "anomaly": "Current daily median FRP divided by the median of the seven earlier observed days (floor 0.01 MW). Primary statistical baseline.",
+    "ml": "Frozen NOAA-only V2 blend, models/risk_v2/selected_noaa.joblib. The model in use for most places today.",
+    "heatprint": "The production queue order from ml/32_ranked_investigation.py, replayed per day: priority tier, then persistent catalog mismatch, then the same frozen ML probability."
+  },
+  "secondary_methods": {"rise": "Current median minus the seven-observation prior median, in MW."},
+  "primary_metric": "Precision in the top 10% of labelled pairs, pooled (957 of 9,563).",
+  "other_metrics": ["AUROC", "average precision", "recall in the top 10%", "daily budget of 10% of each day's places, chosen before outcomes are joined", "daily budget of 10 places", "per-region top 10%"],
+  "uncertainty": "Paired circular bootstrap over 7-calendar-day blocks across all six regions, 2,000 draws, seed 2026. The top 10% is chosen again in every draw. It does not resample regions.",
+  "leakage_controls": [
+    "Features are rebuilt from raw NASA files with data up to the origin day only.",
+    "Predictions on a history cut at 2026-08-03 must equal predictions from the full history for the same rows.",
+    "None of the six regions was used for fitting, calibration or threshold choice. The boxes are at least 0.25 degrees from every earlier box.",
+    "The flare catalog ends in 2025, before the test period.",
+    "The production rule and its thresholds are used unchanged. No threshold, weight or tie-break is chosen from these results."
+  ],
+  "expectation": "The queue is built to surface persistent uncatalogued heat as well as rises. This label rewards only next-day rises, so the full queue may score below the ML ranking. That result will be reported as found.",
+  "cohort_status": "This cohort was already opened by the V2/V3 evaluation. This run reproduces and compares. It is not a new blind test, and it may not be used to change any model or rule."
+}

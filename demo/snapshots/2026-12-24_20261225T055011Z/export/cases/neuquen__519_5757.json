@@ -1,0 +1,111 @@
+{
+  "risk_model_version": "unavailable",
+  "case_id": "neuquen__519_5757",
+  "region": "neuquen",
+  "cell_id": "519_5757",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": -38.33041652479722,
+  "longitude": -68.77689294929853,
+  "observation_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "priority": "watch",
+  "reason": "Elevated forecast rank or catalog context warrants observation",
+  "next_step": "Wait for another clear satellite pass and compare source records.",
+  "latest_observed_mw": 3.76,
+  "prior_7_observed_median_mw": 2.6,
+  "prior_observation_days": 1,
+  "historical_max_mw": 2.6,
+  "historical_p90_mw": 2.6,
+  "recent_distinct_observed_days": 2,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "unmatched_recent_pixels",
+  "latest_catalog": {
+    "distance_m": 623.0305828836078,
+    "catalog_id": "s_305",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": null,
+    "pixel_observed_utc": "2026-12-02T17:41:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 623.0305828836078,
+    "catalog_id": "s_305",
+    "year": 2015,
+    "pixel_observed_utc": "2026-12-02T17:41:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Bajada de A\u00f1elo (Neuqu\u00e9n) - Shell Oil and Gas Asset (Neuqu\u00e9n, Argentina)",
+    "id": "L100000317213",
+    "distance_km": 2.0438658517775012,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": null,
+  "risk_rank_within_region_sensor": null,
+  "risk_eligible_count": 14,
+  "forecast": {
+    "value_mw": null,
+    "target_date": "2026-12-25",
+    "interval_low_mw": null,
+    "interval_high_mw": null,
+    "historical_interval_nominal": null,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Insufficient observation history",
+    "status": "unavailable",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "No annual flare-catalog location within 375 m of the recorded recent pixels; incomplete catalog coverage remains possible."
+  ],
+  "cautions": [
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day.",
+    "Fewer than five earlier observed days; no learned forecast should be trusted."
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-02",
+      "observed_median_mw": 2.6,
+      "pixel_count": 2,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2026-12-24",
+      "observed_median_mw": 3.76,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.6
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-24T17:28:00+00:00",
+      "latitude": -38.32637,
+      "longitude": -68.77328,
+      "satellite": "N20",
+      "confidence": "l",
+      "frp_mw": 3.76,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-20_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "neuquen",
+      "day": "2026-12-24",
+      "lon": -68.77689294929853,
+      "lat": -38.33041652479722
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 126
+}

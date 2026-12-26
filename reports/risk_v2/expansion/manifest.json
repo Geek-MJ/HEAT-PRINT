@@ -1,0 +1,466 @@
+{
+  "checked_at": "2026-12-24T22:34:46.027886+00:00",
+  "expected": 114,
+  "processed": 114,
+  "failures": [],
+  "files": [
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-03-01_5d.csv",
+      "sha256": "d37158f5550c199ff52e129b396f90ca6c8dfd986c3d7442ccd5b52d9714a5f5"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-03-01_5d.csv",
+      "sha256": "113f426ec30dd1c0e57e28fc30d681acfcac48e48562f291e56c13aaf580b041"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-03-06_5d.csv",
+      "sha256": "2b38c104d79d838ae905c2d556c4fda80782850dcac0a457debda8d047e499d7"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-03-06_5d.csv",
+      "sha256": "4e0bff9c4380187f64a23351bb59edec81c009d3e2968a6d80564e0744ae219d"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-03-11_5d.csv",
+      "sha256": "a4596c285a834bb08dd05ad02e3e37b2bee57532b880f130534cd164975f4212"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-03-11_5d.csv",
+      "sha256": "1d1244892f8f82e900bc14a5c44aa7c7a6364a922bedc6baae7083705316893a"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-03-16_5d.csv",
+      "sha256": "9db4e34f415f1e6e79e2ade39685d06112e5d9b2dfb6d538a8bdaa9ba7ec2020"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-03-16_5d.csv",
+      "sha256": "fd6b2de7aeffc77c0971056334d6d42ac1f6ec8bfcbda88150392dd1a58d4907"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-03-21_5d.csv",
+      "sha256": "58944aee81256320738493603f9e2f259b1089f124d823e7aae8f7c9998a9331"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-03-21_5d.csv",
+      "sha256": "6df105454a61dbdef447adc1f564f51c2652bbf2fe3036fe301a5d0d82dd1c94"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-03-26_5d.csv",
+      "sha256": "9d56000d84a406ebc7378b5af3d4142f3bc4bfaa2e90954a451c2298d4a5f3d7"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-03-26_5d.csv",
+      "sha256": "ca2f81b0aaff9ba4cb49d5d6269d03527c4b00a8808ed786e7c458259be86498"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-03-31_5d.csv",
+      "sha256": "10ca8645dc542dca8952972148957d7e7233f08af04d0b4a8dbec9e3989794f4"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-03-31_5d.csv",
+      "sha256": "7341614e7b8d351d437c315c19e75143f27b6d75a05d9a493eb3850d5e72e3b2"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-04-05_5d.csv",
+      "sha256": "1c38dba2d7b16379f6de762129a48b6510a25e4264cb0ef4ee65d688a930b771"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-04-05_5d.csv",
+      "sha256": "d22677feecd8933eeff55a23d8fd019729c30d4ae25d244a148bb709bf1667d6"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-04-10_5d.csv",
+      "sha256": "1a21f6a62fb35fa509799c245bef4206b529cf06fe35b6322aeeac5bdbe60d5d"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-04-10_5d.csv",
+      "sha256": "97ed05f854a6a2426edeaa9dc29520359f1dde57408255ba68ac6a8025572f90"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-04-15_5d.csv",
+      "sha256": "e99a7f97c3486830bd84d9031deafca6be86f4edaa08021368f7e8ff5d6e1254"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-04-15_5d.csv",
+      "sha256": "15b40e93a1ac125118818103003fc5f3e519cb7e37f108ead222b539ef897bbe"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-04-20_5d.csv",
+      "sha256": "fcfc2c3810ae8b64749a4fbdd953ea417e96b36c4096fdd51437d57a190e1d8b"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-04-20_5d.csv",
+      "sha256": "e2b0c2191f9d9eb0aecac46a489201368339c73c023ad49918c147002db03fbf"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-04-25_5d.csv",
+      "sha256": "45df84769ad3015c4f62d558ba2e78d71168d8d6abe3bf020ed3f2821e333a6f"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-04-25_5d.csv",
+      "sha256": "cf36ca5424126230c150e2379cc4ad6aeb43c29396a3a41b36ff38bbeb142980"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-04-30_5d.csv",
+      "sha256": "005fe55b0aa68187b8430aebae64e86b95ff25d076ed5169f5664c14ba49c1a9"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-04-30_5d.csv",
+      "sha256": "3bd01c5fb90f008d43a1db1a8cfd978f62dd93eec7e718c8039946bfbd987b02"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-05-05_5d.csv",
+      "sha256": "a43d761292333a21aa9b22d108e8299b2ee9effe7aa7e2ac552024f17ee24f81"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-05-05_5d.csv",
+      "sha256": "467606103586b3481e03e7875dd40813f9fc0884abf9f847050bb286f6429af0"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-05-10_5d.csv",
+      "sha256": "13f3b9f4ea5bd42db5c74704af31de0e11b10c20ee00fd20bd17e42768a140e9"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-05-10_5d.csv",
+      "sha256": "7e682df9043357b7efc82674be98f5f87f98e7c058b10da542794905cda6b798"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-05-15_5d.csv",
+      "sha256": "3a07a612856c96b6522fa911455f6e843fe7dd1ff747bca30e80a71d648cd39e"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-05-15_5d.csv",
+      "sha256": "513fcb75ba41853becd26e9a064dbcd544c118f3a1bd3002ef39740ec9f77387"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-05-20_5d.csv",
+      "sha256": "3dd640f25705a3bab24a65f9aa7f0ac7c364cdda3802061ce591dc2454e6ebda"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-05-20_5d.csv",
+      "sha256": "70c8bd8bf56812103d7aa6b2a4cb243600e52a167cb09ae273cd46555d883721"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-05-25_5d.csv",
+      "sha256": "5c2f33e8c50177886170f8598c2d47ce1f9f03841754c3d164efc88aa7de283c"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-05-25_5d.csv",
+      "sha256": "47794f06b01db18d76a6f40f885f8cdf929b4d0bade02a2cc9032c1b7e1fd596"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA20_SP_2025-05-30_2d.csv",
+      "sha256": "653a795d9d509bb891f675535c3887a09240cac7c83f841a8e0321a0202eb572"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/yamal/VIIRS_NOAA21_SP_2025-05-30_2d.csv",
+      "sha256": "f8307e45ba1ea7c09d797e2aff53d1f88eb882731a61f97043bdcf8cd8bf88ee"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-06-01_5d.csv",
+      "sha256": "37d8ed00c8280aa5b0ad57a589c8f51c43af5473a58e8c7ca15b1fa1cf9b4022"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-06-01_5d.csv",
+      "sha256": "e7c9a8e2a42e1cd5f3521832088ca06d580a35120458a9e123b1a4e637b92adc"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-06-06_5d.csv",
+      "sha256": "643ecff7b4de7ff7d8f6c9d267a70744c03cd19a1dc8bd060be86fc3f0f5265c"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-06-06_5d.csv",
+      "sha256": "2510c4b88f2993d12a5af39a6b256fe1e116dbc4c60b7bcabf50307c4e297fc1"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-06-11_5d.csv",
+      "sha256": "7b8a4f65def26c9654d377d6a1c2601213d9afbcf77ac405d91cd7d90e3b36a1"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-06-11_5d.csv",
+      "sha256": "c074bf51e9d298834b367f6952e36aa3773ed2ef2cb13e3dea2bdfe235d274f5"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-06-16_5d.csv",
+      "sha256": "584aef6b058301220dd01c50efa49df543627a7e479b3dce1c5796906303fd46"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-06-16_5d.csv",
+      "sha256": "3b609bc613e2821c658a45b0dd1f89a30882cfcf192f8757f786576b7f5abcc8"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-06-21_5d.csv",
+      "sha256": "8eb8be27d5fc3aea91019406f1d4724b05945f20bf9f9edb7c9d3ea3ef754c89"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-06-21_5d.csv",
+      "sha256": "b86362f82a5101ef732614a93d0f348172f34657e5bec575e9ea00088f2107b5"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-06-26_5d.csv",
+      "sha256": "7a2c0d9920f8b78f8514370fb9ed7a7d9ea98d6656be4a08301b50394fd1525e"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-06-26_5d.csv",
+      "sha256": "0b9346dc681691836c41010ce95b051f42345f9cdcd1dcb27d409ac4d647c125"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-07-01_5d.csv",
+      "sha256": "8723f8c8068809afd336a645324b2177b4b1f9b8f1eb667c51bad159bb070e06"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-07-01_5d.csv",
+      "sha256": "88b5698e653c18724db51f9bd1e6db1993bd6fee784c866e25ce944e4d7daaa3"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-07-06_5d.csv",
+      "sha256": "cce9d6350083112cf5527cd7732e9d970939eee4494db142dd7870a411118313"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-07-06_5d.csv",
+      "sha256": "1e676e5e3b2039b0e858d315bbff67183a65ba2825255688d0abad0856795877"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-07-11_5d.csv",
+      "sha256": "abc30a6dae4765e7fc4d0d154cd2fa63f60534b32bbc6e4e7f7615f316d93f6e"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-07-16_5d.csv",
+      "sha256": "b68d6e88f353ba53aa95a90860e1dbcce716e5a374b35042132f634a6baf308e"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-07-16_5d.csv",
+      "sha256": "0f2d93bb4a4e7385688613715849a50c60e79a1c64f93fc5eb2213f91e574ec0"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-07-21_5d.csv",
+      "sha256": "f7db127fe81256843bffc7dd46ec593d3ab98d974428206a073c4a0c937b3a24"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-07-21_5d.csv",
+      "sha256": "30fc9169a69655cd4e763ac73d25f4371e2342275be1b6b8bad5045dc25a67ac"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-07-26_5d.csv",
+      "sha256": "b2dc5f3d9a9dbc5610552f52d60e6d5a04ee0253660be4bdf623b4d86e26975b"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-07-26_5d.csv",
+      "sha256": "6cbb91dd767aade350720823fcd5b74da027188161d39b524e87095e06114c00"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-07-31_5d.csv",
+      "sha256": "85997fa3b15afe1a8da10992f8e29c266c993009b76a8fdc504245ad86c1b285"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-07-31_5d.csv",
+      "sha256": "1286bdcfd5ff6644458e95af940555330eaf1036d9eaf2762cc1be63170787ed"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-08-05_5d.csv",
+      "sha256": "7f44b5421a4be63ca65c20d6ad931669eba15434d3b18c679947217121afcb66"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-08-05_5d.csv",
+      "sha256": "487b66e63179065a366dab5fa34ff5618d09bf7228f7fc4c3c1edd13f6b8adb3"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-08-10_5d.csv",
+      "sha256": "0d0b2f6b7ec90381b1f515b76de4413a2b58de56ff7c48a8f4ea558695146540"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-08-10_5d.csv",
+      "sha256": "91ce261fda6e21068e2ed3b5ae816344977a3caa9a6c5107fc7ff52d6dfe782b"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-08-15_5d.csv",
+      "sha256": "e6a04cf49cdb834da0984571a6bc159412227da714f22a0925e39bfec9991936"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-08-15_5d.csv",
+      "sha256": "50d57c3c294f8f31b87e2c82aee54cc993019cbb51c703301b40a8cbedfc7dc8"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-08-20_5d.csv",
+      "sha256": "234b00f81576d51c01781f7df1cf25371c483f5dc1c5b833db79f5228c0a356b"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-08-20_5d.csv",
+      "sha256": "71bfb342acb4f0d38ec0023b0c5967adf8bd11bff3c3bf3b85b138bc6d6bf8cc"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-08-25_5d.csv",
+      "sha256": "0d484e70ed362c808e21b5bc5dbdecc2228542a107c4d7eecf66750b6587be15"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-08-25_5d.csv",
+      "sha256": "5f05b5edefa48940e0e263cc9d8760f30fa8ddae1341a0cd4316fc7de3ac7891"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA20_SP_2025-08-30_2d.csv",
+      "sha256": "212025322c87ee5dd20c640be92552ac0359b5e59274be6b1017f83f483c4c4a"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/ecuador/VIIRS_NOAA21_SP_2025-08-30_2d.csv",
+      "sha256": "b05210a5b3eccd4aba4b4c622c68ecf13a75edd515ede9b5b6304925742cf58f"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-06-01_5d.csv",
+      "sha256": "b06bdc5bff7a96abe51e10b604684c34f1461824175b0a14a7211e94ea502b86"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-06-01_5d.csv",
+      "sha256": "4f38b8b1135ac710179c785c8ca2570511be7dcb315134046782515432860e35"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-06-06_5d.csv",
+      "sha256": "03718883ac66c66b63f4deae39e9e0e795f620b5a41da22d184453453932d54b"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-06-06_5d.csv",
+      "sha256": "b54a5c87a8858d532c13e9568163d29953330466c2653662c92d50679361e015"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-06-11_5d.csv",
+      "sha256": "094bbf61d3d5001482dc59403f0cb5c292f7f8057febfe27ee772df20d45d6c3"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-06-11_5d.csv",
+      "sha256": "02a01b7e911ab0a63eed34fc7a15403cbd1acdb4aacc18800b5bfac487054c46"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-06-16_5d.csv",
+      "sha256": "5e809105e85bf5c6c0cbbd35fce01b788b78cdb88c9300421b5b4986de754776"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-06-16_5d.csv",
+      "sha256": "085bd2c7162dcb3aab86aef205e2bf3787933d5baffcad48244c0a2cf715ee91"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-06-21_5d.csv",
+      "sha256": "7d983f69db36625002a90ef8b9043d75a393cf6def22202178764e11c8454599"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-06-21_5d.csv",
+      "sha256": "3d47b96b81e87decc7d6585d48f3a9cca872e01330d8d27b033f0b383be0d1cd"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-06-26_5d.csv",
+      "sha256": "2da74c975a24d78d1f1e21f9074bd1494515779da3ca8eb31076c820de81f094"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-06-26_5d.csv",
+      "sha256": "c3872207dbbea21c5f550a6655afc660800525795582c91fbc7736c958fade65"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-07-01_5d.csv",
+      "sha256": "475f841df2a3625789cedaa69894f4551b15cbd31be56cab132606847e1ff157"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-07-01_5d.csv",
+      "sha256": "662fc6b86ba5ec9e393c739a80ee7912eb4bd953a4579dcb07116774154dcf93"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-07-06_5d.csv",
+      "sha256": "05fd8c1d97863a6b209ef7a97231110cf3094b978cfb6abe6d445dec7700a78d"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-07-06_5d.csv",
+      "sha256": "1c5974693dbfaeab87ed34a6316b6dda309baa0249df7e183bcd5070588a4818"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-07-11_5d.csv",
+      "sha256": "b611ce04945d922fc40d439ffbdc6496edf0a5b06e90d2da5d55b45d72e74618"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-07-11_5d.csv",
+      "sha256": "d077d27337713480188aaefd21ae4bb190d5527e32599d3e85211e73e5195d28"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-07-16_5d.csv",
+      "sha256": "b4005b46badcf8fd124bd2cb9e5433f73a9cca4469fcb1327005134ec347f657"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-07-16_5d.csv",
+      "sha256": "fab959e3d3972857f5de2f086043030200a9101ede7b9f104e78d604af2eee7b"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-07-21_5d.csv",
+      "sha256": "55b26ce3e42eb3af020e5d2f13c54aaed3d38e3d0de1f9b401885b93ef0833ea"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-07-21_5d.csv",
+      "sha256": "b918b67f6cfc2a772523afbd5a12aeb7826e9507b45ef3a74ca5921c0f0919aa"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-07-26_5d.csv",
+      "sha256": "a58d0e3684a8b3c6175dba1124c567f2cf09f14b0f2e129822cf7b752403a45a"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-07-26_5d.csv",
+      "sha256": "ae6c15d58ea310b6f4b764c262ac716c8c00ae5bd88157b7b442e6ea1209c7c3"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-07-31_5d.csv",
+      "sha256": "f9824616aa405b0c45e2a230e28f85c7665f3ae004113e422e015d1406d7d9dc"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-07-31_5d.csv",
+      "sha256": "96ada72597d3882ecb5c36ce573cfa8b21177380b91b477157d104560dce052f"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-08-05_5d.csv",
+      "sha256": "ec7b210cbb7dbd0097399aa6b9e5493a75552b240e62cf085c0a3fea43586cfb"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-08-05_5d.csv",
+      "sha256": "aeab9e7bf227a41dbe2a8147e879e18a8ddedd57b19bfc2e434b2ae7575841b8"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-08-10_5d.csv",
+      "sha256": "2f23f0e35066340035dfc983cb32d0247bde6cf3171a4bc1dce35a86c0615cbc"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-08-10_5d.csv",
+      "sha256": "6a2d7470ef2420c2864d955e5d55273c8eb6d3662c52e467a1dfde3c50e294cc"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-08-15_5d.csv",
+      "sha256": "65a44336c288306866d25f6650c6e402011bfd0489a88f8e8b1de5dbed3fc6eb"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-08-15_5d.csv",
+      "sha256": "303426aedb441dc9d0e208084ad167afc85079fd5d6020e2103e31ddbcb36da0"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-08-20_5d.csv",
+      "sha256": "c4fa1d10d635904da6d76bb300b14fd15aa1f63438ef989cc5a9559626daa707"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-08-20_5d.csv",
+      "sha256": "b9e4b869033d104c9ba11dd4cac65e653c07e6ece05260d87118a8c4eb5cf0d3"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-08-25_5d.csv",
+      "sha256": "d67435b2921abd9b8c8bfd6327853d0b781846bec7217e2f3b93849afe344961"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-08-25_5d.csv",
+      "sha256": "c8f087ffb0a16a9ae9f8a8994e6d517142eeaeda1b1377df15492d5eeb85219e"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA20_SP_2025-08-30_2d.csv",
+      "sha256": "77a88c3bc41d5b3331d345952c0c79f8e360b5e33f3f1c227d9687d9d92125bf"
+    },
+    {
+      "path": "data/raw/risk_v2_expansion/congo/VIIRS_NOAA21_SP_2025-08-30_2d.csv",
+      "sha256": "faef7c2d5487e1e89217c9925a3cc57f108e39d016e94fb163957dd211903ef5"
+    }
+  ],
+  "provider": "https://firms.modaps.eosdis.nasa.gov",
+  "protocol_sha256": "0ed71f67777ba0e581dc9c953d9beee6f5bd364645f483e511ffcf39212266a6"
+}

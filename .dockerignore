@@ -1,0 +1,14 @@
+*
+!web
+web/node_modules
+web/dist
+!server
+!demo
+!reports/ranking_comparison
+!reports/evaluation
+!scripts/global_regions.json
+!scripts/fetch_flare_layer.py
+**/__pycache__
+**/.DS_Store
+**/.env*
+demo/processed/map_annual_flare_latest.geojson

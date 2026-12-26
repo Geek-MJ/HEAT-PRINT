@@ -1,0 +1,33 @@
+{
+  "name": "monagas",
+  "pixels": 12442,
+  "days": 7093,
+  "files": 25,
+  "sources": {
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-01_5d.csv": "9a2f8a8235060f09a0d702fd1c96f6636623ee662372723572c227fb8d45ad82",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-06_5d.csv": "77bc565bab21730f20a48302d62b6807744d323d0ec6aeb06db3a0fd86e6dadd",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-11_5d.csv": "f32475a42153bb2041a1c8453e7eef6c2109acb6d4272c7072dfb9aa4b02b358",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-16_5d.csv": "9faed6b4c8e3e771e8074a038a08751863d674c567e8b7190c018fe533c612ac",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-21_5d.csv": "0ec282b03e14897ace45533d74550e0ab78ead771fdc6ebf2292ad67baff7544",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-26_5d.csv": "8b5110a73289d1ab7d2ded66ff08705a2a2faf72b03e023ad469afd0fd5ad265",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-01_5d.csv": "4d7ec1eac9887657dd94d29fd3599e39eb98af9369ee3db8f402d2c3d98a1bc1",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-06_5d.csv": "f78e62d60a810e156446cc9ddd828972389cbc2fc71eee4dcb625e9f82841699",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-11_5d.csv": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-16_5d.csv": "2fb32c8d95592660fef6f454e2bde1b7aa66e9b8172aeeb2a11142e8e043458e",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-21_5d.csv": "611a56d59c2cc7faab2218e5f2a5ee7da10d6837eba111c5ffd44860bff0bfb7",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-26_5d.csv": "4aabce4056672dd90a498b3997555e2fabfd0ca18871479bc245dadfb1296fb0",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-31_5d.csv": "db0e0a7359ca311ecd7d46a21689807f356c1218b97327b7fde75c2cb09bd772",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-05_5d.csv": "d56f42f8fe19fc4a593deb05a3a1826e15151b0fe2661bc62fb77417e363fbeb",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-10_5d.csv": "f5506fdc4b0cb723680c00dd7651d5c9ae3f7d088ea074d528ea4056c9972fea",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-15_5d.csv": "daf07296d308c33e9777ad8fa7955ca65b04601594257abe8d5c508d168c07a2",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-20_5d.csv": "fba2a475f6d4e9e77ad43fa34dadfd72d5ae3fe7fc9052c3f3db3300229594b4",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-25_5d.csv": "4a9e0c78f26c12d7f79599b5da90f11d92d3a66d3a0c172e8f932fb7daeb5457",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-30_5d.csv": "c90c8ae3aaba3ba53d2efa9eca5b3f6435160d14545edd701f8bdd8fbd21521b",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-04_5d.csv": "f5282131a64a5f39322a9d9c50e2ee50423066197558ce80e2c72b66e4dc2180",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-09_5d.csv": "c3bb3b0c7f329b79022d0895d866735d4e4d4d4c955f462d455f45192f6b4d1d",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-14_5d.csv": "37a7872aabe20721d1ef0d9166060e473fb2fec52ff5cea25cc3972ce1f908cb",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-19_5d.csv": "46193a76df842d7bb3ab3563f7df8575b1f9883878a2efa98798a20ecb70b90f",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-24_5d.csv": "0f7b0b9247de367cfe442d7d445c2980305d2b76daa6859ef74491a2682ce93d",
+    "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-29_2d.csv": "de9aa71a472ad387e40f924b0b8cd3d7344380b5069c9deee1c8d98e597eea02"
+  }
+}

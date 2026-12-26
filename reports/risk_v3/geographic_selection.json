@@ -1,0 +1,65 @@
+{
+  "catalog_hash": "60cd81158ffed16402802bfe3c37e2ac9dac80878b2303d1fbae4ed67c358c73",
+  "regions": {
+    "mexico_central": {
+      "box": [
+        -99,
+        18,
+        -96,
+        21
+      ],
+      "catalog_sites": 67,
+      "catalog_bcm": 0.24023163441153517
+    },
+    "brazil_offshore": {
+      "box": [
+        -45,
+        -27,
+        -42,
+        -24
+      ],
+      "catalog_sites": 35,
+      "catalog_bcm": 0.6466253098309938
+    },
+    "libya_east": {
+      "box": [
+        21,
+        27,
+        24,
+        30
+      ],
+      "catalog_sites": 64,
+      "catalog_bcm": 2.325991872867842
+    },
+    "upper_mesopotamia": {
+      "box": [
+        39,
+        36,
+        42,
+        39
+      ],
+      "catalog_sites": 70,
+      "catalog_bcm": 0.23737351549362798
+    },
+    "persian_gulf": {
+      "box": [
+        51,
+        27,
+        54,
+        30
+      ],
+      "catalog_sites": 48,
+      "catalog_bcm": 4.110022782358098
+    },
+    "east_siberia": {
+      "box": [
+        105,
+        57,
+        108,
+        60
+      ],
+      "catalog_sites": 142,
+      "catalog_bcm": 5.7786040075390925
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Render Blueprint for a public, read-only copy. Needs no secrets.
+# The free plan sleeps after 15 minutes, so the first visit after a pause is slow. Nothing is stored about visitors.
+services:
+  - type: web
+    name: heatprint
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    autoDeployTrigger: "off"
+    envVars:
+      - key: HEATPRINT_PUBLIC
+        value: "1"
+      - key: HEATPRINT_DATA
+        value: demo

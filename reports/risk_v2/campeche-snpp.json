@@ -1,0 +1,33 @@
+{
+  "name": "campeche",
+  "pixels": 11839,
+  "days": 7104,
+  "files": 25,
+  "sources": {
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-01_5d.csv": "3a38bb75371dc4d505b59c9dae51f0f7784ce25276c8e32becad12e6dc0e3573",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-06_5d.csv": "7da931f88507a613b11b138ba5202ad938b8722a65fb2d2445a569d0389f3034",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-11_5d.csv": "e8f34be0f30b6406279faf1022facd341f7ac4a6cffd3f24355d0127185dadc4",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-16_5d.csv": "e93f696a713a6f21c3fa47ed192bbb26ca07ef8f2b3ab7bcd589cd0e8b5efa73",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-21_5d.csv": "ea6fb58aa01a5f9f54675b2454411d3edd4030e80569ce2c34eefece8bc1c7fa",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-26_5d.csv": "af26ee48c543ae230ca3a809d680e2e5b86c79573dbccba5cc3b5cad51c2912a",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-01_5d.csv": "5e078711e366dd5e1d81daaec2849947f6f196c7ab2c8a7414dad4a4286af9e5",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-06_5d.csv": "2f40caebaf187a023f8793ee92d627206f7ed2ca38541db94bb2495b6496cf0f",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-11_5d.csv": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-16_5d.csv": "541c10bb8054ce32cb2387aa96c37d481d525c11175339f1dc699ff618232a13",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-21_5d.csv": "26e16e961678b48d512836623ca50268ff51a77b650b4e7c272ad83f2e100552",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-26_5d.csv": "386765d64660f87362448e8c1165f7b9a31d313367ed8ecd5fd3846f12957313",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-31_5d.csv": "7b7b0954c0d0bd0a8a364fd287b54d96aa935df4978ffe5d69577ae59496ba46",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-05_5d.csv": "5316e180c341a75c39c3ca216703dc9a2231763c2d287c34b432050cfd422ea1",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-10_5d.csv": "59df7d8ae0f19abfbff0baa85282ba89db46886800518b60cd12b572f03b9a3b",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-15_5d.csv": "cf2de4b5b725fe7fe345ba8602216998fefab4fa909e7c87f151c84c005f879c",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-20_5d.csv": "6117110a5d97bc4702c785c788287ae94703ca4ab58b70c268afe479e8cc190f",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-25_5d.csv": "74b4639f4336f0468ae358c8a3c197cb2da5b9c52a16b65428b7740b98fa0688",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-30_5d.csv": "4c95d3bfcb5795bfb87b16985a5c431ba12796d6cbae98e4a596c7de4457a318",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-04_5d.csv": "09f37a6ba38f87ecffb8fae54bc9fc6fbe3e529b579278f2b770437f58eb677b",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-09_5d.csv": "2193ccac9229967d49b370466eb0cb32c7f9c430992c0d2eb0802ed9fea5ded9",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-14_5d.csv": "5ec73d6c458e8597ced87c45d58a70e9985caaf4a22f0ab5a180082ebbe9fb57",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-19_5d.csv": "f3a99ef982c78e346795bc5e69040047435a984e1c4777b43507ae1b85b49c0c",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-24_5d.csv": "943569f79de904840b54f3e8b1ba4ccf56616ab32f9a309422847ffb9769870e",
+    "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-29_2d.csv": "98ed3aedb455fa24b1383e76e612bd40f7aebf74029960cf2c8fd9c625c6c65d"
+  }
+}

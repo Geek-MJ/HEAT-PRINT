@@ -1,0 +1,132 @@
+{
+  "status": "Fresh, previously untested October 1\u201324 2026 NRT diagnostic; no refit or model selection. Separate April\u2013September final test remains untouched. Standard history up to Sep 30 used as causal context, both origin and target in October NRT.",
+  "samples": 166,
+  "cells": 65,
+  "unique_target_days": 16,
+  "target_dates": [
+    "2026-10-04",
+    "2026-10-24"
+  ],
+  "frozen_noaa_selected": "noaa_full/Validation_blend",
+  "frozen_recent_selected": "noaa_recent/Validation_blend",
+  "metrics": {
+    "Persistence": {
+      "mae_mw": 0.5512048192771084,
+      "rmse_mw": 0.9995459812708462,
+      "median_abs_error_mw": 0.32,
+      "p90_abs_error_mw": 1.2200000000000002
+    },
+    "Rolling median 7": {
+      "mae_mw": 0.4056927710843373,
+      "rmse_mw": 0.7822801280840391,
+      "median_abs_error_mw": 0.24499999999999994,
+      "p90_abs_error_mw": 0.6975
+    },
+    "Rolling median 14": {
+      "mae_mw": 0.400210843373494,
+      "rmse_mw": 0.7856016514871116,
+      "median_abs_error_mw": 0.23624999999999996,
+      "p90_abs_error_mw": 0.6925000000000001
+    },
+    "Expanding median": {
+      "mae_mw": 0.41390060240963855,
+      "rmse_mw": 0.7577616699820439,
+      "median_abs_error_mw": 0.24999999999999986,
+      "p90_abs_error_mw": 0.7449999999999999
+    },
+    "noaa_full/RF_log": {
+      "mae_mw": 0.39024281042415765,
+      "rmse_mw": 0.7433045565943955,
+      "median_abs_error_mw": 0.23829782196664587,
+      "p90_abs_error_mw": 0.7838453944764405
+    },
+    "noaa_full/ExtraTrees_log": {
+      "mae_mw": 0.39002796863607453,
+      "rmse_mw": 0.7410075614616896,
+      "median_abs_error_mw": 0.2408052096889543,
+      "p90_abs_error_mw": 0.7092922569354807
+    },
+    "noaa_full/HistGB_log": {
+      "mae_mw": 0.3943140527289158,
+      "rmse_mw": 0.7816941126902573,
+      "median_abs_error_mw": 0.24733675774365455,
+      "p90_abs_error_mw": 0.6693421725340915
+    },
+    "noaa_full/XGB_log_d3": {
+      "mae_mw": 0.40288156270980835,
+      "rmse_mw": 0.7680782079696655,
+      "median_abs_error_mw": 0.25389957666397095,
+      "p90_abs_error_mw": 0.6771362137794494
+    },
+    "noaa_full/XGB_log_d5": {
+      "mae_mw": 0.3886340856552124,
+      "rmse_mw": 0.7489827871322632,
+      "median_abs_error_mw": 0.25127777814865115,
+      "p90_abs_error_mw": 0.7170370769500732
+    },
+    "noaa_full/XGB_MAE_MW": {
+      "mae_mw": 0.39016246795654297,
+      "rmse_mw": 0.7651874423027039,
+      "median_abs_error_mw": 0.24054683208465577,
+      "p90_abs_error_mw": 0.6961788868904113
+    },
+    "noaa_full/CatBoost_log_d5": {
+      "mae_mw": 0.3963630677538866,
+      "rmse_mw": 0.7807107228747273,
+      "median_abs_error_mw": 0.24278638113515089,
+      "p90_abs_error_mw": 0.7137419194813738
+    },
+    "noaa_full/CatBoost_log_d7": {
+      "mae_mw": 0.39513399759289314,
+      "rmse_mw": 0.782938211857103,
+      "median_abs_error_mw": 0.22032271807569087,
+      "p90_abs_error_mw": 0.7391069667013147
+    },
+    "noaa_full/CatBoost_MAE_MW": {
+      "mae_mw": 0.39338302281868937,
+      "rmse_mw": 0.7717466361917263,
+      "median_abs_error_mw": 0.22752310262798026,
+      "p90_abs_error_mw": 0.6873294468643428
+    },
+    "noaa_full/XGB_MAE_recentweighted": {
+      "mae_mw": 0.4001654088497162,
+      "rmse_mw": 0.7816749811172485,
+      "median_abs_error_mw": 0.25027275800704957,
+      "p90_abs_error_mw": 0.7532459449768066
+    },
+    "noaa_full/CatBoost_MAE_recentweighted": {
+      "mae_mw": 0.39471017515108997,
+      "rmse_mw": 0.780293037601899,
+      "median_abs_error_mw": 0.22472135936905518,
+      "p90_abs_error_mw": 0.7152494091088829
+    },
+    "noaa_full/HEATPRINT_TCN_attention": {
+      "mae_mw": 0.4132381081581116,
+      "rmse_mw": 0.791958749294281,
+      "median_abs_error_mw": 0.26816829085350036,
+      "p90_abs_error_mw": 0.734745044708252
+    },
+    "noaa_full/Validation_blend": {
+      "mae_mw": 0.3924091160297394,
+      "rmse_mw": 0.7634431719779968,
+      "median_abs_error_mw": 0.24122673869133,
+      "p90_abs_error_mw": 0.7447917103767394
+    },
+    "noaa_recent/Validation_blend": {
+      "mae_mw": 0.403479494847447,
+      "rmse_mw": 0.7776077251020457,
+      "median_abs_error_mw": 0.249708880186081,
+      "p90_abs_error_mw": 0.7225765514373779
+    }
+  },
+  "comparison_to_rolling_7": {
+    "mae_difference_mw": 0.013283604929246101,
+    "relative_mae_reduction": 0.032743016085156326,
+    "date_block_bootstrap_95pct_ci_mw": [
+      -0.028754596268405777,
+      0.05483544335479655
+    ],
+    "note": "Exploratory; repeated cells/spatial dependence not fully represented."
+  },
+  "limitations": "Conditional on detection both dates, not flare occurrence or emission forecast. Same pilot region, not geographic generalization. NRT vs standard product domain shift."
+}

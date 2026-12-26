@@ -1,0 +1,120 @@
+{
+  "risk_model_version": "unavailable",
+  "case_id": "eagle_ford__611_3201",
+  "region": "eagle_ford",
+  "cell_id": "611_3201",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 28.936598986189047,
+  "longitude": -97.85597351563527,
+  "observation_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "priority": "insufficient_history",
+  "reason": "Not enough earlier observed days",
+  "next_step": "Acquire more observations before ranking.",
+  "latest_observed_mw": 2.405,
+  "prior_7_observed_median_mw": 1.38,
+  "prior_observation_days": 1,
+  "historical_max_mw": 1.38,
+  "historical_p90_mw": 1.38,
+  "recent_distinct_observed_days": 2,
+  "today_pixel_count": 2,
+  "today_approx_pass_count": 2,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "near_catalog",
+  "latest_catalog": {
+    "distance_m": 208.29794258133649,
+    "catalog_id": "s_6094",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": 5.5595848364194005,
+    "pixel_observed_utc": "2026-11-30T08:05:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 208.29794258133649,
+    "catalog_id": "s_6094",
+    "year": 2012,
+    "pixel_observed_utc": "2026-11-30T08:05:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Eagleville (Eagle Ford-2) - Murphy Expl. & Prod. Co. - Usa Oil and Gas Asset (Texas, United States)",
+    "id": "L100000321600",
+    "distance_km": 2.666274735505729,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": null,
+  "risk_rank_within_region_sensor": null,
+  "risk_eligible_count": 9,
+  "forecast": {
+    "value_mw": null,
+    "target_date": "2026-12-25",
+    "interval_low_mw": null,
+    "interval_high_mw": null,
+    "historical_interval_nominal": null,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Insufficient observation history",
+    "status": "unavailable",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "Corroboration: 2 approximate independent satellite passes today; 0 earlier elevated observed days within 30 days."
+  ],
+  "cautions": [
+    "A 2012\u20132025 catalog flare estimate is within 208 m of at least one recent recorded pixel; source attribution is unverified.",
+    "Fewer than five earlier observed days; no learned forecast should be trusted."
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "observed_median_mw": 1.38,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2026-12-24",
+      "observed_median_mw": 2.405,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.38
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-24T07:13:00+00:00",
+      "latitude": 28.93589,
+      "longitude": -97.8595,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 3.01,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-20_5d.csv"
+    },
+    {
+      "observed_utc": "2026-12-24T08:54:00+00:00",
+      "latitude": 28.93646,
+      "longitude": -97.85836,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 1.8,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-20_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "eagle_ford",
+      "day": "2026-12-24",
+      "lon": -97.85597351563527,
+      "lat": 28.936598986189047
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 260
+}

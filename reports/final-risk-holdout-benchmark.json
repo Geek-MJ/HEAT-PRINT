@@ -1,0 +1,13 @@
+{
+  "selected": "CatBoost",
+  "samples": 2547,
+  "positive": 231,
+  "prevalence": 0.09069493521790342,
+  "average_precision": 0.3729579057896005,
+  "auroc": 0.7997256054250874,
+  "brier": 0.06951496390786885,
+  "precision_top_10pct": 0.36470588235294116,
+  "recall_top_10pct": 0.4025974025974026,
+  "target": "2x rolling median and +1 MW; >=5 prior observations",
+  "scope": "Conditional observed thermal activity; not actual flare occurrence or emissions. No tuning on this benchmark."
+}

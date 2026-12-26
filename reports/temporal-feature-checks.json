@@ -1,0 +1,6 @@
+{
+  "sampled_origins": 500,
+  "assertions_passed": 8000,
+  "result": "PASS",
+  "note": "Prefix and neighbor checks do not prove absence of all forms of leakage; they verify key causal feature definitions on sampled NOAA rows."
+}

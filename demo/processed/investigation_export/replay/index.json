@@ -1,0 +1,23 @@
+[
+  {
+    "origin_date": "2026-04-15",
+    "target_date": "2026-04-16",
+    "eligible": 55,
+    "subsequent_observed": 29,
+    "mode": "retrospective standard archive, model trained earlier; not an original issue-time forecast"
+  },
+  {
+    "origin_date": "2026-07-15",
+    "target_date": "2026-07-16",
+    "eligible": 37,
+    "subsequent_observed": 14,
+    "mode": "retrospective standard archive, model trained earlier; not an original issue-time forecast"
+  },
+  {
+    "origin_date": "2026-09-15",
+    "target_date": "2026-09-16",
+    "eligible": 48,
+    "subsequent_observed": 4,
+    "mode": "retrospective standard archive, model trained earlier; not an original issue-time forecast"
+  }
+]

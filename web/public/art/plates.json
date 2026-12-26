@@ -1,0 +1,54 @@
+{
+ "permian__652_3516": {
+  "center": [
+   -103.3895159282449,
+   31.77386920138858
+  ],
+  "plates": [
+   {
+    "file": "permian__652_3516-continent.webp",
+    "width_km": 3200,
+    "height_km": 2400,
+    "kind": "elevation"
+   },
+   {
+    "file": "permian__652_3516-region.webp",
+    "width_km": 170,
+    "height_km": 118,
+    "kind": "elevation"
+   },
+   {
+    "file": "permian__652_3516-field.webp",
+    "width_km": 30,
+    "height_km": 24,
+    "kind": "elevation"
+   }
+  ]
+ },
+ "neuquen__514_5711": {
+  "center": [
+   -68.83314471511616,
+   -38.74506495004716
+  ],
+  "plates": [
+   {
+    "file": "neuquen__514_5711-continent.webp",
+    "width_km": 3200,
+    "height_km": 2400,
+    "kind": "elevation"
+   },
+   {
+    "file": "neuquen__514_5711-region.webp",
+    "width_km": 170,
+    "height_km": 118,
+    "kind": "elevation"
+   },
+   {
+    "file": "neuquen__514_5711-field.webp",
+    "width_km": 30,
+    "height_km": 24,
+    "kind": "elevation"
+   }
+  ]
+ }
+}

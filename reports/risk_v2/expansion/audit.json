@@ -1,0 +1,12 @@
+{
+  "rows": 32393,
+  "additional_rows": 1423,
+  "regions": {
+    "congo": 962,
+    "yamal": 425,
+    "ecuador": 36
+  },
+  "additional_positives": 234,
+  "train_end": "2025-08-31",
+  "first_day": "2025-03-07"
+}

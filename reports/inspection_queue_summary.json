@@ -1,0 +1,13 @@
+{
+  "origin_date": "2026-12-23",
+  "cells": 15,
+  "priority_counts": {
+    "routine_observed": 10,
+    "insufficient_history": 3,
+    "observed_escalation": 1,
+    "forecast_watch": 1
+  },
+  "generated_at_utc": "2026-12-24T21:05:28.502766+00:00",
+  "source": "NASA NOAA20/21 FIRMS; GEM field centroid context; annual flare estimates; provisional adaptive models",
+  "warning": "Observed escalation and forecast watch are investigation leads, not verified flare or legal violation. No detection means no observation, not safe. Annual volume is separate from MW. Watch is a top-decile ranking, not an absolute hazard score."
+}

@@ -1,0 +1,24 @@
+{
+  "raw_rows": 3493,
+  "valid_unique": 3493,
+  "files": 38,
+  "range": [
+    "2026-07-01",
+    "2026-09-30"
+  ],
+  "daily_rows": 2022,
+  "cells": 424,
+  "by_year": {
+    "2026": 3493
+  },
+  "target_pairs": {
+    "train": 0,
+    "validation": 0,
+    "retrospective_2025": 0,
+    "independent_2026": 0
+  },
+  "rows_by_sensor_family": {
+    "0": 2022
+  },
+  "features": "Current and prior observed cell data; same completed day neighbor summaries. No gas/registry variables used, no interpolated no-detection labels. Next-day target requires detections both days."
+}

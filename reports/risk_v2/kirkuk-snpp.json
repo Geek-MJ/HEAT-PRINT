@@ -1,0 +1,33 @@
+{
+  "name": "kirkuk",
+  "pixels": 7288,
+  "days": 3709,
+  "files": 25,
+  "sources": {
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-01_5d.csv": "e8cab97cbc87f30f4512891e5c280c02ff4cb2ee9a0e278e4900a114fb28abac",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-06_5d.csv": "9b8963cd41f8174a7b0679acb64739729654bac391d5f8684540059edc5aa908",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-11_5d.csv": "1f0c0abb3f1f0ee947174b29b330b7b563a2cb81f62867780e330062d589dbd4",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-16_5d.csv": "27736eca8464ec09293029b6d91972e7cfdb94e92fd5969a7abf0f2e0f72fdde",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-21_5d.csv": "709b01f94d6a78c39cf8aaf84b9103ff1ffa39687c9ae3de67184611a8b92e89",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-26_5d.csv": "9e3cac18849612784cf5c177fe94a2c0a6ad26446396d1e786868ec530664e80",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-31_5d.csv": "4884341dfdee2bb824643fffbf9a78e625ffe768743b5b48dcc7a045aeee0037",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-05_5d.csv": "3367d509d1eb96a0c417e6ea5d61886ee260b27f2e9460c6867e13fd538541cc",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-10_5d.csv": "5d6f0dee33f901611ac2d44546a77d6a27e7a4d515c4be6cb568869d3b490385",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-15_5d.csv": "e4ffedc621c76fd6949145fb4a9b7ef0ca7bef2b6acd599f9c0dec8914f1eed3",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-20_5d.csv": "3c2b22d8935941d5bd6f73ff25958da5e1111a157095aaa0160c0bb56e23162a",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-25_5d.csv": "39de4fe8f38bbff22aecd349c4cd06667653fc3f32f87932164056c61f24a263",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-30_5d.csv": "69d5e5abd72b60df211c7a065ae78cc3bb1297b6d62a4491e11bef07d83b4365",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-04_5d.csv": "1fc391d90c5d58796e94436579e95679b76fc86f8c617a44c52ed42eaddd4672",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-09_5d.csv": "6f122707e69dfa9b76730e3550b5e79b00cbcef61fb0807d6cc6bf6fff84a168",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-14_5d.csv": "87e92595b6773e6eea8212230339aca335e415845fe8056470b455943bf309bb",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-19_5d.csv": "d8375dada34583795f749291c9d8d4e2b6624061eba6fd0bf60ad47298a7ba06",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-24_5d.csv": "2b6cb85a0da518af6465e5bd169c5bbef90c0a1c4511ebea2c44fd864406cad6",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-01_5d.csv": "7bd1afb2065f67893e986ceda32bb8a997e8145307cd16da1531d295a02e4d7d",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-06_5d.csv": "46cb9a8d96d5053b4f8b9d5683932ee4209aba3f208dabf8bcd6ba0ce37233aa",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-11_5d.csv": "98a05aaeca82568d3ddd57b1f4d7204fae241eca41d18baf6726cf789578e599",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-16_5d.csv": "8af9146ae491b46acae0b45d38356f34eeda6924b814c71d2b737f5e27e781d8",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-21_5d.csv": "a06e91016ade64aae6cb95e45f7bc7dfa1ffa8bc54ec8f9b7c6149b2c5c542d4",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-26_5d.csv": "0c318088d8a36772bd23d3c4e216b2ddfc8235e00bc772652f218fd44734f048",
+    "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-31_1d.csv": "7d1e9d8f70faec4911b60e8478a0d10d4f544b541add96b033ca6022032657e4"
+  }
+}

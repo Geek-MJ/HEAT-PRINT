@@ -1,0 +1,110 @@
+[
+  {
+    "archive": "cams_forecast_2026-12-24_0000_5d.zip",
+    "member": "data_sfc.nc",
+    "dimensions": {
+      "forecast_period": 6,
+      "forecast_reference_time": 1,
+      "latitude": 5,
+      "longitude": 6
+    },
+    "variables": {
+      "tc_ch4": {
+        "units": "kg m**-2",
+        "long_name": "Total column methane",
+        "shape": [
+          6,
+          1,
+          5,
+          6
+        ],
+        "finite_values": 180
+      },
+      "tcno2": {
+        "units": "kg m**-2",
+        "long_name": "Total column Nitrogen dioxide",
+        "shape": [
+          6,
+          1,
+          5,
+          6
+        ],
+        "finite_values": 180
+      },
+      "tcco": {
+        "units": "kg m**-2",
+        "long_name": "Total column Carbon monoxide",
+        "shape": [
+          6,
+          1,
+          5,
+          6
+        ],
+        "finite_values": 180
+      },
+      "tcso2": {
+        "units": "kg m**-2",
+        "long_name": "Total column Sulphur dioxide",
+        "shape": [
+          6,
+          1,
+          5,
+          6
+        ],
+        "finite_values": 180
+      },
+      "u10": {
+        "units": "m s**-1",
+        "long_name": "10 metre U wind component",
+        "shape": [
+          6,
+          1,
+          5,
+          6
+        ],
+        "finite_values": 180
+      },
+      "v10": {
+        "units": "m s**-1",
+        "long_name": "10 metre V wind component",
+        "shape": [
+          6,
+          1,
+          5,
+          6
+        ],
+        "finite_values": 180
+      }
+    },
+    "time_coordinates": {
+      "forecast_period": {
+        "dtype": "timedelta64[ns]",
+        "values": [
+          "0 nanoseconds",
+          "86400000000000 nanoseconds",
+          "172800000000000 nanoseconds",
+          "259200000000000 nanoseconds",
+          "345600000000000 nanoseconds",
+          "432000000000000 nanoseconds"
+        ]
+      },
+      "forecast_reference_time": {
+        "dtype": "datetime64[ns]",
+        "values": [
+          "2026-12-24T00:00:00.000000000"
+        ]
+      },
+      "valid_time": {
+        "dtype": "datetime64[ns]",
+        "values": [
+          "2026-12-24T00:00:00.000000000",
+          "2026-12-25T00:00:00.000000000",
+          "2026-12-26T00:00:00.000000000",
+          "2026-12-27T00:00:00.000000000",
+          "2026-12-28T00:00:00.000000000",
+          "2026-12-29T00:00:00.000000000"
+        ]
+      }
+    }
+  }
+]

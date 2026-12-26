@@ -1,0 +1,302 @@
+{
+  "risk_model_version": "regional_v2_noaa",
+  "case_id": "libya__361_3146",
+  "region": "libya",
+  "cell_id": "361_3146",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 28.437661075662678,
+  "longitude": 19.5856939135226,
+  "observation_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "priority": "routine_observed",
+  "reason": "No escalation or priority condition met",
+  "next_step": "Continue monitoring; not a determination of safety.",
+  "latest_observed_mw": 3.17,
+  "prior_7_observed_median_mw": 4.62,
+  "prior_observation_days": 33,
+  "historical_max_mw": 7.08,
+  "historical_p90_mw": 5.253,
+  "recent_distinct_observed_days": 29,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "near_catalog",
+  "latest_catalog": {
+    "distance_m": 28.111071642250863,
+    "catalog_id": "s_8149",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": 5.0196037928966994,
+    "pixel_observed_utc": "2026-12-22T00:22:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 28.111071642250863,
+    "catalog_id": "s_8149",
+    "year": 2014,
+    "pixel_observed_utc": "2026-12-22T00:22:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Wadi Oil and Gas Field (Libya)",
+    "id": "L100000312745",
+    "distance_km": 34.183345281549215,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": 0.021289347177952896,
+  "risk_rank_within_region_sensor": 16,
+  "risk_eligible_count": 17,
+  "forecast": {
+    "value_mw": 4.25,
+    "target_date": "2026-12-25",
+    "interval_low_mw": 0.5657334144856963,
+    "interval_high_mw": 7.934266585514304,
+    "historical_interval_nominal": 0.9,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Rolling historical median with NOAA-only XGBoost/CatBoost risk blend (V2, experimental NRT transfer)",
+    "status": "retrospective_same_target_day_conditional",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [],
+  "cautions": [
+    "A 2012\u20132025 catalog flare estimate is within 28 m of at least one recent recorded pixel; source attribution is unverified.",
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day.",
+    "An earlier observed day reached 7.08 MW, at least as high as today."
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-20",
+      "observed_median_mw": 4.27,
+      "pixel_count": 2,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2026-11-21",
+      "observed_median_mw": 2.67,
+      "pixel_count": 4,
+      "prior_reference_mw": 4.27
+    },
+    {
+      "date": "2026-11-22",
+      "observed_median_mw": 6.755,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.4699999999999998
+    },
+    {
+      "date": "2026-11-23",
+      "observed_median_mw": 5.734999999999999,
+      "pixel_count": 4,
+      "prior_reference_mw": 4.27
+    },
+    {
+      "date": "2026-11-24",
+      "observed_median_mw": 7.08,
+      "pixel_count": 1,
+      "prior_reference_mw": 5.0024999999999995
+    },
+    {
+      "date": "2026-11-25",
+      "observed_median_mw": 5.03,
+      "pixel_count": 1,
+      "prior_reference_mw": 5.734999999999999
+    },
+    {
+      "date": "2026-11-26",
+      "observed_median_mw": 4.525,
+      "pixel_count": 4,
+      "prior_reference_mw": 5.3825
+    },
+    {
+      "date": "2026-11-27",
+      "observed_median_mw": 4.585,
+      "pixel_count": 4,
+      "prior_reference_mw": 5.03
+    },
+    {
+      "date": "2026-11-29",
+      "observed_median_mw": 5.205,
+      "pixel_count": 2,
+      "prior_reference_mw": 5.03
+    },
+    {
+      "date": "2026-11-30",
+      "observed_median_mw": 3.7199999999999998,
+      "pixel_count": 4,
+      "prior_reference_mw": 5.205
+    },
+    {
+      "date": "2026-12-01",
+      "observed_median_mw": 2.355,
+      "pixel_count": 4,
+      "prior_reference_mw": 5.03
+    },
+    {
+      "date": "2026-12-02",
+      "observed_median_mw": 4.105,
+      "pixel_count": 2,
+      "prior_reference_mw": 4.585
+    },
+    {
+      "date": "2026-12-03",
+      "observed_median_mw": 3.91,
+      "pixel_count": 1,
+      "prior_reference_mw": 4.525
+    },
+    {
+      "date": "2026-12-04",
+      "observed_median_mw": 2.97,
+      "pixel_count": 3,
+      "prior_reference_mw": 4.105
+    },
+    {
+      "date": "2026-12-05",
+      "observed_median_mw": 5.245,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.91
+    },
+    {
+      "date": "2026-12-06",
+      "observed_median_mw": 3.5999999999999996,
+      "pixel_count": 4,
+      "prior_reference_mw": 3.91
+    },
+    {
+      "date": "2026-12-07",
+      "observed_median_mw": 2.2350000000000003,
+      "pixel_count": 4,
+      "prior_reference_mw": 3.7199999999999998
+    },
+    {
+      "date": "2026-12-08",
+      "observed_median_mw": 3.28,
+      "pixel_count": 5,
+      "prior_reference_mw": 3.5999999999999996
+    },
+    {
+      "date": "2026-12-09",
+      "observed_median_mw": 3.88,
+      "pixel_count": 4,
+      "prior_reference_mw": 3.5999999999999996
+    },
+    {
+      "date": "2026-12-10",
+      "observed_median_mw": 5.255,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.5999999999999996
+    },
+    {
+      "date": "2026-12-11",
+      "observed_median_mw": 3.4699999999999998,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.5999999999999996
+    },
+    {
+      "date": "2026-12-12",
+      "observed_median_mw": 3.0949999999999998,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.5999999999999996
+    },
+    {
+      "date": "2026-12-13",
+      "observed_median_mw": 3.7249999999999996,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.4699999999999998
+    },
+    {
+      "date": "2026-12-14",
+      "observed_median_mw": 3.87,
+      "pixel_count": 5,
+      "prior_reference_mw": 3.4699999999999998
+    },
+    {
+      "date": "2026-12-15",
+      "observed_median_mw": 4.41,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.7249999999999996
+    },
+    {
+      "date": "2026-12-16",
+      "observed_median_mw": 3.55,
+      "pixel_count": 1,
+      "prior_reference_mw": 3.87
+    },
+    {
+      "date": "2026-12-17",
+      "observed_median_mw": 4.62,
+      "pixel_count": 4,
+      "prior_reference_mw": 3.7249999999999996
+    },
+    {
+      "date": "2026-12-18",
+      "observed_median_mw": 4.665,
+      "pixel_count": 2,
+      "prior_reference_mw": 3.7249999999999996
+    },
+    {
+      "date": "2026-12-19",
+      "observed_median_mw": 4.73,
+      "pixel_count": 1,
+      "prior_reference_mw": 3.87
+    },
+    {
+      "date": "2026-12-20",
+      "observed_median_mw": 2.51,
+      "pixel_count": 5,
+      "prior_reference_mw": 4.41
+    },
+    {
+      "date": "2026-12-21",
+      "observed_median_mw": 3.61,
+      "pixel_count": 1,
+      "prior_reference_mw": 4.41
+    },
+    {
+      "date": "2026-12-22",
+      "observed_median_mw": 4.91,
+      "pixel_count": 1,
+      "prior_reference_mw": 4.41
+    },
+    {
+      "date": "2026-12-23",
+      "observed_median_mw": 4.25,
+      "pixel_count": 4,
+      "prior_reference_mw": 4.62
+    },
+    {
+      "date": "2026-12-24",
+      "observed_median_mw": 3.17,
+      "pixel_count": 1,
+      "prior_reference_mw": 4.62
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-24T01:26:00+00:00",
+      "latitude": 28.43369,
+      "longitude": 19.58252,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp_mw": 3.17,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-20_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "libya",
+      "day": "2026-12-24",
+      "lon": 19.5856939135226,
+      "lat": 28.437661075662678
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 229
+}

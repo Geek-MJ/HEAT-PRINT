@@ -1,0 +1,208 @@
+{
+  "risk_model_version": "regional_v2_noaa",
+  "case_id": "eagle_ford__676_3078",
+  "region": "eagle_ford",
+  "cell_id": "676_3078",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 27.819535247110597,
+  "longitude": -97.20803026003169,
+  "observation_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "priority": "review_first",
+  "reason": "Persistent catalog-unmatched thermal observations",
+  "next_step": "Inspect dated optical imagery and verify source records before any field inspection.",
+  "latest_observed_mw": 1.58,
+  "prior_7_observed_median_mw": 2.26,
+  "prior_observation_days": 17,
+  "historical_max_mw": 4.37,
+  "historical_p90_mw": 3.5100000000000002,
+  "recent_distinct_observed_days": 15,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 2,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": true,
+  "strong_persistent_catalog_unmatched": true,
+  "catalog_status": "unmatched_recent_pixels",
+  "latest_catalog": {
+    "distance_m": 9311.163225765837,
+    "catalog_id": "s_6451a",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": null,
+    "pixel_observed_utc": "2026-11-29T07:39:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 9311.163225765837,
+    "catalog_id": "s_6451a",
+    "year": 2025,
+    "pixel_observed_utc": "2026-11-29T07:39:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Lake Pasture (H-440 Sand) - Hilcorp Energy Oil and Gas Asset (Texas, United States)",
+    "id": "L100000321759",
+    "distance_km": 67.76051243640804,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": 0.09543281383148258,
+  "risk_rank_within_region_sensor": 1,
+  "risk_eligible_count": 9,
+  "forecast": {
+    "value_mw": 1.58,
+    "target_date": "2026-12-25",
+    "interval_low_mw": 0.0,
+    "interval_high_mw": 3.3905538648813147,
+    "historical_interval_nominal": 0.9,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Rolling historical median with NOAA-only XGBoost/CatBoost risk blend (V2, experimental NRT transfer)",
+    "status": "retrospective_same_target_day_conditional",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "Detected on 15 distinct recent days; no annual flare-catalog location within 375 m of any recorded recent pixel.",
+    "Corroboration: 1 approximate independent satellite passes today; 2 earlier elevated observed days within 30 days."
+  ],
+  "cautions": [
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day.",
+    "An earlier observed day reached 4.37 MW, at least as high as today."
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-21",
+      "observed_median_mw": 2.45,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2026-11-22",
+      "observed_median_mw": 1.73,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.45
+    },
+    {
+      "date": "2026-11-23",
+      "observed_median_mw": 1.31,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.09
+    },
+    {
+      "date": "2026-11-25",
+      "observed_median_mw": 1.33,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.73
+    },
+    {
+      "date": "2026-11-26",
+      "observed_median_mw": 1.89,
+      "pixel_count": 5,
+      "prior_reference_mw": 1.53
+    },
+    {
+      "date": "2026-11-28",
+      "observed_median_mw": 3.87,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.73
+    },
+    {
+      "date": "2026-11-29",
+      "observed_median_mw": 1.45,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.81
+    },
+    {
+      "date": "2026-11-30",
+      "observed_median_mw": 1.7349999999999999,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.73
+    },
+    {
+      "date": "2026-12-05",
+      "observed_median_mw": 1.45,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.73
+    },
+    {
+      "date": "2026-12-07",
+      "observed_median_mw": 2.31,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.45
+    },
+    {
+      "date": "2026-12-08",
+      "observed_median_mw": 2.27,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.7349999999999999
+    },
+    {
+      "date": "2026-12-11",
+      "observed_median_mw": 3.27,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.89
+    },
+    {
+      "date": "2026-12-12",
+      "observed_median_mw": 1.43,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.27
+    },
+    {
+      "date": "2026-12-15",
+      "observed_median_mw": 1.51,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.7349999999999999
+    },
+    {
+      "date": "2026-12-16",
+      "observed_median_mw": 4.37,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.7349999999999999
+    },
+    {
+      "date": "2026-12-17",
+      "observed_median_mw": 1.11,
+      "pixel_count": 3,
+      "prior_reference_mw": 2.27
+    },
+    {
+      "date": "2026-12-23",
+      "observed_median_mw": 2.26,
+      "pixel_count": 3,
+      "prior_reference_mw": 2.27
+    },
+    {
+      "date": "2026-12-24",
+      "observed_median_mw": 1.58,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.26
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-24T19:27:00+00:00",
+      "latitude": 27.82116,
+      "longitude": -97.20783,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp_mw": 1.58,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-20_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "eagle_ford",
+      "day": "2026-12-24",
+      "lon": -97.20803026003169,
+      "lat": 27.819535247110597
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 17
+}

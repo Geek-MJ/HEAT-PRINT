@@ -1,0 +1,7762 @@
+{
+ "algeria_hassi__694_3525": {
+  "cell_polygon": [
+   [
+    5.050226,
+    31.844214
+   ],
+   [
+    5.060788,
+    31.844043
+   ],
+   [
+    5.060989,
+    31.853059
+   ],
+   [
+    5.050425,
+    31.85323
+   ],
+   [
+    5.050226,
+    31.844214
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.84788215,
+   "longitude": 5.055272468,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.84788215,
+   "longitude": 5.055272468,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.896,
+   "longitude": 4.969,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__709_3538": {
+  "cell_polygon": [
+   [
+    5.211453,
+    31.958759
+   ],
+   [
+    5.222027,
+    31.958574
+   ],
+   [
+    5.222245,
+    31.967589
+   ],
+   [
+    5.211669,
+    31.967774
+   ],
+   [
+    5.211453,
+    31.958759
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.96090556,
+   "longitude": 5.216055423,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.96090556,
+   "longitude": 5.216055423,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.896,
+   "longitude": 4.969,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__710_3514": {
+  "cell_polygon": [
+   [
+    5.216843,
+    31.742208
+   ],
+   [
+    5.227393,
+    31.742024
+   ],
+   [
+    5.227609,
+    31.75104
+   ],
+   [
+    5.217058,
+    31.751224
+   ],
+   [
+    5.216843,
+    31.742208
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.75089375,
+   "longitude": 5.227181976,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.75089375,
+   "longitude": 5.227181976,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.896,
+   "longitude": 4.969,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__780_3498": {
+  "cell_polygon": [
+   [
+    5.950494,
+    31.583056
+   ],
+   [
+    5.96102,
+    31.582812
+   ],
+   [
+    5.961305,
+    31.591823
+   ],
+   [
+    5.950779,
+    31.592066
+   ],
+   [
+    5.950494,
+    31.583056
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.59112768,
+   "longitude": 5.957672277,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.59112768,
+   "longitude": 5.957672277,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.608,
+   "longitude": 5.923,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__788_3527": {
+  "cell_polygon": [
+   [
+    6.043224,
+    31.842358
+   ],
+   [
+    6.053778,
+    31.842105
+   ],
+   [
+    6.054075,
+    31.851114
+   ],
+   [
+    6.04352,
+    31.851367
+   ],
+   [
+    6.043224,
+    31.842358
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.84917942,
+   "longitude": 6.050149944,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.84917942,
+   "longitude": 6.050149944,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.608,
+   "longitude": 5.923,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__788_3528": {
+  "cell_polygon": [
+   [
+    6.04352,
+    31.851367
+   ],
+   [
+    6.054075,
+    31.851114
+   ],
+   [
+    6.054373,
+    31.860123
+   ],
+   [
+    6.043817,
+    31.860376
+   ],
+   [
+    6.04352,
+    31.851367
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.84917942,
+   "longitude": 6.050149944,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 31.84917942,
+   "longitude": 6.050149944,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 31.608,
+   "longitude": 5.923,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__789_3473": {
+  "cell_polygon": [
+   [
+    6.03793,
+    31.355587
+   ],
+   [
+    6.048429,
+    31.355337
+   ],
+   [
+    6.04872,
+    31.364347
+   ],
+   [
+    6.03822,
+    31.364597
+   ],
+   [
+    6.03793,
+    31.355587
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.36437369,
+   "longitude": 6.048036466,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.36437369,
+   "longitude": 6.048036466,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.364,
+   "longitude": 6.02,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__789_3474": {
+  "cell_polygon": [
+   [
+    6.03822,
+    31.364597
+   ],
+   [
+    6.04872,
+    31.364347
+   ],
+   [
+    6.049011,
+    31.373357
+   ],
+   [
+    6.03851,
+    31.373607
+   ],
+   [
+    6.03822,
+    31.364597
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.36437369,
+   "longitude": 6.048036466,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.36437369,
+   "longitude": 6.048036466,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.364,
+   "longitude": 6.02,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__789_3506": {
+  "cell_polygon": [
+   [
+    6.047569,
+    31.652908
+   ],
+   [
+    6.058102,
+    31.652656
+   ],
+   [
+    6.058397,
+    31.661666
+   ],
+   [
+    6.047864,
+    31.661918
+   ],
+   [
+    6.047569,
+    31.652908
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.64478309,
+   "longitude": 6.075497544,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.64478309,
+   "longitude": 6.075497544,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.608,
+   "longitude": 5.923,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__789_3507": {
+  "cell_polygon": [
+   [
+    6.047864,
+    31.661918
+   ],
+   [
+    6.058397,
+    31.661666
+   ],
+   [
+    6.058693,
+    31.670675
+   ],
+   [
+    6.048158,
+    31.670927
+   ],
+   [
+    6.047864,
+    31.661918
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.67825191,
+   "longitude": 6.029664413,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.67825191,
+   "longitude": 6.029664413,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.608,
+   "longitude": 5.923,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__790_3473": {
+  "cell_polygon": [
+   [
+    6.048429,
+    31.355337
+   ],
+   [
+    6.058928,
+    31.355087
+   ],
+   [
+    6.05922,
+    31.364097
+   ],
+   [
+    6.04872,
+    31.364347
+   ],
+   [
+    6.048429,
+    31.355337
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.35917529,
+   "longitude": 6.051712742,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.35917529,
+   "longitude": 6.051712742,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.364,
+   "longitude": 6.02,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "algeria_hassi__790_3507": {
+  "cell_polygon": [
+   [
+    6.058397,
+    31.661666
+   ],
+   [
+    6.068931,
+    31.661413
+   ],
+   [
+    6.069227,
+    31.670422
+   ],
+   [
+    6.058693,
+    31.670675
+   ],
+   [
+    6.058397,
+    31.661666
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.64478309,
+   "longitude": 6.075497544,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.64478309,
+   "longitude": 6.075497544,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.608,
+   "longitude": 5.923,
+   "operator": "Sonatrach",
+   "status": "operating"
+  }
+ },
+ "eagle_ford__514_3213": {
+  "cell_polygon": [
+   [
+    -98.8562,
+    29.045183
+   ],
+   [
+    -98.845929,
+    29.045171
+   ],
+   [
+    -98.845915,
+    29.054197
+   ],
+   [
+    -98.856188,
+    29.054208
+   ],
+   [
+    -98.8562,
+    29.045183
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.81769366,
+   "longitude": -98.96639951,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 28.81769366,
+   "longitude": -98.96639951,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 28.7125,
+   "longitude": -98.8152,
+   "operator": "Javelin Energy Partners Mgmt",
+   "status": "operating"
+  }
+ },
+ "eagle_ford__604_3217": {
+  "cell_polygon": [
+   [
+    -97.931476,
+    29.077109
+   ],
+   [
+    -97.921204,
+    29.077027
+   ],
+   [
+    -97.92111,
+    29.086051
+   ],
+   [
+    -97.931383,
+    29.086133
+   ],
+   [
+    -97.931476,
+    29.077109
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.09298722,
+   "longitude": -97.90480525,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 29.09298722,
+   "longitude": -97.90480525,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 29.0836,
+   "longitude": -97.9805,
+   "operator": "Warwick-Artemis",
+   "status": "operating"
+  }
+ },
+ "eagle_ford__606_3054": {
+  "cell_polygon": [
+   [
+    -97.925835,
+    27.605831
+   ],
+   [
+    -97.915703,
+    27.605752
+   ],
+   [
+    -97.915614,
+    27.614779
+   ],
+   [
+    -97.925747,
+    27.614857
+   ],
+   [
+    -97.925835,
+    27.605831
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.68690804,
+   "longitude": -97.90488975,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 27.68690804,
+   "longitude": -97.90488975,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 27.0165,
+   "longitude": -97.8537,
+   "operator": "Headington Energy Partners",
+   "status": "operating"
+  }
+ },
+ "eagle_ford__616_3050": {
+  "cell_polygon": [
+   [
+    -97.8249,
+    27.568906
+   ],
+   [
+    -97.814772,
+    27.56882
+   ],
+   [
+    -97.814675,
+    27.577846
+   ],
+   [
+    -97.824804,
+    27.577932
+   ],
+   [
+    -97.8249,
+    27.568906
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.57027952,
+   "longitude": -97.82101724,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 27.57027952,
+   "longitude": -97.82101724,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 27.0165,
+   "longitude": -97.8537,
+   "operator": "Headington Energy Partners",
+   "status": "operating"
+  }
+ },
+ "eagle_ford__653_3104": {
+  "cell_polygon": [
+   [
+    -97.443249,
+    28.052538
+   ],
+   [
+    -97.433077,
+    28.052423
+   ],
+   [
+    -97.432946,
+    28.061447
+   ],
+   [
+    -97.443119,
+    28.061562
+   ],
+   [
+    -97.443249,
+    28.052538
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.93278069,
+   "longitude": -97.32834711,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 27.93278069,
+   "longitude": -97.32834711,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.4154,
+   "longitude": -97.0633,
+   "operator": "Hilcorp Energy",
+   "status": "operating"
+  }
+ },
+ "eagle_ford__676_3078": {
+  "cell_polygon": [
+   [
+    -97.213179,
+    27.815089
+   ],
+   [
+    -97.20303,
+    27.814958
+   ],
+   [
+    -97.202882,
+    27.823981
+   ],
+   [
+    -97.213031,
+    27.824113
+   ],
+   [
+    -97.213179,
+    27.815089
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.88783825,
+   "longitude": -97.27098732,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 27.88783825,
+   "longitude": -97.27098732,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.4154,
+   "longitude": -97.0633,
+   "operator": "Hilcorp Energy",
+   "status": "operating"
+  }
+ },
+ "kuwait__676_3358": {
+  "cell_polygon": [
+   [
+    46.830964,
+    30.341065
+   ],
+   [
+    46.841362,
+    30.340919
+   ],
+   [
+    46.841531,
+    30.349939
+   ],
+   [
+    46.831132,
+    30.350085
+   ],
+   [
+    46.830964,
+    30.341065
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.35251898,
+   "longitude": 46.83776827,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.35251898,
+   "longitude": 46.83776827,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.258,
+   "longitude": 46.829,
+   "operator": "Dhi Qar Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__676_3359": {
+  "cell_polygon": [
+   [
+    46.831132,
+    30.350085
+   ],
+   [
+    46.841531,
+    30.349939
+   ],
+   [
+    46.8417,
+    30.358958
+   ],
+   [
+    46.8313,
+    30.359104
+   ],
+   [
+    46.831132,
+    30.350085
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.35251898,
+   "longitude": 46.83776827,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.35251898,
+   "longitude": 46.83776827,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.258,
+   "longitude": 46.829,
+   "operator": "Dhi Qar Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__721_3375": {
+  "cell_polygon": [
+   [
+    47.30242,
+    30.48696
+   ],
+   [
+    47.312831,
+    30.486775
+   ],
+   [
+    47.313045,
+    30.495792
+   ],
+   [
+    47.302633,
+    30.495976
+   ],
+   [
+    47.30242,
+    30.48696
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.5913,
+   "longitude": 47.3528,
+   "operator": "Rumaila Operating Organization",
+   "status": "operating"
+  }
+ },
+ "kuwait__721_3376": {
+  "cell_polygon": [
+   [
+    47.302633,
+    30.495976
+   ],
+   [
+    47.313045,
+    30.495792
+   ],
+   [
+    47.313258,
+    30.504808
+   ],
+   [
+    47.302845,
+    30.504993
+   ],
+   [
+    47.302633,
+    30.495976
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.5913,
+   "longitude": 47.3528,
+   "operator": "Rumaila Operating Organization",
+   "status": "operating"
+  }
+ },
+ "kuwait__722_3375": {
+  "cell_polygon": [
+   [
+    47.312831,
+    30.486775
+   ],
+   [
+    47.323242,
+    30.48659
+   ],
+   [
+    47.323457,
+    30.495607
+   ],
+   [
+    47.313045,
+    30.495792
+   ],
+   [
+    47.312831,
+    30.486775
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.5913,
+   "longitude": 47.3528,
+   "operator": "Rumaila Operating Organization",
+   "status": "operating"
+  }
+ },
+ "kuwait__722_3376": {
+  "cell_polygon": [
+   [
+    47.313045,
+    30.495792
+   ],
+   [
+    47.323457,
+    30.495607
+   ],
+   [
+    47.323671,
+    30.504623
+   ],
+   [
+    47.313258,
+    30.504808
+   ],
+   [
+    47.313045,
+    30.495792
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.49552904,
+   "longitude": 47.31618373,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.5913,
+   "longitude": 47.3528,
+   "operator": "Rumaila Operating Organization",
+   "status": "operating"
+  }
+ },
+ "kuwait__723_3361": {
+  "cell_polygon": [
+   [
+    47.320252,
+    30.360358
+   ],
+   [
+    47.330649,
+    30.360173
+   ],
+   [
+    47.330863,
+    30.369189
+   ],
+   [
+    47.320465,
+    30.369374
+   ],
+   [
+    47.320252,
+    30.360358
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.36415153,
+   "longitude": 47.33523827,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.36415153,
+   "longitude": 47.33523827,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__723_3365": {
+  "cell_polygon": [
+   [
+    47.321104,
+    30.396424
+   ],
+   [
+    47.331506,
+    30.396239
+   ],
+   [
+    47.33172,
+    30.405256
+   ],
+   [
+    47.321318,
+    30.405441
+   ],
+   [
+    47.321104,
+    30.396424
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.40226024,
+   "longitude": 47.33483099,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.40226024,
+   "longitude": 47.33483099,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__724_3360": {
+  "cell_polygon": [
+   [
+    47.330435,
+    30.351156
+   ],
+   [
+    47.340832,
+    30.35097
+   ],
+   [
+    47.341047,
+    30.359987
+   ],
+   [
+    47.330649,
+    30.360173
+   ],
+   [
+    47.330435,
+    30.351156
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.35829794,
+   "longitude": 47.3386037,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.35829794,
+   "longitude": 47.3386037,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__724_3361": {
+  "cell_polygon": [
+   [
+    47.330649,
+    30.360173
+   ],
+   [
+    47.341047,
+    30.359987
+   ],
+   [
+    47.341261,
+    30.369003
+   ],
+   [
+    47.330863,
+    30.369189
+   ],
+   [
+    47.330649,
+    30.360173
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.36415153,
+   "longitude": 47.33523827,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.36415153,
+   "longitude": 47.33523827,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__724_3365": {
+  "cell_polygon": [
+   [
+    47.331506,
+    30.396239
+   ],
+   [
+    47.341907,
+    30.396053
+   ],
+   [
+    47.342122,
+    30.405069
+   ],
+   [
+    47.33172,
+    30.405256
+   ],
+   [
+    47.331506,
+    30.396239
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.40226024,
+   "longitude": 47.33483099,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.40226024,
+   "longitude": 47.33483099,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__725_3352": {
+  "cell_polygon": [
+   [
+    47.339117,
+    30.278837
+   ],
+   [
+    47.349506,
+    30.278651
+   ],
+   [
+    47.349721,
+    30.287668
+   ],
+   [
+    47.339331,
+    30.287854
+   ],
+   [
+    47.339117,
+    30.278837
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.28125175,
+   "longitude": 47.34819539,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.28125175,
+   "longitude": 47.34819539,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__725_3355": {
+  "cell_polygon": [
+   [
+    47.339759,
+    30.305887
+   ],
+   [
+    47.350151,
+    30.305701
+   ],
+   [
+    47.350366,
+    30.314717
+   ],
+   [
+    47.339974,
+    30.314904
+   ],
+   [
+    47.339759,
+    30.305887
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.31480391,
+   "longitude": 47.34846882,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.31480391,
+   "longitude": 47.34846882,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__725_3356": {
+  "cell_polygon": [
+   [
+    47.339974,
+    30.314904
+   ],
+   [
+    47.350366,
+    30.314717
+   ],
+   [
+    47.350582,
+    30.323734
+   ],
+   [
+    47.340188,
+    30.32392
+   ],
+   [
+    47.339974,
+    30.314904
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.31480391,
+   "longitude": 47.34846882,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.31480391,
+   "longitude": 47.34846882,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__725_3360": {
+  "cell_polygon": [
+   [
+    47.340832,
+    30.35097
+   ],
+   [
+    47.351228,
+    30.350784
+   ],
+   [
+    47.351444,
+    30.3598
+   ],
+   [
+    47.341047,
+    30.359987
+   ],
+   [
+    47.340832,
+    30.35097
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.35829794,
+   "longitude": 47.3386037,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.35829794,
+   "longitude": 47.3386037,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__725_3361": {
+  "cell_polygon": [
+   [
+    47.341047,
+    30.359987
+   ],
+   [
+    47.351444,
+    30.3598
+   ],
+   [
+    47.35166,
+    30.368817
+   ],
+   [
+    47.341261,
+    30.369003
+   ],
+   [
+    47.341047,
+    30.359987
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.35829794,
+   "longitude": 47.3386037,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.35829794,
+   "longitude": 47.3386037,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__726_3351": {
+  "cell_polygon": [
+   [
+    47.349291,
+    30.269635
+   ],
+   [
+    47.359679,
+    30.269448
+   ],
+   [
+    47.359894,
+    30.278464
+   ],
+   [
+    47.349506,
+    30.278651
+   ],
+   [
+    47.349291,
+    30.269635
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__726_3352": {
+  "cell_polygon": [
+   [
+    47.349506,
+    30.278651
+   ],
+   [
+    47.359894,
+    30.278464
+   ],
+   [
+    47.36011,
+    30.287481
+   ],
+   [
+    47.349721,
+    30.287668
+   ],
+   [
+    47.349506,
+    30.278651
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__726_3355": {
+  "cell_polygon": [
+   [
+    47.350151,
+    30.305701
+   ],
+   [
+    47.360542,
+    30.305514
+   ],
+   [
+    47.360759,
+    30.31453
+   ],
+   [
+    47.350366,
+    30.314717
+   ],
+   [
+    47.350151,
+    30.305701
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.31480391,
+   "longitude": 47.34846882,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.31480391,
+   "longitude": 47.34846882,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__727_3351": {
+  "cell_polygon": [
+   [
+    47.359679,
+    30.269448
+   ],
+   [
+    47.370066,
+    30.26926
+   ],
+   [
+    47.370283,
+    30.278276
+   ],
+   [
+    47.359894,
+    30.278464
+   ],
+   [
+    47.359679,
+    30.269448
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__727_3352": {
+  "cell_polygon": [
+   [
+    47.359894,
+    30.278464
+   ],
+   [
+    47.370283,
+    30.278276
+   ],
+   [
+    47.3705,
+    30.287293
+   ],
+   [
+    47.36011,
+    30.287481
+   ],
+   [
+    47.359894,
+    30.278464
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.27940869,
+   "longitude": 47.36115601,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__729_3343": {
+  "cell_polygon": [
+   [
+    47.378716,
+    30.19694
+   ],
+   [
+    47.389095,
+    30.196751
+   ],
+   [
+    47.389313,
+    30.205767
+   ],
+   [
+    47.378932,
+    30.205956
+   ],
+   [
+    47.378716,
+    30.19694
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.19833805,
+   "longitude": 47.38837066,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.19833805,
+   "longitude": 47.38837066,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__729_3344": {
+  "cell_polygon": [
+   [
+    47.378932,
+    30.205956
+   ],
+   [
+    47.389313,
+    30.205767
+   ],
+   [
+    47.389531,
+    30.214784
+   ],
+   [
+    47.37915,
+    30.214973
+   ],
+   [
+    47.378932,
+    30.205956
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__729_3345": {
+  "cell_polygon": [
+   [
+    47.37915,
+    30.214973
+   ],
+   [
+    47.389531,
+    30.214784
+   ],
+   [
+    47.389749,
+    30.2238
+   ],
+   [
+    47.379367,
+    30.223989
+   ],
+   [
+    47.37915,
+    30.214973
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__730_3343": {
+  "cell_polygon": [
+   [
+    47.389095,
+    30.196751
+   ],
+   [
+    47.399475,
+    30.196561
+   ],
+   [
+    47.399694,
+    30.205578
+   ],
+   [
+    47.389313,
+    30.205767
+   ],
+   [
+    47.389095,
+    30.196751
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.19833805,
+   "longitude": 47.38837066,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.19833805,
+   "longitude": 47.38837066,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__730_3344": {
+  "cell_polygon": [
+   [
+    47.389313,
+    30.205767
+   ],
+   [
+    47.399694,
+    30.205578
+   ],
+   [
+    47.399913,
+    30.214594
+   ],
+   [
+    47.389531,
+    30.214784
+   ],
+   [
+    47.389313,
+    30.205767
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__730_3345": {
+  "cell_polygon": [
+   [
+    47.389531,
+    30.214784
+   ],
+   [
+    47.399913,
+    30.214594
+   ],
+   [
+    47.400132,
+    30.22361
+   ],
+   [
+    47.389749,
+    30.2238
+   ],
+   [
+    47.389531,
+    30.214784
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.21192935,
+   "longitude": 47.39282239,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__731_3339": {
+  "cell_polygon": [
+   [
+    47.398601,
+    30.160495
+   ],
+   [
+    47.408977,
+    30.160305
+   ],
+   [
+    47.409196,
+    30.169322
+   ],
+   [
+    47.398819,
+    30.169512
+   ],
+   [
+    47.398601,
+    30.160495
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.17383384,
+   "longitude": 47.40987163,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.17383384,
+   "longitude": 47.40987163,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__731_3340": {
+  "cell_polygon": [
+   [
+    47.398819,
+    30.169512
+   ],
+   [
+    47.409196,
+    30.169322
+   ],
+   [
+    47.409416,
+    30.178338
+   ],
+   [
+    47.399038,
+    30.178528
+   ],
+   [
+    47.398819,
+    30.169512
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.17383384,
+   "longitude": 47.40987163,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.17383384,
+   "longitude": 47.40987163,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__732_3339": {
+  "cell_polygon": [
+   [
+    47.408977,
+    30.160305
+   ],
+   [
+    47.419353,
+    30.160114
+   ],
+   [
+    47.419573,
+    30.169131
+   ],
+   [
+    47.409196,
+    30.169322
+   ],
+   [
+    47.408977,
+    30.160305
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.16684323,
+   "longitude": 47.41452601,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.16684323,
+   "longitude": 47.41452601,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__732_3340": {
+  "cell_polygon": [
+   [
+    47.409196,
+    30.169322
+   ],
+   [
+    47.419573,
+    30.169131
+   ],
+   [
+    47.419793,
+    30.178147
+   ],
+   [
+    47.409416,
+    30.178338
+   ],
+   [
+    47.409196,
+    30.169322
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.17383384,
+   "longitude": 47.40987163,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.17383384,
+   "longitude": 47.40987163,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4036,
+   "longitude": 47.4977,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__747_3320": {
+  "cell_polygon": [
+   [
+    47.560187,
+    29.986061
+   ],
+   [
+    47.570543,
+    29.985859
+   ],
+   [
+    47.570775,
+    29.994874
+   ],
+   [
+    47.560418,
+    29.995076
+   ],
+   [
+    47.560187,
+    29.986061
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.01676539,
+   "longitude": 47.5390243,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 30.01676539,
+   "longitude": 47.5390243,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 29.8895,
+   "longitude": 47.4224,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__749_3374": {
+  "cell_polygon": [
+   [
+    47.593653,
+    30.47247
+   ],
+   [
+    47.60406,
+    30.472262
+   ],
+   [
+    47.604301,
+    30.481277
+   ],
+   [
+    47.593892,
+    30.481484
+   ],
+   [
+    47.593653,
+    30.47247
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.47654173,
+   "longitude": 47.6016161,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.47654173,
+   "longitude": 47.6016161,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__750_3368": {
+  "cell_polygon": [
+   [
+    47.602622,
+    30.418174
+   ],
+   [
+    47.613024,
+    30.417966
+   ],
+   [
+    47.613264,
+    30.426981
+   ],
+   [
+    47.602862,
+    30.427189
+   ],
+   [
+    47.602622,
+    30.418174
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.41873569,
+   "longitude": 47.6078174,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.41873569,
+   "longitude": 47.6078174,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__751_3367": {
+  "cell_polygon": [
+   [
+    47.612783,
+    30.408952
+   ],
+   [
+    47.623184,
+    30.408743
+   ],
+   [
+    47.623425,
+    30.417758
+   ],
+   [
+    47.613024,
+    30.417966
+   ],
+   [
+    47.612783,
+    30.408952
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.41873569,
+   "longitude": 47.6078174,
+   "endpoint_pixel": 4
+  },
+  "latest_catalog": {
+   "latitude": 30.41873569,
+   "longitude": 47.6078174,
+   "endpoint_pixel": 4
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__751_3368": {
+  "cell_polygon": [
+   [
+    47.613024,
+    30.417966
+   ],
+   [
+    47.623425,
+    30.417758
+   ],
+   [
+    47.623666,
+    30.426772
+   ],
+   [
+    47.613264,
+    30.426981
+   ],
+   [
+    47.613024,
+    30.417966
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.41873569,
+   "longitude": 47.6078174,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.41873569,
+   "longitude": 47.6078174,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__752_3363": {
+  "cell_polygon": [
+   [
+    47.62222,
+    30.372685
+   ],
+   [
+    47.632616,
+    30.372476
+   ],
+   [
+    47.632858,
+    30.38149
+   ],
+   [
+    47.622461,
+    30.381699
+   ],
+   [
+    47.62222,
+    30.372685
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.36806603,
+   "longitude": 47.63738741,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.36806603,
+   "longitude": 47.63738741,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__753_3362": {
+  "cell_polygon": [
+   [
+    47.632375,
+    30.363461
+   ],
+   [
+    47.64277,
+    30.363251
+   ],
+   [
+    47.643013,
+    30.372266
+   ],
+   [
+    47.632616,
+    30.372476
+   ],
+   [
+    47.632375,
+    30.363461
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.36806603,
+   "longitude": 47.63738741,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.36806603,
+   "longitude": 47.63738741,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__755_3361": {
+  "cell_polygon": [
+   [
+    47.652922,
+    30.354026
+   ],
+   [
+    47.663316,
+    30.353814
+   ],
+   [
+    47.66356,
+    30.362829
+   ],
+   [
+    47.653165,
+    30.36304
+   ],
+   [
+    47.652922,
+    30.354026
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.3540298,
+   "longitude": 47.65935072,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 30.3540298,
+   "longitude": 47.65935072,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__755_3372": {
+  "cell_polygon": [
+   [
+    47.655606,
+    30.453184
+   ],
+   [
+    47.66601,
+    30.452971
+   ],
+   [
+    47.666256,
+    30.461986
+   ],
+   [
+    47.65585,
+    30.462198
+   ],
+   [
+    47.655606,
+    30.453184
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__756_3372": {
+  "cell_polygon": [
+   [
+    47.66601,
+    30.452971
+   ],
+   [
+    47.676415,
+    30.452758
+   ],
+   [
+    47.676662,
+    30.461772
+   ],
+   [
+    47.666256,
+    30.461986
+   ],
+   [
+    47.66601,
+    30.452971
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__756_3374": {
+  "cell_polygon": [
+   [
+    47.666502,
+    30.471
+   ],
+   [
+    47.676908,
+    30.470786
+   ],
+   [
+    47.677155,
+    30.4798
+   ],
+   [
+    47.666748,
+    30.480014
+   ],
+   [
+    47.666502,
+    30.471
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__757_3373": {
+  "cell_polygon": [
+   [
+    47.676662,
+    30.461772
+   ],
+   [
+    47.687067,
+    30.461558
+   ],
+   [
+    47.687315,
+    30.470572
+   ],
+   [
+    47.676908,
+    30.470786
+   ],
+   [
+    47.676662,
+    30.461772
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__757_3374": {
+  "cell_polygon": [
+   [
+    47.676908,
+    30.470786
+   ],
+   [
+    47.687315,
+    30.470572
+   ],
+   [
+    47.687562,
+    30.479586
+   ],
+   [
+    47.677155,
+    30.4798
+   ],
+   [
+    47.676908,
+    30.470786
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 30.45543014,
+   "longitude": 47.66817551,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__760_3204": {
+  "cell_polygon": [
+   [
+    47.667289,
+    28.937583
+   ],
+   [
+    47.677539,
+    28.93738
+   ],
+   [
+    47.677771,
+    28.946396
+   ],
+   [
+    47.66752,
+    28.946599
+   ],
+   [
+    47.667289,
+    28.937583
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.94108815,
+   "longitude": 47.67231921,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 28.94108815,
+   "longitude": 47.67231921,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 28.8579,
+   "longitude": 47.7164,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__761_3352": {
+  "cell_polygon": [
+   [
+    47.713048,
+    30.271619
+   ],
+   [
+    47.723433,
+    30.271403
+   ],
+   [
+    47.723682,
+    30.280417
+   ],
+   [
+    47.713296,
+    30.280633
+   ],
+   [
+    47.713048,
+    30.271619
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.27817343,
+   "longitude": 47.71884122,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.27817343,
+   "longitude": 47.71884122,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.124,
+   "longitude": 47.7264,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__762_3302": {
+  "cell_polygon": [
+   [
+    47.711122,
+    29.820685
+   ],
+   [
+    47.72146,
+    29.820472
+   ],
+   [
+    47.721704,
+    29.829487
+   ],
+   [
+    47.711365,
+    29.829699
+   ],
+   [
+    47.711122,
+    29.820685
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.8249614,
+   "longitude": 47.71260417,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 29.8249614,
+   "longitude": 47.71260417,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 29.868,
+   "longitude": 47.7164,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__762_3375": {
+  "cell_polygon": [
+   [
+    47.72919,
+    30.478721
+   ],
+   [
+    47.739597,
+    30.478503
+   ],
+   [
+    47.73985,
+    30.487516
+   ],
+   [
+    47.729442,
+    30.487735
+   ],
+   [
+    47.72919,
+    30.478721
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.47649531,
+   "longitude": 47.74207672,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.47649531,
+   "longitude": 47.74207672,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__763_3352": {
+  "cell_polygon": [
+   [
+    47.733818,
+    30.271186
+   ],
+   [
+    47.744203,
+    30.270969
+   ],
+   [
+    47.744454,
+    30.279983
+   ],
+   [
+    47.734068,
+    30.2802
+   ],
+   [
+    47.733818,
+    30.271186
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.27343099,
+   "longitude": 47.74200867,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.27343099,
+   "longitude": 47.74200867,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.124,
+   "longitude": 47.7264,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__763_3374": {
+  "cell_polygon": [
+   [
+    47.739345,
+    30.469489
+   ],
+   [
+    47.74975,
+    30.46927
+   ],
+   [
+    47.750004,
+    30.478284
+   ],
+   [
+    47.739597,
+    30.478503
+   ],
+   [
+    47.739345,
+    30.469489
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.47649531,
+   "longitude": 47.74207672,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.47649531,
+   "longitude": 47.74207672,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.4189,
+   "longitude": 47.608,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__764_3352": {
+  "cell_polygon": [
+   [
+    47.744203,
+    30.270969
+   ],
+   [
+    47.754587,
+    30.270751
+   ],
+   [
+    47.754839,
+    30.279764
+   ],
+   [
+    47.744454,
+    30.279983
+   ],
+   [
+    47.744203,
+    30.270969
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.27343099,
+   "longitude": 47.74200867,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.27343099,
+   "longitude": 47.74200867,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.124,
+   "longitude": 47.7264,
+   "operator": "Basra Oil",
+   "status": "operating"
+  }
+ },
+ "kuwait__766_3211": {
+  "cell_polygon": [
+   [
+    47.730442,
+    28.99946
+   ],
+   [
+    47.740697,
+    28.999251
+   ],
+   [
+    47.740935,
+    29.008267
+   ],
+   [
+    47.730679,
+    29.008476
+   ],
+   [
+    47.730442,
+    28.99946
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0834,
+   "longitude": 47.6854,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__766_3212": {
+  "cell_polygon": [
+   [
+    47.730679,
+    29.008476
+   ],
+   [
+    47.740935,
+    29.008267
+   ],
+   [
+    47.741173,
+    29.017282
+   ],
+   [
+    47.730917,
+    29.017491
+   ],
+   [
+    47.730679,
+    29.008476
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0834,
+   "longitude": 47.6854,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__767_3211": {
+  "cell_polygon": [
+   [
+    47.740697,
+    28.999251
+   ],
+   [
+    47.750952,
+    28.999041
+   ],
+   [
+    47.751191,
+    29.008057
+   ],
+   [
+    47.740935,
+    29.008267
+   ],
+   [
+    47.740697,
+    28.999251
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0834,
+   "longitude": 47.6854,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__767_3212": {
+  "cell_polygon": [
+   [
+    47.740935,
+    29.008267
+   ],
+   [
+    47.751191,
+    29.008057
+   ],
+   [
+    47.75143,
+    29.017072
+   ],
+   [
+    47.741173,
+    29.017282
+   ],
+   [
+    47.740935,
+    29.008267
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.00710218,
+   "longitude": 47.74549403,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0834,
+   "longitude": 47.6854,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__780_3314": {
+  "cell_polygon": [
+   [
+    47.900319,
+    29.924891
+   ],
+   [
+    47.910667,
+    29.924663
+   ],
+   [
+    47.910929,
+    29.933676
+   ],
+   [
+    47.900581,
+    29.933904
+   ],
+   [
+    47.900319,
+    29.924891
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.92303514,
+   "longitude": 47.90793748,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.92303514,
+   "longitude": 47.90793748,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.031,
+   "longitude": 47.8442,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__784_3165": {
+  "cell_polygon": [
+   [
+    47.903497,
+    28.580911
+   ],
+   [
+    47.91371,
+    28.580692
+   ],
+   [
+    47.913959,
+    28.589707
+   ],
+   [
+    47.903745,
+    28.589926
+   ],
+   [
+    47.903497,
+    28.580911
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.58180812,
+   "longitude": 47.91689961,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 28.58180812,
+   "longitude": 47.91689961,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 28.5894,
+   "longitude": 47.8886,
+   "operator": "Wafra Joint Operations",
+   "status": "operating"
+  }
+ },
+ "kuwait__785_3164": {
+  "cell_polygon": [
+   [
+    47.913462,
+    28.571677
+   ],
+   [
+    47.923673,
+    28.571457
+   ],
+   [
+    47.923923,
+    28.580472
+   ],
+   [
+    47.91371,
+    28.580692
+   ],
+   [
+    47.913462,
+    28.571677
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.57587855,
+   "longitude": 47.92036498,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.57587855,
+   "longitude": 47.92036498,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.5894,
+   "longitude": 47.8886,
+   "operator": "Wafra Joint Operations",
+   "status": "operating"
+  }
+ },
+ "kuwait__785_3165": {
+  "cell_polygon": [
+   [
+    47.91371,
+    28.580692
+   ],
+   [
+    47.923923,
+    28.580472
+   ],
+   [
+    47.924172,
+    28.589487
+   ],
+   [
+    47.913959,
+    28.589707
+   ],
+   [
+    47.91371,
+    28.580692
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.58180812,
+   "longitude": 47.91689961,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.58180812,
+   "longitude": 47.91689961,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.5894,
+   "longitude": 47.8886,
+   "operator": "Wafra Joint Operations",
+   "status": "operating"
+  }
+ },
+ "kuwait__792_3198": {
+  "cell_polygon": [
+   [
+    47.993667,
+    28.876598
+   ],
+   [
+    48.003908,
+    28.87637
+   ],
+   [
+    48.004167,
+    28.885384
+   ],
+   [
+    47.993926,
+    28.885612
+   ],
+   [
+    47.993667,
+    28.876598
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.87983841,
+   "longitude": 48.00238649,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.87983841,
+   "longitude": 48.00238649,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__792_3214": {
+  "cell_polygon": [
+   [
+    47.99782,
+    29.020817
+   ],
+   [
+    48.008075,
+    29.020588
+   ],
+   [
+    48.008337,
+    29.029601
+   ],
+   [
+    47.998081,
+    29.02983
+   ],
+   [
+    47.99782,
+    29.020817
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02248667,
+   "longitude": 48.01267408,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 29.02248667,
+   "longitude": 48.01267408,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__793_3198": {
+  "cell_polygon": [
+   [
+    48.003908,
+    28.87637
+   ],
+   [
+    48.014148,
+    28.876142
+   ],
+   [
+    48.014409,
+    28.885155
+   ],
+   [
+    48.004167,
+    28.885384
+   ],
+   [
+    48.003908,
+    28.87637
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.87983841,
+   "longitude": 48.00238649,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 28.87983841,
+   "longitude": 48.00238649,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__793_3199": {
+  "cell_polygon": [
+   [
+    48.004167,
+    28.885384
+   ],
+   [
+    48.014409,
+    28.885155
+   ],
+   [
+    48.014669,
+    28.894169
+   ],
+   [
+    48.004427,
+    28.894398
+   ],
+   [
+    48.004167,
+    28.885384
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.87983841,
+   "longitude": 48.00238649,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.87983841,
+   "longitude": 48.00238649,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__793_3214": {
+  "cell_polygon": [
+   [
+    48.008075,
+    29.020588
+   ],
+   [
+    48.01833,
+    29.020357
+   ],
+   [
+    48.018592,
+    29.029371
+   ],
+   [
+    48.008337,
+    29.029601
+   ],
+   [
+    48.008075,
+    29.020588
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02248667,
+   "longitude": 48.01267408,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 29.02248667,
+   "longitude": 48.01267408,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__804_3210": {
+  "cell_polygon": [
+   [
+    48.119787,
+    28.981963
+   ],
+   [
+    48.130036,
+    28.981724
+   ],
+   [
+    48.130308,
+    28.990737
+   ],
+   [
+    48.120057,
+    28.990975
+   ],
+   [
+    48.119787,
+    28.981963
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__804_3211": {
+  "cell_polygon": [
+   [
+    48.120057,
+    28.990975
+   ],
+   [
+    48.130308,
+    28.990737
+   ],
+   [
+    48.13058,
+    28.999749
+   ],
+   [
+    48.120328,
+    28.999988
+   ],
+   [
+    48.120057,
+    28.990975
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__804_3217": {
+  "cell_polygon": [
+   [
+    48.121685,
+    29.04505
+   ],
+   [
+    48.131941,
+    29.044811
+   ],
+   [
+    48.132213,
+    29.053823
+   ],
+   [
+    48.121956,
+    29.054063
+   ],
+   [
+    48.121685,
+    29.04505
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__805_3217": {
+  "cell_polygon": [
+   [
+    48.131941,
+    29.044811
+   ],
+   [
+    48.142197,
+    29.044571
+   ],
+   [
+    48.14247,
+    29.053584
+   ],
+   [
+    48.132213,
+    29.053823
+   ],
+   [
+    48.131941,
+    29.044811
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__806_3216": {
+  "cell_polygon": [
+   [
+    48.141923,
+    29.035559
+   ],
+   [
+    48.152178,
+    29.035319
+   ],
+   [
+    48.152452,
+    29.044331
+   ],
+   [
+    48.142197,
+    29.044571
+   ],
+   [
+    48.141923,
+    29.035559
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__806_3273": {
+  "cell_polygon": [
+   [
+    48.157701,
+    29.549237
+   ],
+   [
+    48.168007,
+    29.548991
+   ],
+   [
+    48.168288,
+    29.558002
+   ],
+   [
+    48.157981,
+    29.558248
+   ],
+   [
+    48.157701,
+    29.549237
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.56321638,
+   "longitude": 48.16124906,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 29.56321638,
+   "longitude": 48.16124906,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 29.6384,
+   "longitude": 47.9233,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__806_3274": {
+  "cell_polygon": [
+   [
+    48.157981,
+    29.558248
+   ],
+   [
+    48.168288,
+    29.558002
+   ],
+   [
+    48.16857,
+    29.567014
+   ],
+   [
+    48.158262,
+    29.567259
+   ],
+   [
+    48.157981,
+    29.558248
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.56321638,
+   "longitude": 48.16124906,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.56321638,
+   "longitude": 48.16124906,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.6384,
+   "longitude": 47.9233,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__807_3211": {
+  "cell_polygon": [
+   [
+    48.150809,
+    28.990257
+   ],
+   [
+    48.16106,
+    28.990016
+   ],
+   [
+    48.161334,
+    28.999029
+   ],
+   [
+    48.151083,
+    28.99927
+   ],
+   [
+    48.150809,
+    28.990257
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__807_3212": {
+  "cell_polygon": [
+   [
+    48.151083,
+    28.99927
+   ],
+   [
+    48.161334,
+    28.999029
+   ],
+   [
+    48.161609,
+    29.008041
+   ],
+   [
+    48.151356,
+    29.008282
+   ],
+   [
+    48.151083,
+    28.99927
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__807_3273": {
+  "cell_polygon": [
+   [
+    48.168007,
+    29.548991
+   ],
+   [
+    48.178313,
+    29.548745
+   ],
+   [
+    48.178595,
+    29.557756
+   ],
+   [
+    48.168288,
+    29.558002
+   ],
+   [
+    48.168007,
+    29.548991
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.55977882,
+   "longitude": 48.17474345,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.55977882,
+   "longitude": 48.17474345,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.6384,
+   "longitude": 47.9233,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__808_3211": {
+  "cell_polygon": [
+   [
+    48.16106,
+    28.990016
+   ],
+   [
+    48.17131,
+    28.989775
+   ],
+   [
+    48.171585,
+    28.998787
+   ],
+   [
+    48.161334,
+    28.999029
+   ],
+   [
+    48.16106,
+    28.990016
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__808_3212": {
+  "cell_polygon": [
+   [
+    48.161334,
+    28.999029
+   ],
+   [
+    48.171585,
+    28.998787
+   ],
+   [
+    48.171861,
+    29.007799
+   ],
+   [
+    48.161609,
+    29.008041
+   ],
+   [
+    48.161334,
+    28.999029
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 29.02018272,
+   "longitude": 48.0780244,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 29.0054,
+   "longitude": 47.9611,
+   "operator": "Kuwait Oil Company",
+   "status": "operating"
+  }
+ },
+ "kuwait__811_3376": {
+  "cell_polygon": [
+   [
+    48.239278,
+    30.476057
+   ],
+   [
+    48.24968,
+    30.475798
+   ],
+   [
+    48.24998,
+    30.484807
+   ],
+   [
+    48.239577,
+    30.485066
+   ],
+   [
+    48.239278,
+    30.476057
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.41169681,
+   "longitude": 48.28551685,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.41169681,
+   "longitude": 48.28551685,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.7289,
+   "longitude": 48.2934,
+   "operator": "Arvandan Oil and Gas",
+   "status": "operating"
+  }
+ },
+ "kuwait__814_3361": {
+  "cell_polygon": [
+   [
+    48.265977,
+    30.340138
+   ],
+   [
+    48.276364,
+    30.339877
+   ],
+   [
+    48.276664,
+    30.348887
+   ],
+   [
+    48.266276,
+    30.349147
+   ],
+   [
+    48.265977,
+    30.340138
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.40890689,
+   "longitude": 48.27844729,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.40890689,
+   "longitude": 48.27844729,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.7289,
+   "longitude": 48.2934,
+   "operator": "Arvandan Oil and Gas",
+   "status": "operating"
+  }
+ },
+ "kuwait__814_3362": {
+  "cell_polygon": [
+   [
+    48.266276,
+    30.349147
+   ],
+   [
+    48.276664,
+    30.348887
+   ],
+   [
+    48.276965,
+    30.357896
+   ],
+   [
+    48.266576,
+    30.358156
+   ],
+   [
+    48.266276,
+    30.349147
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.40890689,
+   "longitude": 48.27844729,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.40890689,
+   "longitude": 48.27844729,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.7289,
+   "longitude": 48.2934,
+   "operator": "Arvandan Oil and Gas",
+   "status": "operating"
+  }
+ },
+ "kuwait__815_3361": {
+  "cell_polygon": [
+   [
+    48.276364,
+    30.339877
+   ],
+   [
+    48.28675,
+    30.339617
+   ],
+   [
+    48.287052,
+    30.348626
+   ],
+   [
+    48.276664,
+    30.348887
+   ],
+   [
+    48.276364,
+    30.339877
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 30.40890689,
+   "longitude": 48.27844729,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 30.40890689,
+   "longitude": 48.27844729,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 30.7289,
+   "longitude": 48.2934,
+   "operator": "Arvandan Oil and Gas",
+   "status": "operating"
+  }
+ },
+ "kuwait__825_3182": {
+  "cell_polygon": [
+   [
+    48.326958,
+    28.724488
+   ],
+   [
+    48.337181,
+    28.724236
+   ],
+   [
+    48.337467,
+    28.733247
+   ],
+   [
+    48.327244,
+    28.733499
+   ],
+   [
+    48.326958,
+    28.724488
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.73137415,
+   "longitude": 47.96089197,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.73137415,
+   "longitude": 47.96089197,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.824,
+   "longitude": 48.6894,
+   "operator": "Kuwait Oil Company",
+   "status": "discovered"
+  }
+ },
+ "kuwait__828_3180": {
+  "cell_polygon": [
+   [
+    48.357049,
+    28.705708
+   ],
+   [
+    48.367269,
+    28.705454
+   ],
+   [
+    48.367558,
+    28.714464
+   ],
+   [
+    48.357337,
+    28.714719
+   ],
+   [
+    48.357049,
+    28.705708
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.73137415,
+   "longitude": 47.96089197,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.73137415,
+   "longitude": 47.96089197,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.824,
+   "longitude": 48.6894,
+   "operator": "Kuwait Oil Company",
+   "status": "discovered"
+  }
+ },
+ "libya__283_3113": {
+  "cell_polygon": [
+   [
+    18.790733,
+    28.1248
+   ],
+   [
+    18.800908,
+    28.124964
+   ],
+   [
+    18.800724,
+    28.133984
+   ],
+   [
+    18.790548,
+    28.13382
+   ],
+   [
+    18.790733,
+    28.1248
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.1295181,
+   "longitude": 18.79029692,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.1295181,
+   "longitude": 18.79029692,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.4298,
+   "longitude": 19.0378,
+   "operator": "Arabian Gulf Oil",
+   "status": "operating"
+  }
+ },
+ "libya__310_3217": {
+  "cell_polygon": [
+   [
+    19.048217,
+    29.067169
+   ],
+   [
+    19.058485,
+    29.067318
+   ],
+   [
+    19.058316,
+    29.076338
+   ],
+   [
+    19.048047,
+    29.076189
+   ],
+   [
+    19.048217,
+    29.067169
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0766,
+   "longitude": 19.0686,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__310_3218": {
+  "cell_polygon": [
+   [
+    19.048047,
+    29.076189
+   ],
+   [
+    19.058316,
+    29.076338
+   ],
+   [
+    19.058147,
+    29.085359
+   ],
+   [
+    19.047877,
+    29.08521
+   ],
+   [
+    19.048047,
+    29.076189
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0766,
+   "longitude": 19.0686,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__311_3217": {
+  "cell_polygon": [
+   [
+    19.058485,
+    29.067318
+   ],
+   [
+    19.068753,
+    29.067466
+   ],
+   [
+    19.068585,
+    29.076487
+   ],
+   [
+    19.058316,
+    29.076338
+   ],
+   [
+    19.058485,
+    29.067318
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0766,
+   "longitude": 19.0686,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__311_3218": {
+  "cell_polygon": [
+   [
+    19.058316,
+    29.076338
+   ],
+   [
+    19.068585,
+    29.076487
+   ],
+   [
+    19.068416,
+    29.085507
+   ],
+   [
+    19.058147,
+    29.085359
+   ],
+   [
+    19.058316,
+    29.076338
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.07213832,
+   "longitude": 19.06167052,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 29.0766,
+   "longitude": 19.0686,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__328_3109": {
+  "cell_polygon": [
+   [
+    19.249265,
+    28.095326
+   ],
+   [
+    19.259439,
+    28.095456
+   ],
+   [
+    19.259294,
+    28.104479
+   ],
+   [
+    19.249118,
+    28.104349
+   ],
+   [
+    19.249265,
+    28.095326
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.10238942,
+   "longitude": 19.25166937,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.10238942,
+   "longitude": 19.25166937,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.4298,
+   "longitude": 19.0378,
+   "operator": "Arabian Gulf Oil",
+   "status": "operating"
+  }
+ },
+ "libya__361_3145": {
+  "cell_polygon": [
+   [
+    19.58077,
+    28.424072
+   ],
+   [
+    19.590978,
+    28.424178
+   ],
+   [
+    19.590858,
+    28.433202
+   ],
+   [
+    19.58065,
+    28.433096
+   ],
+   [
+    19.58077,
+    28.424072
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.43397922,
+   "longitude": 19.58700121,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.43397922,
+   "longitude": 19.58700121,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.744,
+   "longitude": 19.615,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__361_3146": {
+  "cell_polygon": [
+   [
+    19.58065,
+    28.433096
+   ],
+   [
+    19.590858,
+    28.433202
+   ],
+   [
+    19.590739,
+    28.442226
+   ],
+   [
+    19.580529,
+    28.44212
+   ],
+   [
+    19.58065,
+    28.433096
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.43397922,
+   "longitude": 19.58700121,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.43397922,
+   "longitude": 19.58700121,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.744,
+   "longitude": 19.615,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__372_3234": {
+  "cell_polygon": [
+   [
+    19.682987,
+    29.228317
+   ],
+   [
+    19.693274,
+    29.228418
+   ],
+   [
+    19.693159,
+    29.237441
+   ],
+   [
+    19.682872,
+    29.23734
+   ],
+   [
+    19.682987,
+    29.228317
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.23116801,
+   "longitude": 19.69669152,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.23116801,
+   "longitude": 19.69669152,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.914,
+   "longitude": 19.77,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__373_3234": {
+  "cell_polygon": [
+   [
+    19.693274,
+    29.228418
+   ],
+   [
+    19.703561,
+    29.228518
+   ],
+   [
+    19.703447,
+    29.237541
+   ],
+   [
+    19.693159,
+    29.237441
+   ],
+   [
+    19.693274,
+    29.228418
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 29.23116801,
+   "longitude": 19.69669152,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 29.23116801,
+   "longitude": 19.69669152,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.914,
+   "longitude": 19.77,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__379_3198": {
+  "cell_polygon": [
+   [
+    19.758895,
+    28.904152
+   ],
+   [
+    19.76915,
+    28.904246
+   ],
+   [
+    19.769043,
+    28.91327
+   ],
+   [
+    19.758787,
+    28.913176
+   ],
+   [
+    19.758895,
+    28.904152
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.90721272,
+   "longitude": 19.76887535,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.90721272,
+   "longitude": 19.76887535,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.914,
+   "longitude": 19.77,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__379_3199": {
+  "cell_polygon": [
+   [
+    19.758787,
+    28.913176
+   ],
+   [
+    19.769043,
+    28.91327
+   ],
+   [
+    19.768937,
+    28.922294
+   ],
+   [
+    19.75868,
+    28.922199
+   ],
+   [
+    19.758787,
+    28.913176
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.90721272,
+   "longitude": 19.76887535,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.90721272,
+   "longitude": 19.76887535,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.914,
+   "longitude": 19.77,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__380_3198": {
+  "cell_polygon": [
+   [
+    19.76915,
+    28.904246
+   ],
+   [
+    19.779405,
+    28.904339
+   ],
+   [
+    19.779299,
+    28.913363
+   ],
+   [
+    19.769043,
+    28.91327
+   ],
+   [
+    19.76915,
+    28.904246
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.90987752,
+   "longitude": 19.7735457,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.90987752,
+   "longitude": 19.7735457,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.914,
+   "longitude": 19.77,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__380_3199": {
+  "cell_polygon": [
+   [
+    19.769043,
+    28.91327
+   ],
+   [
+    19.779299,
+    28.913363
+   ],
+   [
+    19.779194,
+    28.922387
+   ],
+   [
+    19.768937,
+    28.922294
+   ],
+   [
+    19.769043,
+    28.91327
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.92019255,
+   "longitude": 19.77769003,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.92019255,
+   "longitude": 19.77769003,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.914,
+   "longitude": 19.77,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__389_3154": {
+  "cell_polygon": [
+   [
+    19.865739,
+    28.507976
+   ],
+   [
+    19.875956,
+    28.508061
+   ],
+   [
+    19.875861,
+    28.517086
+   ],
+   [
+    19.865643,
+    28.517001
+   ],
+   [
+    19.865739,
+    28.507976
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.51611712,
+   "longitude": 19.86896536,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.51611712,
+   "longitude": 19.86896536,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 28.6324,
+   "longitude": 19.8869,
+   "operator": "Sirte Oil",
+   "status": "operating"
+  }
+ },
+ "libya__392_3103": {
+  "cell_polygon": [
+   [
+    19.901125,
+    28.04794
+   ],
+   [
+    19.911299,
+    28.048021
+   ],
+   [
+    19.911208,
+    28.057047
+   ],
+   [
+    19.901034,
+    28.056966
+   ],
+   [
+    19.901125,
+    28.04794
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.05548301,
+   "longitude": 19.91204111,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.05548301,
+   "longitude": 19.91204111,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 27.9882,
+   "longitude": 19.9054,
+   "operator": "Waha Oil",
+   "status": "operating"
+  }
+ },
+ "libya__393_3103": {
+  "cell_polygon": [
+   [
+    19.911299,
+    28.048021
+   ],
+   [
+    19.921472,
+    28.048102
+   ],
+   [
+    19.921382,
+    28.057127
+   ],
+   [
+    19.911208,
+    28.057047
+   ],
+   [
+    19.911299,
+    28.048021
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.05548301,
+   "longitude": 19.91204111,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.05548301,
+   "longitude": 19.91204111,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 27.9882,
+   "longitude": 19.9054,
+   "operator": "Waha Oil",
+   "status": "operating"
+  }
+ },
+ "libya__393_3120": {
+  "cell_polygon": [
+   [
+    19.909747,
+    28.201455
+   ],
+   [
+    19.919935,
+    28.201536
+   ],
+   [
+    19.919844,
+    28.210561
+   ],
+   [
+    19.909655,
+    28.21048
+   ],
+   [
+    19.909747,
+    28.201455
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.20941787,
+   "longitude": 19.91380239,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.20941787,
+   "longitude": 19.91380239,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 27.9882,
+   "longitude": 19.9054,
+   "operator": "Waha Oil",
+   "status": "operating"
+  }
+ },
+ "libya__393_3121": {
+  "cell_polygon": [
+   [
+    19.909655,
+    28.21048
+   ],
+   [
+    19.919844,
+    28.210561
+   ],
+   [
+    19.919753,
+    28.219586
+   ],
+   [
+    19.909564,
+    28.219505
+   ],
+   [
+    19.909655,
+    28.21048
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 28.20941787,
+   "longitude": 19.91380239,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 28.20941787,
+   "longitude": 19.91380239,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 27.9882,
+   "longitude": 19.9054,
+   "operator": "Waha Oil",
+   "status": "operating"
+  }
+ },
+ "neuquen__478_5872": {
+  "cell_polygon": [
+   [
+    -69.248231,
+    -37.298359
+   ],
+   [
+    -69.236947,
+    -37.298382
+   ],
+   [
+    -69.236919,
+    -37.289368
+   ],
+   [
+    -69.248201,
+    -37.289345
+   ],
+   [
+    -69.248231,
+    -37.298359
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.30768567,
+   "longitude": -69.24868537,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -37.30768567,
+   "longitude": -69.24868537,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -37.332,
+   "longitude": -69.207,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__483_5825": {
+  "cell_polygon": [
+   [
+    -69.192902,
+    -37.722103
+   ],
+   [
+    -69.181555,
+    -37.722121
+   ],
+   [
+    -69.181533,
+    -37.713108
+   ],
+   [
+    -69.192879,
+    -37.71309
+   ],
+   [
+    -69.192902,
+    -37.722103
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.71975427,
+   "longitude": -69.18959526,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": -37.71975427,
+   "longitude": -69.18959526,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": -37.674,
+   "longitude": -69.139,
+   "operator": "Pluspetrol Cuenca Neuquina",
+   "status": "operating"
+  }
+ },
+ "neuquen__484_5853": {
+  "cell_polygon": [
+   [
+    -69.180943,
+    -37.469744
+   ],
+   [
+    -69.169634,
+    -37.46976
+   ],
+   [
+    -69.169613,
+    -37.460747
+   ],
+   [
+    -69.180921,
+    -37.46073
+   ],
+   [
+    -69.180943,
+    -37.469744
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.47834337,
+   "longitude": -69.20475358,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": -37.47834337,
+   "longitude": -69.20475358,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": -37.401,
+   "longitude": -69.322,
+   "operator": "Chevron Argentina",
+   "status": "operating"
+  }
+ },
+ "neuquen__484_5857": {
+  "cell_polygon": [
+   [
+    -69.180856,
+    -37.433689
+   ],
+   [
+    -69.169552,
+    -37.433706
+   ],
+   [
+    -69.169532,
+    -37.424692
+   ],
+   [
+    -69.180834,
+    -37.424675
+   ],
+   [
+    -69.180856,
+    -37.433689
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.42748031,
+   "longitude": -69.17230459,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": -37.42748031,
+   "longitude": -69.17230459,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": -37.332,
+   "longitude": -69.207,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__487_5825": {
+  "cell_polygon": [
+   [
+    -69.147513,
+    -37.722168
+   ],
+   [
+    -69.136166,
+    -37.722182
+   ],
+   [
+    -69.13615,
+    -37.713169
+   ],
+   [
+    -69.147496,
+    -37.713155
+   ],
+   [
+    -69.147513,
+    -37.722168
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.71227003,
+   "longitude": -69.14030758,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -37.71227003,
+   "longitude": -69.14030758,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -37.674,
+   "longitude": -69.139,
+   "operator": "Pluspetrol Cuenca Neuquina",
+   "status": "operating"
+  }
+ },
+ "neuquen__488_5825": {
+  "cell_polygon": [
+   [
+    -69.136166,
+    -37.722182
+   ],
+   [
+    -69.124819,
+    -37.722195
+   ],
+   [
+    -69.124804,
+    -37.713181
+   ],
+   [
+    -69.13615,
+    -37.713169
+   ],
+   [
+    -69.136166,
+    -37.722182
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.71227003,
+   "longitude": -69.14030758,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -37.71227003,
+   "longitude": -69.14030758,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -37.674,
+   "longitude": -69.139,
+   "operator": "Pluspetrol Cuenca Neuquina",
+   "status": "operating"
+  }
+ },
+ "neuquen__490_5851": {
+  "cell_polygon": [
+   [
+    -69.113117,
+    -37.487855
+   ],
+   [
+    -69.101805,
+    -37.487866
+   ],
+   [
+    -69.101793,
+    -37.478852
+   ],
+   [
+    -69.113103,
+    -37.478842
+   ],
+   [
+    -69.113117,
+    -37.487855
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.4784434,
+   "longitude": -69.13161077,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": -37.4784434,
+   "longitude": -69.13161077,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": -37.495,
+   "longitude": -68.977,
+   "operator": "Patagonia Energy",
+   "status": "operating"
+  }
+ },
+ "neuquen__490_5852": {
+  "cell_polygon": [
+   [
+    -69.113103,
+    -37.478842
+   ],
+   [
+    -69.101793,
+    -37.478852
+   ],
+   [
+    -69.10178,
+    -37.469838
+   ],
+   [
+    -69.113089,
+    -37.469828
+   ],
+   [
+    -69.113103,
+    -37.478842
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -37.4784434,
+   "longitude": -69.13161077,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -37.4784434,
+   "longitude": -69.13161077,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -37.495,
+   "longitude": -68.977,
+   "operator": "Patagonia Energy",
+   "status": "operating"
+  }
+ },
+ "neuquen__513_5711": {
+  "cell_polygon": [
+   [
+    -68.850396,
+    -38.749594
+   ],
+   [
+    -68.838888,
+    -38.749579
+   ],
+   [
+    -68.838908,
+    -38.740567
+   ],
+   [
+    -68.850415,
+    -38.740582
+   ],
+   [
+    -68.850396,
+    -38.749594
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.74894384,
+   "longitude": -68.86585061,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.74894384,
+   "longitude": -68.86585061,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.752,
+   "longitude": -68.819,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__513_5762": {
+  "cell_polygon": [
+   [
+    -68.851344,
+    -38.289979
+   ],
+   [
+    -68.839909,
+    -38.289964
+   ],
+   [
+    -68.839929,
+    -38.280951
+   ],
+   [
+    -68.851363,
+    -38.280966
+   ],
+   [
+    -68.851344,
+    -38.289979
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.28511544,
+   "longitude": -68.85010576,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.28511544,
+   "longitude": -68.85010576,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.324,
+   "longitude": -68.831,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__514_5711": {
+  "cell_polygon": [
+   [
+    -68.838888,
+    -38.749579
+   ],
+   [
+    -68.82738,
+    -38.749562
+   ],
+   [
+    -68.827402,
+    -38.740551
+   ],
+   [
+    -68.838908,
+    -38.740567
+   ],
+   [
+    -68.838888,
+    -38.749579
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.74894384,
+   "longitude": -68.86585061,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.74894384,
+   "longitude": -68.86585061,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.752,
+   "longitude": -68.819,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__518_5758": {
+  "cell_polygon": [
+   [
+    -68.794068,
+    -38.325942
+   ],
+   [
+    -68.782627,
+    -38.325921
+   ],
+   [
+    -68.782654,
+    -38.316909
+   ],
+   [
+    -68.794093,
+    -38.316929
+   ],
+   [
+    -68.794068,
+    -38.325942
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.32051315,
+   "longitude": -68.77712517,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.32051315,
+   "longitude": -68.77712517,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.347,
+   "longitude": -68.787,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__519_5758": {
+  "cell_polygon": [
+   [
+    -68.782627,
+    -38.325921
+   ],
+   [
+    -68.771186,
+    -38.325899
+   ],
+   [
+    -68.771215,
+    -38.316887
+   ],
+   [
+    -68.782654,
+    -38.316909
+   ],
+   [
+    -68.782627,
+    -38.325921
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.32051315,
+   "longitude": -68.77712517,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.32051315,
+   "longitude": -68.77712517,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.347,
+   "longitude": -68.787,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__521_5762": {
+  "cell_polygon": [
+   [
+    -68.759865,
+    -38.289827
+   ],
+   [
+    -68.74843,
+    -38.289803
+   ],
+   [
+    -68.748461,
+    -38.280791
+   ],
+   [
+    -68.759894,
+    -38.280815
+   ],
+   [
+    -68.759865,
+    -38.289827
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.28585237,
+   "longitude": -68.74950995,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.28585237,
+   "longitude": -68.74950995,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.256,
+   "longitude": -68.738,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__524_5761": {
+  "cell_polygon": [
+   [
+    -68.725526,
+    -38.298764
+   ],
+   [
+    -68.71409,
+    -38.298737
+   ],
+   [
+    -68.714125,
+    -38.289725
+   ],
+   [
+    -68.72556,
+    -38.289752
+   ],
+   [
+    -68.725526,
+    -38.298764
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.2924218,
+   "longitude": -68.71639137,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.2924218,
+   "longitude": -68.71639137,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.256,
+   "longitude": -68.738,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__525_5716": {
+  "cell_polygon": [
+   [
+    -68.712482,
+    -38.704278
+   ],
+   [
+    -68.700982,
+    -38.704249
+   ],
+   [
+    -68.701019,
+    -38.695237
+   ],
+   [
+    -68.712518,
+    -38.695266
+   ],
+   [
+    -68.712482,
+    -38.704278
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.69823075,
+   "longitude": -68.70241307,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.69823075,
+   "longitude": -68.70241307,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.752,
+   "longitude": -68.819,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__526_5716": {
+  "cell_polygon": [
+   [
+    -68.700982,
+    -38.704249
+   ],
+   [
+    -68.689481,
+    -38.704219
+   ],
+   [
+    -68.68952,
+    -38.695207
+   ],
+   [
+    -68.701019,
+    -38.695237
+   ],
+   [
+    -68.700982,
+    -38.704249
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.69823075,
+   "longitude": -68.70241307,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.69823075,
+   "longitude": -68.70241307,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.752,
+   "longitude": -68.819,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__532_5764": {
+  "cell_polygon": [
+   [
+    -68.634172,
+    -38.271478
+   ],
+   [
+    -68.62274,
+    -38.271441
+   ],
+   [
+    -68.622787,
+    -38.262429
+   ],
+   [
+    -68.634217,
+    -38.262465
+   ],
+   [
+    -68.634172,
+    -38.271478
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.26607833,
+   "longitude": -68.62433117,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.26607833,
+   "longitude": -68.62433117,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.2268,
+   "longitude": -68.656,
+   "operator": "Vista Energy Argentina Sau",
+   "status": "operating"
+  }
+ },
+ "neuquen__534_5783": {
+  "cell_polygon": [
+   [
+    -68.612217,
+    -38.100168
+   ],
+   [
+    -68.600812,
+    -38.10013
+   ],
+   [
+    -68.600861,
+    -38.091118
+   ],
+   [
+    -68.612265,
+    -38.091156
+   ],
+   [
+    -68.612217,
+    -38.100168
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.09574971,
+   "longitude": -68.60830057,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": -38.09574971,
+   "longitude": -68.60830057,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": -38.096,
+   "longitude": -68.519,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__535_5762": {
+  "cell_polygon": [
+   [
+    -68.599778,
+    -38.28939
+   ],
+   [
+    -68.588343,
+    -38.289351
+   ],
+   [
+    -68.588394,
+    -38.280338
+   ],
+   [
+    -68.599827,
+    -38.280378
+   ],
+   [
+    -68.599778,
+    -38.28939
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.28040079,
+   "longitude": -68.59021713,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.28040079,
+   "longitude": -68.59021713,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.354,
+   "longitude": -68.612,
+   "operator": "YPF",
+   "status": "operating"
+  }
+ },
+ "neuquen__535_5763": {
+  "cell_polygon": [
+   [
+    -68.599827,
+    -38.280378
+   ],
+   [
+    -68.588394,
+    -38.280338
+   ],
+   [
+    -68.588445,
+    -38.271326
+   ],
+   [
+    -68.599876,
+    -38.271366
+   ],
+   [
+    -68.599827,
+    -38.280378
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.28040079,
+   "longitude": -68.59021713,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.28040079,
+   "longitude": -68.59021713,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.2268,
+   "longitude": -68.656,
+   "operator": "Vista Energy Argentina Sau",
+   "status": "operating"
+  }
+ },
+ "neuquen__538_5745": {
+  "cell_polygon": [
+   [
+    -68.564557,
+    -38.442473
+   ],
+   [
+    -68.553098,
+    -38.44243
+   ],
+   [
+    -68.553153,
+    -38.433418
+   ],
+   [
+    -68.564611,
+    -38.433461
+   ],
+   [
+    -68.564557,
+    -38.442473
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.43773067,
+   "longitude": -68.56190169,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -38.43773067,
+   "longitude": -68.56190169,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -38.411,
+   "longitude": -68.459,
+   "operator": "Shell Argentina",
+   "status": "operating"
+  }
+ },
+ "neuquen__551_5755": {
+  "cell_polygon": [
+   [
+    -68.41632,
+    -38.351707
+   ],
+   [
+    -68.404876,
+    -38.351649
+   ],
+   [
+    -68.40495,
+    -38.342638
+   ],
+   [
+    -68.416393,
+    -38.342695
+   ],
+   [
+    -68.41632,
+    -38.351707
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -38.34936851,
+   "longitude": -68.41495011,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": -38.34936851,
+   "longitude": -68.41495011,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": -38.363,
+   "longitude": -68.357,
+   "operator": "Pan American Energy",
+   "status": "operating"
+  }
+ },
+ "neuquen__594_5690": {
+  "cell_polygon": [
+   [
+    -67.915468,
+    -38.933895
+   ],
+   [
+    -67.903933,
+    -38.933787
+   ],
+   [
+    -67.904072,
+    -38.924777
+   ],
+   [
+    -67.915606,
+    -38.924885
+   ],
+   [
+    -67.915468,
+    -38.933895
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -39.008224,
+   "longitude": -67.87515644,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": -39.008224,
+   "longitude": -67.87515644,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": -39.0115,
+   "longitude": -67.8666,
+   "operator": "Quintana E&P Argentina",
+   "status": "operating"
+  }
+ },
+ "neuquen__595_5690": {
+  "cell_polygon": [
+   [
+    -67.903933,
+    -38.933787
+   ],
+   [
+    -67.892397,
+    -38.933678
+   ],
+   [
+    -67.892537,
+    -38.924669
+   ],
+   [
+    -67.904072,
+    -38.924777
+   ],
+   [
+    -67.903933,
+    -38.933787
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": -39.008224,
+   "longitude": -67.87515644,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": -39.008224,
+   "longitude": -67.87515644,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": -39.0115,
+   "longitude": -67.8666,
+   "operator": "Quintana E&P Argentina",
+   "status": "operating"
+  }
+ },
+ "oman__365_2235": {
+  "cell_polygon": [
+   [
+    55.707813,
+    20.207776
+   ],
+   [
+    55.717383,
+    20.207846
+   ],
+   [
+    55.717309,
+    20.21688
+   ],
+   [
+    55.707739,
+    20.21681
+   ],
+   [
+    55.707813,
+    20.207776
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 20.21231082,
+   "longitude": 55.7125682,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 20.21231082,
+   "longitude": 55.7125682,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 20.1953,
+   "longitude": 55.7296,
+   "operator": "Petroleum Development Oman",
+   "status": "operating"
+  }
+ },
+ "oman__388_2253": {
+  "cell_polygon": [
+   [
+    55.926813,
+    20.371884
+   ],
+   [
+    55.936394,
+    20.371942
+   ],
+   [
+    55.936332,
+    20.380977
+   ],
+   [
+    55.92675,
+    20.380918
+   ],
+   [
+    55.926813,
+    20.371884
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 20.37606566,
+   "longitude": 55.9344141,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 20.37606566,
+   "longitude": 55.9344141,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 20.3293,
+   "longitude": 56.0697,
+   "operator": "Petroleum Development Oman",
+   "status": "operating"
+  }
+ },
+ "oman__389_2253": {
+  "cell_polygon": [
+   [
+    55.936394,
+    20.371942
+   ],
+   [
+    55.945974,
+    20.372001
+   ],
+   [
+    55.945913,
+    20.381035
+   ],
+   [
+    55.936332,
+    20.380977
+   ],
+   [
+    55.936394,
+    20.371942
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 20.37606566,
+   "longitude": 55.9344141,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 20.37606566,
+   "longitude": 55.9344141,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 20.3293,
+   "longitude": 56.0697,
+   "operator": "Petroleum Development Oman",
+   "status": "operating"
+  }
+ },
+ "oman__413_2130": {
+  "cell_polygon": [
+   [
+    56.172115,
+    19.261775
+   ],
+   [
+    56.18163,
+    19.261817
+   ],
+   [
+    56.181586,
+    19.270854
+   ],
+   [
+    56.17207,
+    19.270811
+   ],
+   [
+    56.172115,
+    19.261775
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 19.26657216,
+   "longitude": 56.17804932,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 19.26657216,
+   "longitude": 56.17804932,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 19.3423,
+   "longitude": 56.436,
+   "operator": "Occidental Petroleum",
+   "status": "operating"
+  }
+ },
+ "oman__439_2273": {
+  "cell_polygon": [
+   [
+    56.414785,
+    20.554919
+   ],
+   [
+    56.424378,
+    20.554951
+   ],
+   [
+    56.424344,
+    20.563987
+   ],
+   [
+    56.41475,
+    20.563955
+   ],
+   [
+    56.414785,
+    20.554919
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 20.5589095,
+   "longitude": 56.42024802,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 20.5589095,
+   "longitude": 56.42024802,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 20.3293,
+   "longitude": 56.0697,
+   "operator": "Petroleum Development Oman",
+   "status": "operating"
+  }
+ },
+ "oman__443_2139": {
+  "cell_polygon": [
+   [
+    56.457313,
+    19.344177
+   ],
+   [
+    56.466833,
+    19.344205
+   ],
+   [
+    56.466804,
+    19.353242
+   ],
+   [
+    56.457283,
+    19.353214
+   ],
+   [
+    56.457313,
+    19.344177
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 19.34926499,
+   "longitude": 56.46019311,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 19.34926499,
+   "longitude": 56.46019311,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 19.3423,
+   "longitude": 56.436,
+   "operator": "Occidental Petroleum",
+   "status": "operating"
+  }
+ },
+ "oman__476_2320": {
+  "cell_polygon": [
+   [
+    56.769103,
+    20.980438
+   ],
+   [
+    56.778724,
+    20.980451
+   ],
+   [
+    56.778711,
+    20.989487
+   ],
+   [
+    56.769089,
+    20.989474
+   ],
+   [
+    56.769103,
+    20.980438
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 20.98804716,
+   "longitude": 56.77408901,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 20.98804716,
+   "longitude": 56.77408901,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 21.3087,
+   "longitude": 57.0945,
+   "operator": "Petroleum Development Oman",
+   "status": "operating"
+  }
+ },
+ "permian__601_3518": {
+  "cell_polygon": [
+   [
+    -103.933128,
+    31.793116
+   ],
+   [
+    -103.922566,
+    31.793027
+   ],
+   [
+    -103.922462,
+    31.802048
+   ],
+   [
+    -103.933024,
+    31.802137
+   ],
+   [
+    -103.933128,
+    31.793116
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.79717265,
+   "longitude": -103.9269515,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.79717265,
+   "longitude": -103.9269515,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.8269,
+   "longitude": -103.9275,
+   "operator": "BPX Operating",
+   "status": "operating"
+  }
+ },
+ "permian__628_3517": {
+  "cell_polygon": [
+   [
+    -103.648116,
+    31.781388
+   ],
+   [
+    -103.637557,
+    31.781275
+   ],
+   [
+    -103.637425,
+    31.790295
+   ],
+   [
+    -103.647985,
+    31.790407
+   ],
+   [
+    -103.648116,
+    31.781388
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.78278549,
+   "longitude": -103.6467339,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.78278549,
+   "longitude": -103.6467339,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.7797,
+   "longitude": -103.6699,
+   "operator": "Anadarko E&P Onshore",
+   "status": "operating"
+  }
+ },
+ "permian__633_3593": {
+  "cell_polygon": [
+   [
+    -103.58478,
+    32.466252
+   ],
+   [
+    -103.574142,
+    32.466132
+   ],
+   [
+    -103.574,
+    32.475151
+   ],
+   [
+    -103.584639,
+    32.475271
+   ],
+   [
+    -103.58478,
+    32.466252
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 32.47033317,
+   "longitude": -103.575016,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 32.47033317,
+   "longitude": -103.575016,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 32.5811,
+   "longitude": -103.6,
+   "operator": "Matador Production",
+   "status": "operating"
+  }
+ },
+ "permian__652_3516": {
+  "cell_polygon": [
+   [
+    -103.394872,
+    31.769427
+   ],
+   [
+    -103.384316,
+    31.769293
+   ],
+   [
+    -103.384159,
+    31.778312
+   ],
+   [
+    -103.394717,
+    31.778445
+   ],
+   [
+    -103.394872,
+    31.769427
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.77723762,
+   "longitude": -103.3920087,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 31.77723762,
+   "longitude": -103.3920087,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 31.7957,
+   "longitude": -103.4088,
+   "operator": "COG Operating",
+   "status": "operating"
+  }
+ },
+ "permian__661_3554": {
+  "cell_polygon": [
+   [
+    -103.293545,
+    32.110874
+   ],
+   [
+    -103.28295,
+    32.110731
+   ],
+   [
+    -103.282781,
+    32.119748
+   ],
+   [
+    -103.293377,
+    32.119891
+   ],
+   [
+    -103.293545,
+    32.110874
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 32.12138865,
+   "longitude": -103.2891388,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 32.12138865,
+   "longitude": -103.2891388,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.9643,
+   "longitude": -103.2872,
+   "operator": "Ameredev Operating",
+   "status": "operating"
+  }
+ },
+ "permian__664_3473": {
+  "cell_polygon": [
+   [
+    -103.275355,
+    31.37998
+   ],
+   [
+    -103.264843,
+    31.379838
+   ],
+   [
+    -103.264677,
+    31.388857
+   ],
+   [
+    -103.27519,
+    31.388999
+   ],
+   [
+    -103.275355,
+    31.37998
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.38960572,
+   "longitude": -103.2662089,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 31.38960572,
+   "longitude": -103.2662089,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 31.3973,
+   "longitude": -103.2229,
+   "operator": "Halcon Operating",
+   "status": "operating"
+  }
+ },
+ "permian__682_3460": {
+  "cell_polygon": [
+   [
+    -103.088521,
+    31.260065
+   ],
+   [
+    -103.078023,
+    31.259908
+   ],
+   [
+    -103.07784,
+    31.268926
+   ],
+   [
+    -103.088339,
+    31.269083
+   ],
+   [
+    -103.088521,
+    31.260065
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.26707579,
+   "longitude": -103.0877948,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.26707579,
+   "longitude": -103.0877948,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.2267,
+   "longitude": -103.0913,
+   "operator": "XTO Energy",
+   "status": "operating"
+  }
+ },
+ "permian__710_3650": {
+  "cell_polygon": [
+   [
+    -102.75303,
+    32.968172
+   ],
+   [
+    -102.742338,
+    32.967979
+   ],
+   [
+    -102.742108,
+    32.976993
+   ],
+   [
+    -102.752802,
+    32.977186
+   ],
+   [
+    -102.75303,
+    32.968172
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 32.97509938,
+   "longitude": -102.7448578,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 32.97509938,
+   "longitude": -102.7448578,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 33.0046,
+   "longitude": -102.7779,
+   "operator": "Occidental Permian",
+   "status": "operating"
+  }
+ },
+ "permian__736_3557": {
+  "cell_polygon": [
+   [
+    -102.49842,
+    32.124713
+   ],
+   [
+    -102.487829,
+    32.124503
+   ],
+   [
+    -102.487582,
+    32.133516
+   ],
+   [
+    -102.498174,
+    32.133726
+   ],
+   [
+    -102.49842,
+    32.124713
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 32.13044794,
+   "longitude": -102.4918113,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 32.13044794,
+   "longitude": -102.4918113,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 32.1804,
+   "longitude": -102.527,
+   "operator": "Elevation Resources",
+   "status": "operating"
+  }
+ },
+ "permian__736_3558": {
+  "cell_polygon": [
+   [
+    -102.498174,
+    32.133726
+   ],
+   [
+    -102.487582,
+    32.133516
+   ],
+   [
+    -102.487335,
+    32.142529
+   ],
+   [
+    -102.497928,
+    32.142739
+   ],
+   [
+    -102.498174,
+    32.133726
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 32.13044794,
+   "longitude": -102.4918113,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 32.13044794,
+   "longitude": -102.4918113,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 32.1804,
+   "longitude": -102.527,
+   "operator": "Elevation Resources",
+   "status": "operating"
+  }
+ },
+ "permian__741_3481": {
+  "cell_polygon": [
+   [
+    -102.46424,
+    31.438652
+   ],
+   [
+    -102.453727,
+    31.438443
+   ],
+   [
+    -102.453483,
+    31.447457
+   ],
+   [
+    -102.463997,
+    31.447666
+   ],
+   [
+    -102.46424,
+    31.438652
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.44286122,
+   "longitude": -102.459845,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.44286122,
+   "longitude": -102.459845,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.4601,
+   "longitude": -102.456,
+   "operator": "Oxy Usa",
+   "status": "operating"
+  }
+ },
+ "permian__755_3556": {
+  "cell_polygon": [
+   [
+    -102.297473,
+    32.111563
+   ],
+   [
+    -102.286885,
+    32.111336
+   ],
+   [
+    -102.286618,
+    32.120348
+   ],
+   [
+    -102.297207,
+    32.120575
+   ],
+   [
+    -102.297473,
+    32.111563
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 32.12103286,
+   "longitude": -102.3017863,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 32.12103286,
+   "longitude": -102.3017863,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 32.0917,
+   "longitude": -102.2415,
+   "operator": "Fasken Oil And Ranch",
+   "status": "operating"
+  }
+ },
+ "permian__756_3555": {
+  "cell_polygon": [
+   [
+    -102.287151,
+    32.102325
+   ],
+   [
+    -102.276565,
+    32.102098
+   ],
+   [
+    -102.276297,
+    32.111109
+   ],
+   [
+    -102.286885,
+    32.111336
+   ],
+   [
+    -102.287151,
+    32.102325
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 32.12082113,
+   "longitude": -102.276977,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 32.12082113,
+   "longitude": -102.276977,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 32.0917,
+   "longitude": -102.2415,
+   "operator": "Fasken Oil And Ranch",
+   "status": "operating"
+  }
+ },
+ "permian__775_3472": {
+  "cell_polygon": [
+   [
+    -102.109349,
+    31.349975
+   ],
+   [
+    -102.098849,
+    31.349738
+   ],
+   [
+    -102.098572,
+    31.358749
+   ],
+   [
+    -102.109073,
+    31.358986
+   ],
+   [
+    -102.109349,
+    31.349975
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.3539994,
+   "longitude": -102.1093469,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 31.3539994,
+   "longitude": -102.1093469,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 31.4448,
+   "longitude": -102.0809,
+   "operator": "Summit Petroleum",
+   "status": "operating"
+  }
+ },
+ "permian__778_3500": {
+  "cell_polygon": [
+   [
+    -102.069992,
+    31.601562
+   ],
+   [
+    -102.059465,
+    31.60132
+   ],
+   [
+    -102.059181,
+    31.61033
+   ],
+   [
+    -102.06971,
+    31.610572
+   ],
+   [
+    -102.069992,
+    31.601562
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 31.61697391,
+   "longitude": -102.0816796,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 31.61697391,
+   "longitude": -102.0816796,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 31.5773,
+   "longitude": -102.0643,
+   "operator": "Zarvona Energy",
+   "status": "operating"
+  }
+ },
+ "saudi_east__207_2795": {
+  "cell_polygon": [
+   [
+    48.091473,
+    25.242742
+   ],
+   [
+    48.101389,
+    25.242938
+   ],
+   [
+    48.101175,
+    25.251957
+   ],
+   [
+    48.091258,
+    25.251762
+   ],
+   [
+    48.091473,
+    25.242742
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.25225405,
+   "longitude": 48.09644418,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.25225405,
+   "longitude": 48.09644418,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__207_2796": {
+  "cell_polygon": [
+   [
+    48.091258,
+    25.251762
+   ],
+   [
+    48.101175,
+    25.251957
+   ],
+   [
+    48.100961,
+    25.260976
+   ],
+   [
+    48.091043,
+    25.260781
+   ],
+   [
+    48.091258,
+    25.251762
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.25225405,
+   "longitude": 48.09644418,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.25225405,
+   "longitude": 48.09644418,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__208_2795": {
+  "cell_polygon": [
+   [
+    48.101389,
+    25.242938
+   ],
+   [
+    48.111306,
+    25.243132
+   ],
+   [
+    48.111093,
+    25.252151
+   ],
+   [
+    48.101175,
+    25.251957
+   ],
+   [
+    48.101389,
+    25.242938
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.25239521,
+   "longitude": 48.10642169,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.25239521,
+   "longitude": 48.10642169,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__320_2780": {
+  "cell_polygon": [
+   [
+    49.2146,
+    25.125181
+   ],
+   [
+    49.224515,
+    25.1253
+   ],
+   [
+    49.224384,
+    25.134327
+   ],
+   [
+    49.214469,
+    25.134207
+   ],
+   [
+    49.2146,
+    25.125181
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.13056311,
+   "longitude": 49.22244722,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.13056311,
+   "longitude": 49.22244722,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__322_2872": {
+  "cell_polygon": [
+   [
+    49.222223,
+    25.955819
+   ],
+   [
+    49.232207,
+    25.955941
+   ],
+   [
+    49.232072,
+    25.964967
+   ],
+   [
+    49.222088,
+    25.964845
+   ],
+   [
+    49.222223,
+    25.955819
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.96486509,
+   "longitude": 49.23033708,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.96486509,
+   "longitude": 49.23033708,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__322_2873": {
+  "cell_polygon": [
+   [
+    49.222088,
+    25.964845
+   ],
+   [
+    49.232072,
+    25.964967
+   ],
+   [
+    49.231937,
+    25.973993
+   ],
+   [
+    49.221952,
+    25.97387
+   ],
+   [
+    49.222088,
+    25.964845
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.96486509,
+   "longitude": 49.23033708,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.96486509,
+   "longitude": 49.23033708,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__329_2785": {
+  "cell_polygon": [
+   [
+    49.303214,
+    25.171364
+   ],
+   [
+    49.313133,
+    25.171477
+   ],
+   [
+    49.313009,
+    25.180504
+   ],
+   [
+    49.303089,
+    25.180391
+   ],
+   [
+    49.303214,
+    25.171364
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.18408806,
+   "longitude": 49.31153589,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.18408806,
+   "longitude": 49.31153589,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__329_2786": {
+  "cell_polygon": [
+   [
+    49.303089,
+    25.180391
+   ],
+   [
+    49.313009,
+    25.180504
+   ],
+   [
+    49.312885,
+    25.189531
+   ],
+   [
+    49.302964,
+    25.189418
+   ],
+   [
+    49.303089,
+    25.180391
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.18408806,
+   "longitude": 49.31153589,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.18408806,
+   "longitude": 49.31153589,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__330_2785": {
+  "cell_polygon": [
+   [
+    49.313133,
+    25.171477
+   ],
+   [
+    49.323053,
+    25.17159
+   ],
+   [
+    49.322929,
+    25.180617
+   ],
+   [
+    49.313009,
+    25.180504
+   ],
+   [
+    49.313133,
+    25.171477
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.17599334,
+   "longitude": 49.3192029,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.17599334,
+   "longitude": 49.3192029,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__331_2785": {
+  "cell_polygon": [
+   [
+    49.323053,
+    25.17159
+   ],
+   [
+    49.332972,
+    25.171702
+   ],
+   [
+    49.332849,
+    25.180729
+   ],
+   [
+    49.322929,
+    25.180617
+   ],
+   [
+    49.323053,
+    25.17159
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.17599334,
+   "longitude": 49.3192029,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.17599334,
+   "longitude": 49.3192029,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__332_2791": {
+  "cell_polygon": [
+   [
+    49.332234,
+    25.225864
+   ],
+   [
+    49.342158,
+    25.225976
+   ],
+   [
+    49.342036,
+    25.235003
+   ],
+   [
+    49.332111,
+    25.234891
+   ],
+   [
+    49.332234,
+    25.225864
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.23621199,
+   "longitude": 49.33734535,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 25.23621199,
+   "longitude": 49.33734535,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__332_2792": {
+  "cell_polygon": [
+   [
+    49.332111,
+    25.234891
+   ],
+   [
+    49.342036,
+    25.235003
+   ],
+   [
+    49.341913,
+    25.24403
+   ],
+   [
+    49.331988,
+    25.243918
+   ],
+   [
+    49.332111,
+    25.234891
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.23621199,
+   "longitude": 49.33734535,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.23621199,
+   "longitude": 49.33734535,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__333_2787": {
+  "cell_polygon": [
+   [
+    49.342647,
+    25.189868
+   ],
+   [
+    49.352568,
+    25.189978
+   ],
+   [
+    49.352447,
+    25.199006
+   ],
+   [
+    49.342525,
+    25.198895
+   ],
+   [
+    49.342647,
+    25.189868
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.1953185,
+   "longitude": 49.35161043,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.1953185,
+   "longitude": 49.35161043,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 24.8016,
+   "longitude": 49.386,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__335_2814": {
+  "cell_polygon": [
+   [
+    49.359209,
+    25.433818
+   ],
+   [
+    49.36915,
+    25.433928
+   ],
+   [
+    49.369028,
+    25.442955
+   ],
+   [
+    49.359087,
+    25.442845
+   ],
+   [
+    49.359209,
+    25.433818
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.43897389,
+   "longitude": 49.3630259,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.43897389,
+   "longitude": 49.3630259,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.495009,
+   "longitude": 49.877319,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__337_2836": {
+  "cell_polygon": [
+   [
+    49.376419,
+    25.632628
+   ],
+   [
+    49.386376,
+    25.632738
+   ],
+   [
+    49.386255,
+    25.641765
+   ],
+   [
+    49.376297,
+    25.641655
+   ],
+   [
+    49.376419,
+    25.632628
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.6423237,
+   "longitude": 49.38966633,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.6423237,
+   "longitude": 49.38966633,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__338_2836": {
+  "cell_polygon": [
+   [
+    49.386376,
+    25.632738
+   ],
+   [
+    49.396334,
+    25.632848
+   ],
+   [
+    49.396213,
+    25.641875
+   ],
+   [
+    49.386255,
+    25.641765
+   ],
+   [
+    49.386376,
+    25.632738
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.6374946,
+   "longitude": 49.39176738,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.6374946,
+   "longitude": 49.39176738,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__338_2837": {
+  "cell_polygon": [
+   [
+    49.386255,
+    25.641765
+   ],
+   [
+    49.396213,
+    25.641875
+   ],
+   [
+    49.396093,
+    25.650902
+   ],
+   [
+    49.386134,
+    25.650792
+   ],
+   [
+    49.386255,
+    25.641765
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.65068982,
+   "longitude": 49.38920704,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.65068982,
+   "longitude": 49.38920704,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__340_2841": {
+  "cell_polygon": [
+   [
+    49.405691,
+    25.678091
+   ],
+   [
+    49.415653,
+    25.6782
+   ],
+   [
+    49.415533,
+    25.687226
+   ],
+   [
+    49.405571,
+    25.687118
+   ],
+   [
+    49.405691,
+    25.678091
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.68155024,
+   "longitude": 49.40965569,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.68155024,
+   "longitude": 49.40965569,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__351_2840": {
+  "cell_polygon": [
+   [
+    49.515382,
+    25.67022
+   ],
+   [
+    49.525343,
+    25.670321
+   ],
+   [
+    49.525232,
+    25.679348
+   ],
+   [
+    49.51527,
+    25.679247
+   ],
+   [
+    49.515382,
+    25.67022
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.72154544,
+   "longitude": 49.50672843,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 25.72154544,
+   "longitude": 49.50672843,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__351_2982": {
+  "cell_polygon": [
+   [
+    49.498953,
+    26.951968
+   ],
+   [
+    49.509024,
+    26.952075
+   ],
+   [
+    49.508906,
+    26.9611
+   ],
+   [
+    49.498833,
+    26.960993
+   ],
+   [
+    49.498953,
+    26.951968
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 27.1145,
+   "longitude": 49.6389,
+   "operator": "Saudi Arabian Oil",
+   "status": "in-development"
+  }
+ },
+ "saudi_east__351_2986": {
+  "cell_polygon": [
+   [
+    49.498474,
+    26.98807
+   ],
+   [
+    49.508549,
+    26.988177
+   ],
+   [
+    49.50843,
+    26.997202
+   ],
+   [
+    49.498354,
+    26.997095
+   ],
+   [
+    49.498474,
+    26.98807
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": 0
+  },
+  "latest_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": 0
+  },
+  "nearest_field": {
+   "latitude": 27.1145,
+   "longitude": 49.6389,
+   "operator": "Saudi Arabian Oil",
+   "status": "in-development"
+  }
+ },
+ "saudi_east__352_2986": {
+  "cell_polygon": [
+   [
+    49.508549,
+    26.988177
+   ],
+   [
+    49.518623,
+    26.988283
+   ],
+   [
+    49.518505,
+    26.997309
+   ],
+   [
+    49.50843,
+    26.997202
+   ],
+   [
+    49.508549,
+    26.988177
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 27.1145,
+   "longitude": 49.6389,
+   "operator": "Saudi Arabian Oil",
+   "status": "in-development"
+  }
+ },
+ "saudi_east__360_2981": {
+  "cell_polygon": [
+   [
+    49.58971,
+    26.943877
+   ],
+   [
+    49.599781,
+    26.943978
+   ],
+   [
+    49.599669,
+    26.953004
+   ],
+   [
+    49.589597,
+    26.952903
+   ],
+   [
+    49.58971,
+    26.943877
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 27.1145,
+   "longitude": 49.6389,
+   "operator": "Saudi Arabian Oil",
+   "status": "in-development"
+  }
+ },
+ "saudi_east__360_2982": {
+  "cell_polygon": [
+   [
+    49.589597,
+    26.952903
+   ],
+   [
+    49.599669,
+    26.953004
+   ],
+   [
+    49.599558,
+    26.96203
+   ],
+   [
+    49.589485,
+    26.961929
+   ],
+   [
+    49.589597,
+    26.952903
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 27.09452796,
+   "longitude": 49.61285714,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 27.1145,
+   "longitude": 49.6389,
+   "operator": "Saudi Arabian Oil",
+   "status": "in-development"
+  }
+ },
+ "saudi_east__369_2868": {
+  "cell_polygon": [
+   [
+    49.69192,
+    25.924712
+   ],
+   [
+    49.701903,
+    25.924801
+   ],
+   [
+    49.701804,
+    25.933829
+   ],
+   [
+    49.69182,
+    25.933739
+   ],
+   [
+    49.69192,
+    25.924712
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.93106012,
+   "longitude": 49.70068552,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.93106012,
+   "longitude": 49.70068552,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 25.9492,
+   "longitude": 49.4238,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__395_2866": {
+  "cell_polygon": [
+   [
+    49.95166,
+    25.908765
+   ],
+   [
+    49.961643,
+    25.908837
+   ],
+   [
+    49.961564,
+    25.917866
+   ],
+   [
+    49.95158,
+    25.917794
+   ],
+   [
+    49.95166,
+    25.908765
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 25.8502369,
+   "longitude": 50.06598098,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 25.8502369,
+   "longitude": 50.06598098,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 26.1687,
+   "longitude": 49.7841,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__395_2962": {
+  "cell_polygon": [
+   [
+    49.94382,
+    26.775444
+   ],
+   [
+    49.953877,
+    26.775519
+   ],
+   [
+    49.953795,
+    26.784546
+   ],
+   [
+    49.943736,
+    26.784471
+   ],
+   [
+    49.94382,
+    26.775444
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 26.78486714,
+   "longitude": 49.95584954,
+   "endpoint_pixel": 1
+  },
+  "latest_catalog": {
+   "latitude": 26.78486714,
+   "longitude": 49.95584954,
+   "endpoint_pixel": 1
+  },
+  "nearest_field": {
+   "latitude": 26.7077,
+   "longitude": 49.9393,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ },
+ "saudi_east__396_2962": {
+  "cell_polygon": [
+   [
+    49.953877,
+    26.775519
+   ],
+   [
+    49.963935,
+    26.775592
+   ],
+   [
+    49.963853,
+    26.78462
+   ],
+   [
+    49.953795,
+    26.784546
+   ],
+   [
+    49.953877,
+    26.775519
+   ]
+  ],
+  "any_historical_catalog": {
+   "latitude": 26.78486714,
+   "longitude": 49.95584954,
+   "endpoint_pixel": null
+  },
+  "latest_catalog": {
+   "latitude": 26.78486714,
+   "longitude": 49.95584954,
+   "endpoint_pixel": null
+  },
+  "nearest_field": {
+   "latitude": 26.7077,
+   "longitude": 49.9393,
+   "operator": "Saudi Arabian Oil",
+   "status": "operating"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "train": {
+    "eagle_ford": {"bbox": [-99,27.5,-97,29.5], "epsg": 32614},
+    "kuwait": {"bbox": [46.5,28.5,48.5,30.5], "epsg": 32638},
+    "algeria_hassi": {"bbox": [4.5,30,6.5,32], "epsg": 32631},
+    "oman": {"bbox": [55,19,57,21], "epsg": 32640},
+    "alberta": {"bbox": [-113,55,-111,57], "epsg": 32612},
+    "kazakhstan": {"bbox": [52,46,54,48], "epsg": 32639}
+  },
+  "fresh_holdout": {
+    "neuquen": {"bbox": [-69.5,-39,-67.5,-37], "epsg": 32719},
+    "libya": {"bbox": [18,28,20,30], "epsg": 32634},
+    "saudi_east": {"bbox": [48,25,50,27], "epsg": 32639}
+  },
+  "train_windows": [["2024-04-01","2024-05-31"],["2025-04-01","2025-06-30"]],
+  "holdout_windows": [["2026-07-01","2026-09-30"]],
+  "sensors": ["VIIRS_NOAA20_SP","VIIRS_NOAA21_SP","VIIRS_SNPP_SP"]
+}

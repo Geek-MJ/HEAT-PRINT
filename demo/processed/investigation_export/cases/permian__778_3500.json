@@ -1,0 +1,148 @@
+{
+  "risk_model_version": "unavailable",
+  "case_id": "permian__778_3500",
+  "region": "permian",
+  "cell_id": "778_3500",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 31.605946161258192,
+  "longitude": -102.06458709121664,
+  "observation_date": "2026-12-23",
+  "generated_utc": "2026-12-24T21:45:26.464748+00:00",
+  "priority": "watch",
+  "reason": "Elevated forecast rank or catalog context warrants observation",
+  "next_step": "Wait for another clear satellite pass and compare source records.",
+  "latest_observed_mw": 1.73,
+  "prior_7_observed_median_mw": 0.9749999999999999,
+  "prior_observation_days": 4,
+  "historical_max_mw": 1.835,
+  "historical_p90_mw": 1.6235000000000002,
+  "recent_distinct_observed_days": 5,
+  "today_pixel_count": 3,
+  "today_approx_pass_count": 2,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "unmatched_recent_pixels",
+  "latest_catalog": {
+    "distance_m": 1544.4473103593525,
+    "catalog_id": "s_39000",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": null,
+    "pixel_observed_utc": "2026-12-23T07:33:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 1544.4473103593525,
+    "catalog_id": "s_39000",
+    "year": 2021,
+    "pixel_observed_utc": "2026-12-23T07:33:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Spraberry (Trend Area) - Zarvona Energy Oil and Gas Asset (Texas, United States)",
+    "id": "L100000322153",
+    "distance_km": 3.185428264119904,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": null,
+  "risk_rank_within_region_sensor": null,
+  "risk_eligible_count": 12,
+  "forecast": {
+    "value_mw": null,
+    "target_date": "2026-12-24",
+    "interval_low_mw": null,
+    "interval_high_mw": null,
+    "historical_interval_nominal": null,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Insufficient observation history",
+    "status": "unavailable",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "No annual flare-catalog location within 375 m of the recorded recent pixels; incomplete catalog coverage remains possible.",
+    "Corroboration: 2 approximate independent satellite passes today; 0 earlier elevated observed days within 30 days."
+  ],
+  "cautions": [
+    "An earlier observed day reached 1.83 MW, at least as high as today.",
+    "Fewer than five earlier observed days; no learned forecast should be trusted."
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-30",
+      "observed_median_mw": 1.13,
+      "pixel_count": 3,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2026-12-01",
+      "observed_median_mw": 0.82,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.13
+    },
+    {
+      "date": "2026-12-16",
+      "observed_median_mw": 0.7,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.9749999999999999
+    },
+    {
+      "date": "2026-12-17",
+      "observed_median_mw": 1.835,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.82
+    },
+    {
+      "date": "2026-12-23",
+      "observed_median_mw": 1.73,
+      "pixel_count": 3,
+      "prior_reference_mw": 0.9749999999999999
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-23T07:33:00+00:00",
+      "latitude": 31.60707,
+      "longitude": -102.06533,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 1.73,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-19_5d.csv"
+    },
+    {
+      "observed_utc": "2026-12-23T07:33:00+00:00",
+      "latitude": 31.60945,
+      "longitude": -102.06797,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 1.69,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-19_5d.csv"
+    },
+    {
+      "observed_utc": "2026-12-23T09:13:00+00:00",
+      "latitude": 31.60629,
+      "longitude": -102.06543,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 1.88,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-19_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "permian",
+      "day": "2026-12-23",
+      "lon": -102.06458709121664,
+      "lat": 31.605946161258192
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 83
+}

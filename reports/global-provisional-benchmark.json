@@ -1,0 +1,79 @@
+{
+  "selected": "residual",
+  "dev_geography": "oman",
+  "development": {
+    "rolling": {
+      "pairs": 259,
+      "mae_mw": 0.45169884169884167,
+      "baseline_mae_mw": 0.45169884169884167,
+      "improvement": 0.0
+    },
+    "direct": {
+      "pairs": 259,
+      "mae_mw": 0.45291972692408616,
+      "baseline_mae_mw": 0.45169884169884167,
+      "improvement": -0.0027028743767700814
+    },
+    "residual": {
+      "pairs": 259,
+      "mae_mw": 0.44537935551820723,
+      "baseline_mae_mw": 0.45169884169884167,
+      "improvement": 0.013990485689241106
+    },
+    "blend": {
+      "pairs": 259,
+      "mae_mw": 0.4472450655208715,
+      "baseline_mae_mw": 0.45169884169884167,
+      "improvement": 0.009860056672316153
+    }
+  },
+  "train_pairs": 40573,
+  "calibration_pairs": 4471,
+  "train_regions": {
+    "permian": 27073,
+    "kuwait": 7951,
+    "algeria_hassi": 5209,
+    "eagle_ford": 340
+  },
+  "interval_q90_relative": 0.6592498982162435,
+  "test": {},
+  "prior_transfer_diagnostics": {
+    "bakken": {
+      "pairs": 134,
+      "mae_mw": 0.308989624069016,
+      "baseline_mae_mw": 0.31929104477611936,
+      "improvement": 0.032263418832578106,
+      "coverage_empirical_90": 0.9701492537313433,
+      "risk_prevalence": 0.03731343283582089,
+      "risk_top10_precision": 0.07142857142857142,
+      "risk_ap": 0.068946409104786,
+      "risk_auroc": 0.5782945736434109,
+      "risk_brier": 0.037168361246585846
+    },
+    "basra": {
+      "pairs": 3216,
+      "mae_mw": 4.608952129774373,
+      "baseline_mae_mw": 4.602004819651741,
+      "improvement": -0.0015096268680478975,
+      "coverage_empirical_90": 0.8305348258706468,
+      "risk_prevalence": 0.10074626865671642,
+      "risk_top10_precision": 0.27639751552795033,
+      "risk_ap": 0.26271494642126125,
+      "risk_auroc": 0.7218743063026143,
+      "risk_brier": 0.08434662967920303
+    },
+    "niger_delta": {
+      "pairs": 45,
+      "mae_mw": 1.7258386834246728,
+      "baseline_mae_mw": 1.7447777777777778,
+      "improvement": 0.010854731527602635,
+      "coverage_empirical_90": 0.7777777777777778,
+      "risk_prevalence": 0.17777777777777778,
+      "risk_top10_precision": 0.4,
+      "risk_ap": 0.4944014437496662,
+      "risk_auroc": 0.7905405405405405,
+      "risk_brier": 0.1305672973394394
+    }
+  },
+  "scope": "Regional geographic tests; no claim of worldwide validated site-level generalization. Prior Basra diagnostic overlaps Kuwait training bbox; not a new geographic holdout."
+}

@@ -1,0 +1,85 @@
+{
+  "task": "Unsupervised prioritization of unusual observed cell activity. No verified ground-truth anomaly labels. Perturbation benchmark measures sensitivity, not real-world precision or accuracy.",
+  "counts": {
+    "train": 3961,
+    "validation": 1623,
+    "test": 1885
+  },
+  "model_parameters": 1515,
+  "synthetic_protocol": "For every heldout original observation, create a paired copy with current-day median and max FRP multiplied by factors 2,3,5; all prior history unchanged. Originals are unlabelled, not verified negatives. Two-dimensional labels are original-vs-perturbed only. Threshold = 95th percentile on unmodified validation observations.",
+  "models": {
+    "Historical_log_ratio": {
+      "validation_threshold": 0.6583224649804864,
+      "original_unlabelled_test_flag_rate": 0.03607427055702918,
+      "synthetic": {
+        "2": {
+          "auroc_original_vs_perturbed": 0.8344864172688192,
+          "average_precision_balanced_synthetic": 0.8124371212211103,
+          "paired_score_increase_rate": 1.0,
+          "fraction_perturbed_flagged": 0.23448275862068965
+        },
+        "3": {
+          "auroc_original_vs_perturbed": 0.9244299192986654,
+          "average_precision_balanced_synthetic": 0.9147747946478683,
+          "paired_score_increase_rate": 1.0,
+          "fraction_perturbed_flagged": 0.5570291777188329
+        },
+        "5": {
+          "auroc_original_vs_perturbed": 0.9745877336785597,
+          "average_precision_balanced_synthetic": 0.9721138933331612,
+          "paired_score_increase_rate": 1.0,
+          "fraction_perturbed_flagged": 0.8790450928381963
+        }
+      }
+    },
+    "IsolationForest": {
+      "validation_threshold": 0.61016015391787,
+      "original_unlabelled_test_flag_rate": 0.05888594164456233,
+      "synthetic": {
+        "2": {
+          "auroc_original_vs_perturbed": 0.6409484341689592,
+          "average_precision_balanced_synthetic": 0.6192449104108901,
+          "paired_score_increase_rate": 0.8588859416445623,
+          "fraction_perturbed_flagged": 0.1363395225464191
+        },
+        "3": {
+          "auroc_original_vs_perturbed": 0.7524672656530336,
+          "average_precision_balanced_synthetic": 0.7194712803056129,
+          "paired_score_increase_rate": 0.9310344827586207,
+          "fraction_perturbed_flagged": 0.20742705570291778
+        },
+        "5": {
+          "auroc_original_vs_perturbed": 0.8622631553025774,
+          "average_precision_balanced_synthetic": 0.8331207617182,
+          "paired_score_increase_rate": 0.9740053050397878,
+          "fraction_perturbed_flagged": 0.32891246684350134
+        }
+      }
+    },
+    "DenoisingAutoencoder": {
+      "validation_threshold": 0.11917933821678162,
+      "original_unlabelled_test_flag_rate": 0.054641909814323604,
+      "synthetic": {
+        "2": {
+          "auroc_original_vs_perturbed": 0.6147532171478023,
+          "average_precision_balanced_synthetic": 0.6089818616658998,
+          "paired_score_increase_rate": 0.8111405835543767,
+          "fraction_perturbed_flagged": 0.1336870026525199
+        },
+        "3": {
+          "auroc_original_vs_perturbed": 0.697886849270733,
+          "average_precision_balanced_synthetic": 0.6864040356595906,
+          "paired_score_increase_rate": 0.8912466843501327,
+          "fraction_perturbed_flagged": 0.20053050397877983
+        },
+        "5": {
+          "auroc_original_vs_perturbed": 0.8027600278620126,
+          "average_precision_balanced_synthetic": 0.7971581212701052,
+          "paired_score_increase_rate": 0.9559681697612732,
+          "fraction_perturbed_flagged": 0.3336870026525199
+        }
+      }
+    }
+  },
+  "production_recommendation": "Use historical_log_ratio as a transparent initial priority signal. IsolationForest and autoencoder are candidate complementary signals; no actual anomaly labels to justify ranking from synthetic scores alone."
+}

@@ -1,0 +1,2011 @@
+{
+ "target_date": "2026-12-25",
+ "snapshot": "2026-12-24_20261225T055011Z",
+ "retrieved_utc": "2026-12-26T01:42:51+00:00",
+ "rule": "Elevated means a median of at least twice the median of the seven most recent observed days, and at least 1 MW higher.",
+ "source": "NASA FIRMS VIIRS 375 m, NOAA-20 and NOAA-21, near real time. Values may be revised.",
+ "counts": {
+  "elevated": 15,
+  "not_elevated": 123,
+  "no_baseline": 6,
+  "not_detected": 138
+ },
+ "cases": {
+  "algeria_hassi__694_3525": {
+   "observed_mw": 1.22,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.31,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__709_3537": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.46,
+   "result": "not_detected"
+  },
+  "algeria_hassi__709_3538": {
+   "observed_mw": 0.9,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.1500000000000001,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__710_3514": {
+   "observed_mw": 0.8200000000000001,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.2000000000000002,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__746_3420": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.92,
+   "result": "not_detected"
+  },
+  "algeria_hassi__746_3421": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.7,
+   "result": "not_detected"
+  },
+  "algeria_hassi__747_3420": {
+   "observed_mw": 3.41,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:49Z",
+   "reference_mw": 2.605,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__752_3418": {
+   "observed_mw": 1.9100000000000001,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.03,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__763_3429": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.34,
+   "result": "not_detected"
+  },
+  "algeria_hassi__763_3430": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.8850000000000002,
+   "result": "not_detected"
+  },
+  "algeria_hassi__766_3509": {
+   "observed_mw": 0.56,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 0.6000000000000001,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__780_3498": {
+   "observed_mw": 1.98,
+   "pixels": 6,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.58,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__780_3499": {
+   "observed_mw": 1.01,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.5,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__782_3478": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.04,
+   "result": "not_detected"
+  },
+  "algeria_hassi__783_3478": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.51,
+   "result": "not_detected"
+  },
+  "algeria_hassi__783_3503": {
+   "observed_mw": 0.52,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 0.48,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__783_3505": {
+   "observed_mw": 1.1600000000000001,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.01,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__783_3522": {
+   "observed_mw": 1.6,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:49Z",
+   "reference_mw": 1.175,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__788_3508": {
+   "observed_mw": 1.71,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 0.78,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__788_3527": {
+   "observed_mw": 2.45,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:49Z",
+   "reference_mw": 1.75,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__789_3473": {
+   "observed_mw": 8.81,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T12:23Z",
+   "reference_mw": 4.72,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__789_3474": {
+   "observed_mw": 2.93,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 3.48,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__789_3493": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 11.58,
+   "result": "not_detected"
+  },
+  "algeria_hassi__789_3506": {
+   "observed_mw": 3.09,
+   "pixels": 6,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 3.83,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__789_3507": {
+   "observed_mw": 3.09,
+   "pixels": 13,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 3.7750000000000004,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__789_3508": {
+   "observed_mw": 2.7,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:49Z",
+   "reference_mw": 0.71,
+   "result": "no_baseline"
+  },
+  "algeria_hassi__789_3521": {
+   "observed_mw": 2.55,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:49Z",
+   "reference_mw": 1.86,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__789_3522": {
+   "observed_mw": 0.94,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.4300000000000002,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__789_3527": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.74,
+   "result": "not_detected"
+  },
+  "algeria_hassi__790_3473": {
+   "observed_mw": 1.465,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 2.81,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__790_3474": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 5.74,
+   "result": "not_detected"
+  },
+  "algeria_hassi__790_3506": {
+   "observed_mw": 2.66,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 3.06,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__790_3507": {
+   "observed_mw": 4.43,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:49Z",
+   "reference_mw": 3.975,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__790_3520": {
+   "observed_mw": 3.68,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:49Z",
+   "reference_mw": 1.78,
+   "result": "elevated"
+  },
+  "algeria_hassi__790_3521": {
+   "observed_mw": 1.7650000000000001,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.98,
+   "result": "not_elevated"
+  },
+  "algeria_hassi__820_3367": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 7.03,
+   "result": "not_detected"
+  },
+  "algeria_hassi__820_3368": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 7.28,
+   "result": "not_detected"
+  },
+  "eagle_ford__577_3150": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.75,
+   "result": "not_detected"
+  },
+  "eagle_ford__578_3150": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 5.18,
+   "result": "not_detected"
+  },
+  "eagle_ford__591_3196": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.74,
+   "result": "not_detected"
+  },
+  "eagle_ford__600_3177": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 7.88,
+   "result": "not_detected"
+  },
+  "eagle_ford__601_3176": {
+   "observed_mw": 1.57,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T08:34Z",
+   "reference_mw": 29.84,
+   "result": "no_baseline"
+  },
+  "eagle_ford__601_3177": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 36.68,
+   "result": "not_detected"
+  },
+  "eagle_ford__602_3176": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 18.04,
+   "result": "not_detected"
+  },
+  "eagle_ford__606_3188": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.93,
+   "result": "not_detected"
+  },
+  "eagle_ford__606_3203": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.19,
+   "result": "not_detected"
+  },
+  "eagle_ford__610_3201": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.31,
+   "result": "not_detected"
+  },
+  "eagle_ford__611_3201": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.8924999999999998,
+   "result": "not_detected"
+  },
+  "eagle_ford__617_3200": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.0,
+   "result": "not_detected"
+  },
+  "eagle_ford__635_3215": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.875,
+   "result": "not_detected"
+  },
+  "eagle_ford__640_3211": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.3,
+   "result": "not_detected"
+  },
+  "eagle_ford__641_3182": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.55,
+   "result": "not_detected"
+  },
+  "eagle_ford__641_3183": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 7.715,
+   "result": "not_detected"
+  },
+  "eagle_ford__648_3077": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.81,
+   "result": "not_detected"
+  },
+  "eagle_ford__649_3077": {
+   "observed_mw": 1.36,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T07:54Z",
+   "reference_mw": 1.02,
+   "result": "not_elevated"
+  },
+  "eagle_ford__649_3078": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.41,
+   "result": "not_detected"
+  },
+  "eagle_ford__653_3077": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.6,
+   "result": "not_detected"
+  },
+  "eagle_ford__653_3104": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 6.45,
+   "result": "not_detected"
+  },
+  "eagle_ford__669_3086": {
+   "observed_mw": 1.335,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T07:54Z",
+   "reference_mw": 1.08,
+   "result": "not_elevated"
+  },
+  "eagle_ford__670_3086": {
+   "observed_mw": 1.25,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T07:54Z",
+   "reference_mw": 1.29,
+   "result": "not_elevated"
+  },
+  "eagle_ford__676_3078": {
+   "observed_mw": 3.0,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T07:54Z",
+   "reference_mw": 1.58,
+   "result": "not_elevated"
+  },
+  "eagle_ford__683_3246": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.98,
+   "result": "not_detected"
+  },
+  "eagle_ford__683_3247": {
+   "observed_mw": 1.71,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T07:52Z",
+   "reference_mw": 1.15,
+   "result": "not_elevated"
+  },
+  "eagle_ford__690_3224": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.15,
+   "result": "not_detected"
+  },
+  "kuwait__676_3359": {
+   "observed_mw": 10.53,
+   "pixels": 7,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 6.8,
+   "result": "not_elevated"
+  },
+  "kuwait__677_3359": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.67,
+   "result": "not_detected"
+  },
+  "kuwait__721_3375": {
+   "observed_mw": 1.91,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 2.76,
+   "result": "not_elevated"
+  },
+  "kuwait__721_3376": {
+   "observed_mw": 2.31,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:07Z",
+   "reference_mw": 1.11,
+   "result": "elevated"
+  },
+  "kuwait__722_3375": {
+   "observed_mw": 3.64,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 3.925,
+   "result": "not_elevated"
+  },
+  "kuwait__722_3376": {
+   "observed_mw": 1.91,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 2.58,
+   "result": "not_elevated"
+  },
+  "kuwait__723_3360": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.65,
+   "result": "not_detected"
+  },
+  "kuwait__723_3361": {
+   "observed_mw": 1.99,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:07Z",
+   "reference_mw": 2.82,
+   "result": "not_elevated"
+  },
+  "kuwait__723_3365": {
+   "observed_mw": 9.89,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 6.91,
+   "result": "not_elevated"
+  },
+  "kuwait__723_3375": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 8.98,
+   "result": "not_detected"
+  },
+  "kuwait__724_3360": {
+   "observed_mw": 18.53,
+   "pixels": 10,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 16.55,
+   "result": "not_elevated"
+  },
+  "kuwait__724_3361": {
+   "observed_mw": 4.25,
+   "pixels": 7,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 13.0,
+   "result": "not_elevated"
+  },
+  "kuwait__724_3365": {
+   "observed_mw": 10.22,
+   "pixels": 8,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 9.075,
+   "result": "not_elevated"
+  },
+  "kuwait__725_3355": {
+   "observed_mw": 7.04,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 6.695,
+   "result": "not_elevated"
+  },
+  "kuwait__725_3356": {
+   "observed_mw": 7.54,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 6.71,
+   "result": "not_elevated"
+  },
+  "kuwait__725_3360": {
+   "observed_mw": 12.809999999999999,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 25.095,
+   "result": "not_elevated"
+  },
+  "kuwait__725_3361": {
+   "observed_mw": 20.895,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 22.91,
+   "result": "not_elevated"
+  },
+  "kuwait__726_3351": {
+   "observed_mw": 3.67,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:07Z",
+   "reference_mw": 5.67,
+   "result": "not_elevated"
+  },
+  "kuwait__726_3352": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 6.04,
+   "result": "not_detected"
+  },
+  "kuwait__726_3355": {
+   "observed_mw": 5.915,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 6.11,
+   "result": "not_elevated"
+  },
+  "kuwait__726_3356": {
+   "observed_mw": 4.305,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 5.74,
+   "result": "not_elevated"
+  },
+  "kuwait__727_3351": {
+   "observed_mw": 8.36,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 7.68,
+   "result": "not_elevated"
+  },
+  "kuwait__727_3352": {
+   "observed_mw": 10.69,
+   "pixels": 7,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 6.72,
+   "result": "not_elevated"
+  },
+  "kuwait__729_3343": {
+   "observed_mw": 3.57,
+   "pixels": 7,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 4.26,
+   "result": "not_elevated"
+  },
+  "kuwait__729_3344": {
+   "observed_mw": 2.035,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 2.215,
+   "result": "not_elevated"
+  },
+  "kuwait__729_3345": {
+   "observed_mw": 2.64,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 2.26,
+   "result": "not_elevated"
+  },
+  "kuwait__730_3340": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.755,
+   "result": "not_detected"
+  },
+  "kuwait__730_3342": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.69,
+   "result": "not_detected"
+  },
+  "kuwait__730_3343": {
+   "observed_mw": 2.7,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 3.43,
+   "result": "not_elevated"
+  },
+  "kuwait__730_3344": {
+   "observed_mw": 2.75,
+   "pixels": 8,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 3.42,
+   "result": "not_elevated"
+  },
+  "kuwait__730_3345": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.05,
+   "result": "not_detected"
+  },
+  "kuwait__731_3339": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.4725,
+   "result": "not_detected"
+  },
+  "kuwait__731_3340": {
+   "observed_mw": 3.81,
+   "pixels": 5,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 5.1850000000000005,
+   "result": "not_elevated"
+  },
+  "kuwait__731_3341": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.05,
+   "result": "not_detected"
+  },
+  "kuwait__732_3339": {
+   "observed_mw": 6.43,
+   "pixels": 8,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 6.29,
+   "result": "not_elevated"
+  },
+  "kuwait__732_3340": {
+   "observed_mw": 3.67,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 4.275,
+   "result": "not_elevated"
+  },
+  "kuwait__746_3318": {
+   "observed_mw": 7.62,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 5.135,
+   "result": "not_elevated"
+  },
+  "kuwait__747_3318": {
+   "observed_mw": 10.105,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 4.734999999999999,
+   "result": "no_baseline"
+  },
+  "kuwait__749_3374": {
+   "observed_mw": 1.7149999999999999,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 1.775,
+   "result": "not_elevated"
+  },
+  "kuwait__750_3367": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.5,
+   "result": "not_detected"
+  },
+  "kuwait__750_3368": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.505,
+   "result": "not_detected"
+  },
+  "kuwait__751_3367": {
+   "observed_mw": 3.495,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 4.02,
+   "result": "not_elevated"
+  },
+  "kuwait__752_3362": {
+   "observed_mw": 0.9850000000000001,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 0.86,
+   "result": "no_baseline"
+  },
+  "kuwait__752_3363": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.72,
+   "result": "not_detected"
+  },
+  "kuwait__755_3360": {
+   "observed_mw": 0.39,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:07Z",
+   "reference_mw": 0.91,
+   "result": "not_elevated"
+  },
+  "kuwait__755_3361": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.53,
+   "result": "not_detected"
+  },
+  "kuwait__755_3372": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.505,
+   "result": "not_detected"
+  },
+  "kuwait__757_3374": {
+   "observed_mw": 0.8,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T23:07Z",
+   "reference_mw": 1.48,
+   "result": "not_elevated"
+  },
+  "kuwait__759_3302": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 8.68,
+   "result": "not_detected"
+  },
+  "kuwait__761_3352": {
+   "observed_mw": 8.34,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 1.21,
+   "result": "elevated"
+  },
+  "kuwait__761_3353": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.09,
+   "result": "not_detected"
+  },
+  "kuwait__762_3374": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.28,
+   "result": "not_detected"
+  },
+  "kuwait__763_3190": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.675,
+   "result": "not_detected"
+  },
+  "kuwait__763_3352": {
+   "observed_mw": 3.2,
+   "pixels": 5,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 3.0599999999999996,
+   "result": "not_elevated"
+  },
+  "kuwait__763_3374": {
+   "observed_mw": 2.19,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 3.39,
+   "result": "not_elevated"
+  },
+  "kuwait__763_3375": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.9499999999999997,
+   "result": "not_detected"
+  },
+  "kuwait__764_3317": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.68,
+   "result": "not_detected"
+  },
+  "kuwait__764_3352": {
+   "observed_mw": 5.25,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 2.31,
+   "result": "elevated"
+  },
+  "kuwait__766_3211": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 8.375,
+   "result": "not_detected"
+  },
+  "kuwait__766_3212": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 9.985,
+   "result": "not_detected"
+  },
+  "kuwait__767_3211": {
+   "observed_mw": 17.76,
+   "pixels": 7,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 24.14,
+   "result": "not_elevated"
+  },
+  "kuwait__767_3212": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 7.14,
+   "result": "not_detected"
+  },
+  "kuwait__773_3310": {
+   "observed_mw": 1.085,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 0.975,
+   "result": "no_baseline"
+  },
+  "kuwait__784_3165": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.18,
+   "result": "not_detected"
+  },
+  "kuwait__785_3164": {
+   "observed_mw": 1.12,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 1.39,
+   "result": "not_elevated"
+  },
+  "kuwait__785_3165": {
+   "observed_mw": 1.5899999999999999,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 1.19,
+   "result": "not_elevated"
+  },
+  "kuwait__787_3197": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.22,
+   "result": "not_detected"
+  },
+  "kuwait__789_3205": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.07,
+   "result": "not_detected"
+  },
+  "kuwait__793_3198": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 11.037500000000001,
+   "result": "not_detected"
+  },
+  "kuwait__793_3199": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.805,
+   "result": "not_detected"
+  },
+  "kuwait__804_3217": {
+   "observed_mw": 0.69,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 1.16,
+   "result": "not_elevated"
+  },
+  "kuwait__804_3218": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.585,
+   "result": "not_detected"
+  },
+  "kuwait__805_3217": {
+   "observed_mw": 5.55,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 1.09,
+   "result": "elevated"
+  },
+  "kuwait__806_3212": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.135,
+   "result": "not_detected"
+  },
+  "kuwait__806_3216": {
+   "observed_mw": 0.88,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:05Z",
+   "reference_mw": 1.11,
+   "result": "not_elevated"
+  },
+  "kuwait__806_3273": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.09,
+   "result": "not_detected"
+  },
+  "kuwait__806_3274": {
+   "observed_mw": 1.135,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 0.86,
+   "result": "not_elevated"
+  },
+  "kuwait__807_3211": {
+   "observed_mw": 2.41,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 2.0549999999999997,
+   "result": "not_elevated"
+  },
+  "kuwait__807_3212": {
+   "observed_mw": 2.2,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 1.71,
+   "result": "not_elevated"
+  },
+  "kuwait__807_3273": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.65,
+   "result": "not_detected"
+  },
+  "kuwait__807_3274": {
+   "observed_mw": 0.96,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 1.08,
+   "result": "not_elevated"
+  },
+  "kuwait__811_3376": {
+   "observed_mw": 2.41,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 1.08,
+   "result": "elevated"
+  },
+  "kuwait__811_3377": {
+   "observed_mw": 1.36,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:07Z",
+   "reference_mw": 0.47,
+   "result": "not_elevated"
+  },
+  "kuwait__814_3361": {
+   "observed_mw": 1.88,
+   "pixels": 5,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 2.11,
+   "result": "not_elevated"
+  },
+  "kuwait__814_3362": {
+   "observed_mw": 2.8,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T09:43Z",
+   "reference_mw": 1.4,
+   "result": "elevated"
+  },
+  "kuwait__815_3361": {
+   "observed_mw": 1.88,
+   "pixels": 5,
+   "first_observed_utc": "2026-12-25T09:02Z",
+   "reference_mw": 1.4849999999999999,
+   "result": "not_elevated"
+  },
+  "kuwait__815_3362": {
+   "observed_mw": 3.48,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T10:42Z",
+   "reference_mw": 1.35,
+   "result": "elevated"
+  },
+  "kuwait__822_3368": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.64,
+   "result": "not_detected"
+  },
+  "kuwait__825_3180": {
+   "observed_mw": 1.52,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 1.265,
+   "result": "no_baseline"
+  },
+  "kuwait__828_3180": {
+   "observed_mw": 0.925,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 1.4,
+   "result": "not_elevated"
+  },
+  "libya__283_3113": {
+   "observed_mw": 0.72,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.46,
+   "result": "not_elevated"
+  },
+  "libya__311_3217": {
+   "observed_mw": 16.27,
+   "pixels": 6,
+   "first_observed_utc": "2026-12-25T00:07Z",
+   "reference_mw": 9.335,
+   "result": "not_elevated"
+  },
+  "libya__328_3109": {
+   "observed_mw": 0.8900000000000001,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 1.05,
+   "result": "not_elevated"
+  },
+  "libya__361_3145": {
+   "observed_mw": 6.71,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T00:07Z",
+   "reference_mw": 3.615,
+   "result": "not_elevated"
+  },
+  "libya__361_3146": {
+   "observed_mw": 4.98,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 4.25,
+   "result": "not_elevated"
+  },
+  "libya__373_3233": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 10.02,
+   "result": "not_detected"
+  },
+  "libya__373_3234": {
+   "observed_mw": 28.5,
+   "pixels": 5,
+   "first_observed_utc": "2026-12-25T00:07Z",
+   "reference_mw": 11.71,
+   "result": "elevated"
+  },
+  "libya__379_3198": {
+   "observed_mw": 5.825,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 10.979999999999999,
+   "result": "not_elevated"
+  },
+  "libya__379_3199": {
+   "observed_mw": 3.67,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T01:06Z",
+   "reference_mw": 14.425,
+   "result": "not_elevated"
+  },
+  "libya__380_3198": {
+   "observed_mw": 35.07,
+   "pixels": 8,
+   "first_observed_utc": "2026-12-25T00:07Z",
+   "reference_mw": 23.6,
+   "result": "not_elevated"
+  },
+  "libya__380_3199": {
+   "observed_mw": 0.93,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T00:07Z",
+   "reference_mw": 9.535,
+   "result": "not_elevated"
+  },
+  "libya__381_3198": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 8.92,
+   "result": "not_detected"
+  },
+  "libya__392_3103": {
+   "observed_mw": 3.8949999999999996,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T00:09Z",
+   "reference_mw": 3.47,
+   "result": "not_elevated"
+  },
+  "libya__393_3103": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.98,
+   "result": "not_detected"
+  },
+  "libya__393_3120": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.48,
+   "result": "not_detected"
+  },
+  "libya__393_3121": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.05,
+   "result": "not_detected"
+  },
+  "libya__394_3129": {
+   "observed_mw": 2.57,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T00:07Z",
+   "reference_mw": 2.5,
+   "result": "not_elevated"
+  },
+  "neuquen__477_5872": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.44,
+   "result": "not_detected"
+  },
+  "neuquen__478_5872": {
+   "observed_mw": 1.845,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T04:50Z",
+   "reference_mw": 2.44,
+   "result": "not_elevated"
+  },
+  "neuquen__484_5857": {
+   "observed_mw": 0.97,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T05:31Z",
+   "reference_mw": 0.59,
+   "result": "not_elevated"
+  },
+  "neuquen__486_5751": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 12.549999999999999,
+   "result": "not_detected"
+  },
+  "neuquen__487_5825": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.9650000000000003,
+   "result": "not_detected"
+  },
+  "neuquen__487_5826": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.33,
+   "result": "not_detected"
+  },
+  "neuquen__488_5825": {
+   "observed_mw": 0.51,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T05:31Z",
+   "reference_mw": 3.02,
+   "result": "not_elevated"
+  },
+  "neuquen__490_5852": {
+   "observed_mw": 0.595,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T06:31Z",
+   "reference_mw": 0.98,
+   "result": "not_elevated"
+  },
+  "neuquen__507_5711": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.69,
+   "result": "not_detected"
+  },
+  "neuquen__513_5710": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 8.4,
+   "result": "not_detected"
+  },
+  "neuquen__513_5711": {
+   "observed_mw": 18.259999999999998,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T19:32Z",
+   "reference_mw": 3.755,
+   "result": "elevated"
+  },
+  "neuquen__514_5710": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 7.44,
+   "result": "not_detected"
+  },
+  "neuquen__514_5711": {
+   "observed_mw": 3.49,
+   "pixels": 5,
+   "first_observed_utc": "2026-12-25T05:31Z",
+   "reference_mw": 3.19,
+   "result": "not_elevated"
+  },
+  "neuquen__514_5712": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.42,
+   "result": "not_detected"
+  },
+  "neuquen__518_5758": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.23,
+   "result": "not_detected"
+  },
+  "neuquen__519_5757": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.1799999999999997,
+   "result": "not_detected"
+  },
+  "neuquen__519_5758": {
+   "observed_mw": 1.805,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T05:31Z",
+   "reference_mw": 1.1949999999999998,
+   "result": "not_elevated"
+  },
+  "neuquen__521_5762": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.43,
+   "result": "not_detected"
+  },
+  "neuquen__524_5761": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.9725,
+   "result": "not_detected"
+  },
+  "neuquen__527_5755": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.65,
+   "result": "not_detected"
+  },
+  "neuquen__538_5745": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.225,
+   "result": "not_detected"
+  },
+  "neuquen__540_5780": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.26,
+   "result": "not_detected"
+  },
+  "neuquen__551_5755": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.93,
+   "result": "not_detected"
+  },
+  "oman__365_2235": {
+   "observed_mw": 2.36,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T09:41Z",
+   "reference_mw": 1.78,
+   "result": "not_elevated"
+  },
+  "oman__368_2237": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.865,
+   "result": "not_detected"
+  },
+  "oman__388_2253": {
+   "observed_mw": 1.78,
+   "pixels": 5,
+   "first_observed_utc": "2026-12-25T08:58Z",
+   "reference_mw": 2.5700000000000003,
+   "result": "not_elevated"
+  },
+  "oman__413_2130": {
+   "observed_mw": 1.47,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T08:58Z",
+   "reference_mw": 2.02,
+   "result": "not_elevated"
+  },
+  "oman__439_2273": {
+   "observed_mw": 0.96,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 0.84,
+   "result": "not_elevated"
+  },
+  "oman__443_2139": {
+   "observed_mw": 0.59,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 0.535,
+   "result": "not_elevated"
+  },
+  "oman__444_2137": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.44,
+   "result": "not_detected"
+  },
+  "permian__601_3550": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.76,
+   "result": "not_detected"
+  },
+  "permian__601_3551": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.61,
+   "result": "not_detected"
+  },
+  "permian__602_3535": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.71,
+   "result": "not_detected"
+  },
+  "permian__603_3519": {
+   "observed_mw": 1.6,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T08:37Z",
+   "reference_mw": 1.0,
+   "result": "not_elevated"
+  },
+  "permian__604_3574": {
+   "observed_mw": 0.48,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T09:32Z",
+   "reference_mw": 0.865,
+   "result": "not_elevated"
+  },
+  "permian__605_3564": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.89,
+   "result": "not_detected"
+  },
+  "permian__606_3564": {
+   "observed_mw": 1.72,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T09:32Z",
+   "reference_mw": 1.51,
+   "result": "not_elevated"
+  },
+  "permian__609_3582": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.54,
+   "result": "not_detected"
+  },
+  "permian__611_3612": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 7.14,
+   "result": "not_detected"
+  },
+  "permian__627_3588": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.65,
+   "result": "not_detected"
+  },
+  "permian__628_3517": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.94,
+   "result": "not_detected"
+  },
+  "permian__629_3516": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.68,
+   "result": "not_detected"
+  },
+  "permian__635_3465": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.97,
+   "result": "not_detected"
+  },
+  "permian__635_3466": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.7,
+   "result": "not_detected"
+  },
+  "permian__636_3465": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.61,
+   "result": "not_detected"
+  },
+  "permian__638_3565": {
+   "observed_mw": 0.8,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T08:37Z",
+   "reference_mw": 0.85,
+   "result": "not_elevated"
+  },
+  "permian__639_3485": {
+   "observed_mw": 1.19,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T07:52Z",
+   "reference_mw": 1.1199999999999999,
+   "result": "not_elevated"
+  },
+  "permian__640_3501": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.0050000000000001,
+   "result": "not_detected"
+  },
+  "permian__640_3503": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.71,
+   "result": "not_detected"
+  },
+  "permian__640_3504": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.94,
+   "result": "not_detected"
+  },
+  "permian__652_3538": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.93,
+   "result": "not_detected"
+  },
+  "permian__668_3621": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.46,
+   "result": "not_detected"
+  },
+  "permian__675_3457": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.93,
+   "result": "not_detected"
+  },
+  "permian__675_3461": {
+   "observed_mw": 0.52,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T07:52Z",
+   "reference_mw": 0.83,
+   "result": "not_elevated"
+  },
+  "permian__700_3483": {
+   "observed_mw": 1.305,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T07:52Z",
+   "reference_mw": 1.36,
+   "result": "not_elevated"
+  },
+  "permian__700_3484": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.53,
+   "result": "not_detected"
+  },
+  "permian__728_3550": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.72,
+   "result": "not_detected"
+  },
+  "permian__741_3481": {
+   "observed_mw": 1.18,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T07:52Z",
+   "reference_mw": 1.15,
+   "result": "not_elevated"
+  },
+  "permian__756_3513": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.995,
+   "result": "not_detected"
+  },
+  "permian__764_3437": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.835,
+   "result": "not_detected"
+  },
+  "permian__774_3472": {
+   "observed_mw": 1.595,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T07:52Z",
+   "reference_mw": 1.42,
+   "result": "not_elevated"
+  },
+  "permian__775_3472": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.23,
+   "result": "not_detected"
+  },
+  "permian__776_3494": {
+   "observed_mw": 2.07,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T07:52Z",
+   "reference_mw": 1.21,
+   "result": "not_elevated"
+  },
+  "saudi_east__207_2796": {
+   "observed_mw": 2.5,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 1.65,
+   "result": "not_elevated"
+  },
+  "saudi_east__208_2795": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.9500000000000002,
+   "result": "not_detected"
+  },
+  "saudi_east__208_2796": {
+   "observed_mw": 1.05,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:05Z",
+   "reference_mw": 1.82,
+   "result": "not_elevated"
+  },
+  "saudi_east__285_2833": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.6,
+   "result": "not_detected"
+  },
+  "saudi_east__286_2833": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.29,
+   "result": "not_detected"
+  },
+  "saudi_east__322_2872": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.99,
+   "result": "not_detected"
+  },
+  "saudi_east__322_2873": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.065,
+   "result": "not_detected"
+  },
+  "saudi_east__323_2862": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 38.02,
+   "result": "not_detected"
+  },
+  "saudi_east__323_2863": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 53.89,
+   "result": "not_detected"
+  },
+  "saudi_east__323_2872": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 26.450000000000003,
+   "result": "not_detected"
+  },
+  "saudi_east__323_2873": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 24.6,
+   "result": "not_detected"
+  },
+  "saudi_east__324_2850": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 66.12,
+   "result": "not_detected"
+  },
+  "saudi_east__324_2862": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 53.89,
+   "result": "not_detected"
+  },
+  "saudi_east__329_2785": {
+   "observed_mw": 2.86,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T23:05Z",
+   "reference_mw": 4.6899999999999995,
+   "result": "not_elevated"
+  },
+  "saudi_east__329_2786": {
+   "observed_mw": 2.71,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 1.3599999999999999,
+   "result": "not_elevated"
+  },
+  "saudi_east__330_2785": {
+   "observed_mw": 3.32,
+   "pixels": 11,
+   "first_observed_utc": "2026-12-25T09:41Z",
+   "reference_mw": 3.95,
+   "result": "not_elevated"
+  },
+  "saudi_east__331_2785": {
+   "observed_mw": 4.2700000000000005,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T09:00Z",
+   "reference_mw": 1.09,
+   "result": "elevated"
+  },
+  "saudi_east__331_2791": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.14,
+   "result": "not_detected"
+  },
+  "saudi_east__332_2791": {
+   "observed_mw": 1.91,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 1.88,
+   "result": "not_elevated"
+  },
+  "saudi_east__332_2792": {
+   "observed_mw": 2.0949999999999998,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T10:40Z",
+   "reference_mw": 1.87,
+   "result": "not_elevated"
+  },
+  "saudi_east__332_2800": {
+   "observed_mw": 18.590000000000003,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T10:40Z",
+   "reference_mw": 14.12,
+   "result": "not_elevated"
+  },
+  "saudi_east__333_2787": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.6049999999999995,
+   "result": "not_detected"
+  },
+  "saudi_east__335_2814": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.645,
+   "result": "not_detected"
+  },
+  "saudi_east__337_2836": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 2.09,
+   "result": "not_detected"
+  },
+  "saudi_east__337_2837": {
+   "observed_mw": 2.73,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 1.92,
+   "result": "not_elevated"
+  },
+  "saudi_east__337_2838": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.74,
+   "result": "not_detected"
+  },
+  "saudi_east__338_2836": {
+   "observed_mw": 9.08,
+   "pixels": 11,
+   "first_observed_utc": "2026-12-25T09:00Z",
+   "reference_mw": 2.24,
+   "result": "elevated"
+  },
+  "saudi_east__338_2837": {
+   "observed_mw": 3.56,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T10:40Z",
+   "reference_mw": 1.97,
+   "result": "not_elevated"
+  },
+  "saudi_east__338_2838": {
+   "observed_mw": 3.15,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:05Z",
+   "reference_mw": 1.79,
+   "result": "not_elevated"
+  },
+  "saudi_east__339_2836": {
+   "observed_mw": 9.72,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T09:00Z",
+   "reference_mw": 2.82,
+   "result": "elevated"
+  },
+  "saudi_east__339_2837": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 3.24,
+   "result": "not_detected"
+  },
+  "saudi_east__339_2841": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.96,
+   "result": "not_detected"
+  },
+  "saudi_east__340_2841": {
+   "observed_mw": 3.27,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T09:41Z",
+   "reference_mw": 1.9700000000000002,
+   "result": "not_elevated"
+  },
+  "saudi_east__349_2981": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.69,
+   "result": "not_detected"
+  },
+  "saudi_east__350_2982": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.37,
+   "result": "not_detected"
+  },
+  "saudi_east__351_2841": {
+   "observed_mw": 1.57,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 2.47,
+   "result": "not_elevated"
+  },
+  "saudi_east__359_2982": {
+   "observed_mw": 2.73,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T23:05Z",
+   "reference_mw": 1.26,
+   "result": "elevated"
+  },
+  "saudi_east__360_2981": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 4.98,
+   "result": "not_detected"
+  },
+  "saudi_east__360_2982": {
+   "observed_mw": 1.57,
+   "pixels": 3,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 2.075,
+   "result": "not_elevated"
+  },
+  "saudi_east__361_2982": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.8599999999999999,
+   "result": "not_detected"
+  },
+  "saudi_east__369_2868": {
+   "observed_mw": 1.4100000000000001,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 1.44,
+   "result": "not_elevated"
+  },
+  "saudi_east__369_2869": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.92,
+   "result": "not_detected"
+  },
+  "saudi_east__395_2866": {
+   "observed_mw": 1.1,
+   "pixels": 1,
+   "first_observed_utc": "2026-12-25T22:09Z",
+   "reference_mw": 1.27,
+   "result": "not_elevated"
+  },
+  "saudi_east__395_2962": {
+   "observed_mw": 5.625,
+   "pixels": 2,
+   "first_observed_utc": "2026-12-25T22:07Z",
+   "reference_mw": 4.61,
+   "result": "not_elevated"
+  },
+  "saudi_east__395_2963": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 5.21,
+   "result": "not_detected"
+  },
+  "saudi_east__396_2903": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 1.31,
+   "result": "not_detected"
+  },
+  "saudi_east__396_2905": {
+   "observed_mw": null,
+   "pixels": 0,
+   "first_observed_utc": null,
+   "reference_mw": 0.63,
+   "result": "not_detected"
+  },
+  "saudi_east__396_2962": {
+   "observed_mw": 15.865,
+   "pixels": 4,
+   "first_observed_utc": "2026-12-25T09:41Z",
+   "reference_mw": 7.19,
+   "result": "elevated"
+  }
+ },
+ "files": {
+  "alberta_VIIRS_NOAA20_NRT_2026-12-25.csv": "2b11a44667d05367ecf77651b95fd3d34c545c7ec154856094b91245e41ae697",
+  "alberta_VIIRS_NOAA21_NRT_2026-12-25.csv": "2b11a44667d05367ecf77651b95fd3d34c545c7ec154856094b91245e41ae697",
+  "algeria_hassi_VIIRS_NOAA20_NRT_2026-12-25.csv": "134d56d177d03b26de9e069bf0a2f7e962287cc4035fc2252172995f77304af2",
+  "algeria_hassi_VIIRS_NOAA21_NRT_2026-12-25.csv": "6f0af0363f9013fc38bc4e411e7a51579cad0e5b09b202a862f6c7fa5b736c04",
+  "eagle_ford_VIIRS_NOAA20_NRT_2026-12-25.csv": "3f65efd870b4b824d9d349f0da2b478968259bd303d04dc01c9d8265b13a1a06",
+  "eagle_ford_VIIRS_NOAA21_NRT_2026-12-25.csv": "8a6d39568aca3d45693983c8d7b3a75ed1d62fd597d6200392e26e25ad89af67",
+  "kazakhstan_VIIRS_NOAA20_NRT_2026-12-25.csv": "2b11a44667d05367ecf77651b95fd3d34c545c7ec154856094b91245e41ae697",
+  "kazakhstan_VIIRS_NOAA21_NRT_2026-12-25.csv": "2b11a44667d05367ecf77651b95fd3d34c545c7ec154856094b91245e41ae697",
+  "kuwait_VIIRS_NOAA20_NRT_2026-12-25.csv": "180882d302649ef629e38d04f1651b7ee9f76522d69eb2a96a84e1fedae95ce5",
+  "kuwait_VIIRS_NOAA21_NRT_2026-12-25.csv": "a9a7c4ee72f1b3c0baebf7ae8fbc87e70e44b9178695ac01b9b667c552375c40",
+  "libya_VIIRS_NOAA20_NRT_2026-12-25.csv": "0f192ab1b29d37c4cd920768e0bec6393d5f7bb9966cdeae548743e0e03ac665",
+  "libya_VIIRS_NOAA21_NRT_2026-12-25.csv": "aa2e7082ed686443bb9fae4a9804037c8f3dcfbf29b1f2965d7ee3201260f1be",
+  "neuquen_VIIRS_NOAA20_NRT_2026-12-25.csv": "37c196aebf16fc176d1d2a6c697203b5fc7a6252af87868ae992fa7f24d41cbd",
+  "neuquen_VIIRS_NOAA21_NRT_2026-12-25.csv": "bdc750485999785072bbd39e9b1b4838214d2309e4846512ea9972cc3ba7b12e",
+  "oman_VIIRS_NOAA20_NRT_2026-12-25.csv": "e1afa51c0b44c224803901c23efaf5e71d8a6f2b81680f0adf814c10dc4492f6",
+  "oman_VIIRS_NOAA21_NRT_2026-12-25.csv": "8c0f9f5d6a00cab39f09d21f9e450f6ab64c719ec5a2a2256380168a34c5c1d7",
+  "permian_VIIRS_NOAA20_NRT_2026-12-25.csv": "df3f04a861a153f35a8f4699a36c351376bdbddc2815b9b50857572c3e64aa54",
+  "permian_VIIRS_NOAA21_NRT_2026-12-25.csv": "c006eeb1086641c7456ace570a93dfe14c21e0f13735be1f70e54f50370bcc3a",
+  "saudi_east_VIIRS_NOAA20_NRT_2026-12-25.csv": "ce005818f7e79fea439841f27a55f59e8e9a37dc855755e8e431fe72daaa2bdc",
+  "saudi_east_VIIRS_NOAA21_NRT_2026-12-25.csv": "ece0552a9725e28e50045029cd15fa8512eefa5a634b7cd1ee112b4dac33e995"
+ }
+}

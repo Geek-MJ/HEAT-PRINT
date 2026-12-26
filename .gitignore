@@ -1,0 +1,40 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/
+data/processed/
+models/
+
+# HEATPRINT app
+.venv-app/
+node_modules/
+web/dist/
+data/app/
+demo.part/
+# Downloaded from the World Bank by scripts/fetch_flare_layer.py, not redistributed
+demo/processed/map_annual_flare_latest.geojson
+
+# Third-party style reference, kept local
+docs/heatprint-manga-reference.webp
+
+# Local run logs (they hold absolute paths)
+*.log
+
+# Exclude raw research exports
+reports/*.geojson
+
+# Local databases and spreadsheets never belong in the repository
+*.sqlite3
+*.sqlite
+*.xlsx
+
+# Retrieval progress and machine-local pipeline state
+reports/*-progress.json
+reports/*-download.json
+reports/*-workflow-status.json
+.pytest_cache/
+.coverage

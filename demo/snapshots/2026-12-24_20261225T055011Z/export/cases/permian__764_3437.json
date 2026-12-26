@@ -1,0 +1,712 @@
+{
+  "risk_model_version": "permian_catboost_v1",
+  "case_id": "permian__764_3437",
+  "region": "permian",
+  "cell_id": "764_3437",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 31.0414880491918,
+  "longitude": -102.22869084107788,
+  "observation_date": "2026-12-24",
+  "generated_utc": "2026-12-25T05:51:59.294700+00:00",
+  "priority": "watch",
+  "reason": "Uncorroborated observed escalation",
+  "next_step": "Wait for another clear satellite pass and compare source records.",
+  "latest_observed_mw": 4.5,
+  "prior_7_observed_median_mw": 0.835,
+  "prior_observation_days": 101,
+  "historical_max_mw": 4.44,
+  "historical_p90_mw": 2.62,
+  "recent_distinct_observed_days": 1,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": true,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "near_catalog",
+  "latest_catalog": {
+    "distance_m": 143.505773976234,
+    "catalog_id": "s_14947",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": 8.077636429752001,
+    "pixel_observed_utc": "2026-12-24T20:12:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 143.505773976234,
+    "catalog_id": "s_14947",
+    "year": 2012,
+    "pixel_observed_utc": "2026-12-24T20:12:00+00:00"
+  },
+  "nearest_field": {
+    "name": "CrossettS. (Detrital) - Occidental Permian Oil Asset (Texas, United States)",
+    "id": "L100000321535",
+    "distance_km": 5.22042910108208,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": 0.3875217701700687,
+  "risk_rank_within_region_sensor": 3,
+  "risk_eligible_count": 28,
+  "forecast": {
+    "value_mw": 2.354541063308716,
+    "target_date": "2026-12-25",
+    "interval_low_mw": 0.9241485905647278,
+    "interval_high_mw": 3.784933536052704,
+    "historical_interval_nominal": 0.9,
+    "pilot_holdout_empirical_coverage": 0.8584236085169966,
+    "model": "SNPP auxiliary trained TCN-attention/XGB; CatBoost risk (Permian NOAA pilot)",
+    "status": "retrospective_same_target_day_conditional",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "Latest observed median 4.50 MW is 5.39x the earlier seven-observation median (0.83 MW) and at least 1 MW higher.",
+    "Conditional elevated-activity model rank 3 of 28 eligible cells in this region and sensor family."
+  ],
+  "cautions": [
+    "A 2012\u20132025 catalog flare estimate is within 144 m of at least one recent recorded pixel; source attribution is unverified.",
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day."
+  ],
+  "timeline": [
+    {
+      "date": "2018-06-19",
+      "observed_median_mw": 0.4,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2018-07-06",
+      "observed_median_mw": 0.59,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.4
+    },
+    {
+      "date": "2018-07-17",
+      "observed_median_mw": 0.79,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.495
+    },
+    {
+      "date": "2018-07-24",
+      "observed_median_mw": 0.68,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.59
+    },
+    {
+      "date": "2019-04-11",
+      "observed_median_mw": 0.895,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.635
+    },
+    {
+      "date": "2022-11-28",
+      "observed_median_mw": 1.46,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.68
+    },
+    {
+      "date": "2023-05-09",
+      "observed_median_mw": 2.0300000000000002,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.7350000000000001
+    },
+    {
+      "date": "2024-09-30",
+      "observed_median_mw": 1.97,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.79
+    },
+    {
+      "date": "2025-03-22",
+      "observed_median_mw": 1.41,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.895
+    },
+    {
+      "date": "2025-07-16",
+      "observed_median_mw": 0.97,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.41
+    },
+    {
+      "date": "2025-10-04",
+      "observed_median_mw": 1.13,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.41
+    },
+    {
+      "date": "2025-10-07",
+      "observed_median_mw": 0.33,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.41
+    },
+    {
+      "date": "2025-10-09",
+      "observed_median_mw": 0.75,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.41
+    },
+    {
+      "date": "2025-10-13",
+      "observed_median_mw": 0.54,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.13
+    },
+    {
+      "date": "2025-10-14",
+      "observed_median_mw": 1.13,
+      "pixel_count": 4,
+      "prior_reference_mw": 0.97
+    },
+    {
+      "date": "2025-11-07",
+      "observed_median_mw": 1.97,
+      "pixel_count": 3,
+      "prior_reference_mw": 0.97
+    },
+    {
+      "date": "2025-11-09",
+      "observed_median_mw": 1.6949999999999998,
+      "pixel_count": 4,
+      "prior_reference_mw": 0.97
+    },
+    {
+      "date": "2025-11-10",
+      "observed_median_mw": 2.13,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.13
+    },
+    {
+      "date": "2025-11-11",
+      "observed_median_mw": 2.615,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.13
+    },
+    {
+      "date": "2025-11-12",
+      "observed_median_mw": 3.87,
+      "pixel_count": 4,
+      "prior_reference_mw": 1.6949999999999998
+    },
+    {
+      "date": "2025-11-13",
+      "observed_median_mw": 3.45,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.97
+    },
+    {
+      "date": "2025-11-16",
+      "observed_median_mw": 1.46,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.13
+    },
+    {
+      "date": "2025-11-19",
+      "observed_median_mw": 2.545,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.13
+    },
+    {
+      "date": "2025-11-23",
+      "observed_median_mw": 2.29,
+      "pixel_count": 3,
+      "prior_reference_mw": 2.545
+    },
+    {
+      "date": "2025-11-25",
+      "observed_median_mw": 2.98,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.545
+    },
+    {
+      "date": "2025-12-10",
+      "observed_median_mw": 3.88,
+      "pixel_count": 3,
+      "prior_reference_mw": 2.615
+    },
+    {
+      "date": "2025-12-11",
+      "observed_median_mw": 1.445,
+      "pixel_count": 4,
+      "prior_reference_mw": 2.98
+    },
+    {
+      "date": "2025-12-12",
+      "observed_median_mw": 2.495,
+      "pixel_count": 4,
+      "prior_reference_mw": 2.545
+    },
+    {
+      "date": "2025-12-13",
+      "observed_median_mw": 4.44,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.495
+    },
+    {
+      "date": "2025-12-23",
+      "observed_median_mw": 0.24,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.545
+    },
+    {
+      "date": "2025-12-24",
+      "observed_median_mw": 2.65,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.495
+    },
+    {
+      "date": "2025-12-25",
+      "observed_median_mw": 3.685,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.65
+    },
+    {
+      "date": "2025-12-26",
+      "observed_median_mw": 2.07,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.65
+    },
+    {
+      "date": "2025-12-27",
+      "observed_median_mw": 1.68,
+      "pixel_count": 6,
+      "prior_reference_mw": 2.495
+    },
+    {
+      "date": "2025-12-28",
+      "observed_median_mw": 1.94,
+      "pixel_count": 3,
+      "prior_reference_mw": 2.495
+    },
+    {
+      "date": "2026-01-07",
+      "observed_median_mw": 1.52,
+      "pixel_count": 3,
+      "prior_reference_mw": 2.07
+    },
+    {
+      "date": "2026-01-08",
+      "observed_median_mw": 1.64,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.94
+    },
+    {
+      "date": "2026-01-09",
+      "observed_median_mw": 1.93,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.94
+    },
+    {
+      "date": "2026-01-10",
+      "observed_median_mw": 1.83,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.93
+    },
+    {
+      "date": "2026-01-16",
+      "observed_median_mw": 0.855,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.83
+    },
+    {
+      "date": "2026-01-17",
+      "observed_median_mw": 1.915,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.68
+    },
+    {
+      "date": "2026-01-18",
+      "observed_median_mw": 1.44,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.83
+    },
+    {
+      "date": "2026-01-19",
+      "observed_median_mw": 1.72,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.64
+    },
+    {
+      "date": "2026-01-20",
+      "observed_median_mw": 2.105,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.72
+    },
+    {
+      "date": "2026-01-21",
+      "observed_median_mw": 0.89,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.83
+    },
+    {
+      "date": "2026-02-02",
+      "observed_median_mw": 1.03,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.72
+    },
+    {
+      "date": "2026-02-03",
+      "observed_median_mw": 1.38,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.44
+    },
+    {
+      "date": "2026-02-06",
+      "observed_median_mw": 1.865,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.44
+    },
+    {
+      "date": "2026-02-07",
+      "observed_median_mw": 1.755,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.44
+    },
+    {
+      "date": "2026-02-12",
+      "observed_median_mw": 2.35,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.72
+    },
+    {
+      "date": "2026-02-13",
+      "observed_median_mw": 1.21,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.755
+    },
+    {
+      "date": "2026-02-15",
+      "observed_median_mw": 1.89,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.38
+    },
+    {
+      "date": "2026-02-16",
+      "observed_median_mw": 1.45,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.755
+    },
+    {
+      "date": "2026-02-17",
+      "observed_median_mw": 1.0,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.755
+    },
+    {
+      "date": "2026-02-19",
+      "observed_median_mw": 1.4449999999999998,
+      "pixel_count": 4,
+      "prior_reference_mw": 1.755
+    },
+    {
+      "date": "2026-02-21",
+      "observed_median_mw": 2.78,
+      "pixel_count": 4,
+      "prior_reference_mw": 1.45
+    },
+    {
+      "date": "2026-02-23",
+      "observed_median_mw": 1.4,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.45
+    },
+    {
+      "date": "2026-02-24",
+      "observed_median_mw": 1.705,
+      "pixel_count": 4,
+      "prior_reference_mw": 1.4449999999999998
+    },
+    {
+      "date": "2026-02-26",
+      "observed_median_mw": 3.24,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.45
+    },
+    {
+      "date": "2026-02-27",
+      "observed_median_mw": 1.925,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.45
+    },
+    {
+      "date": "2026-03-01",
+      "observed_median_mw": 0.88,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.705
+    },
+    {
+      "date": "2026-03-02",
+      "observed_median_mw": 2.33,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.705
+    },
+    {
+      "date": "2026-03-03",
+      "observed_median_mw": 2.19,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.925
+    },
+    {
+      "date": "2026-03-04",
+      "observed_median_mw": 2.305,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.925
+    },
+    {
+      "date": "2026-03-05",
+      "observed_median_mw": 4.05,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.19
+    },
+    {
+      "date": "2026-03-06",
+      "observed_median_mw": 1.27,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.305
+    },
+    {
+      "date": "2026-04-17",
+      "observed_median_mw": 2.12,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.19
+    },
+    {
+      "date": "2026-04-18",
+      "observed_median_mw": 1.14,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.19
+    },
+    {
+      "date": "2026-04-19",
+      "observed_median_mw": 0.895,
+      "pixel_count": 2,
+      "prior_reference_mw": 2.19
+    },
+    {
+      "date": "2026-04-22",
+      "observed_median_mw": 0.44,
+      "pixel_count": 1,
+      "prior_reference_mw": 2.12
+    },
+    {
+      "date": "2026-04-23",
+      "observed_median_mw": 1.14,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.27
+    },
+    {
+      "date": "2026-04-24",
+      "observed_median_mw": 1.84,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.14
+    },
+    {
+      "date": "2026-04-25",
+      "observed_median_mw": 0.96,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.14
+    },
+    {
+      "date": "2026-04-26",
+      "observed_median_mw": 2.62,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.14
+    },
+    {
+      "date": "2026-04-27",
+      "observed_median_mw": 0.85,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.14
+    },
+    {
+      "date": "2026-05-04",
+      "observed_median_mw": 0.56,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.96
+    },
+    {
+      "date": "2026-05-05",
+      "observed_median_mw": 1.22,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.96
+    },
+    {
+      "date": "2026-05-07",
+      "observed_median_mw": 0.83,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.14
+    },
+    {
+      "date": "2026-05-09",
+      "observed_median_mw": 1.11,
+      "pixel_count": 3,
+      "prior_reference_mw": 0.96
+    },
+    {
+      "date": "2026-05-10",
+      "observed_median_mw": 0.885,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.96
+    },
+    {
+      "date": "2026-05-13",
+      "observed_median_mw": 1.69,
+      "pixel_count": 4,
+      "prior_reference_mw": 0.885
+    },
+    {
+      "date": "2026-05-17",
+      "observed_median_mw": 1.07,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.885
+    },
+    {
+      "date": "2026-05-19",
+      "observed_median_mw": 1.34,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.07
+    },
+    {
+      "date": "2026-05-21",
+      "observed_median_mw": 1.58,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.11
+    },
+    {
+      "date": "2026-05-22",
+      "observed_median_mw": 1.41,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.11
+    },
+    {
+      "date": "2026-05-24",
+      "observed_median_mw": 1.18,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.34
+    },
+    {
+      "date": "2026-05-27",
+      "observed_median_mw": 2.08,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.34
+    },
+    {
+      "date": "2026-05-28",
+      "observed_median_mw": 1.52,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.41
+    },
+    {
+      "date": "2026-05-31",
+      "observed_median_mw": 0.95,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.41
+    },
+    {
+      "date": "2026-06-01",
+      "observed_median_mw": 1.685,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.41
+    },
+    {
+      "date": "2026-06-02",
+      "observed_median_mw": 1.98,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.52
+    },
+    {
+      "date": "2026-06-04",
+      "observed_median_mw": 1.205,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.52
+    },
+    {
+      "date": "2026-06-06",
+      "observed_median_mw": 1.2850000000000001,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.52
+    },
+    {
+      "date": "2026-06-07",
+      "observed_median_mw": 1.38,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.52
+    },
+    {
+      "date": "2026-06-10",
+      "observed_median_mw": 1.4,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.38
+    },
+    {
+      "date": "2026-06-11",
+      "observed_median_mw": 2.46,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.38
+    },
+    {
+      "date": "2026-08-20",
+      "observed_median_mw": 1.57,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.4
+    },
+    {
+      "date": "2026-08-28",
+      "observed_median_mw": 0.74,
+      "pixel_count": 3,
+      "prior_reference_mw": 1.4
+    },
+    {
+      "date": "2026-10-21",
+      "observed_median_mw": 0.835,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.38
+    },
+    {
+      "date": "2026-10-27",
+      "observed_median_mw": 0.37,
+      "pixel_count": 1,
+      "prior_reference_mw": 1.38
+    },
+    {
+      "date": "2026-11-13",
+      "observed_median_mw": 0.765,
+      "pixel_count": 2,
+      "prior_reference_mw": 1.38
+    },
+    {
+      "date": "2026-12-24",
+      "observed_median_mw": 4.5,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.835
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-24T20:12:00+00:00",
+      "latitude": 31.04037,
+      "longitude": -102.22357,
+      "satellite": "N21",
+      "confidence": "n",
+      "frp_mw": 4.5,
+      "source_file": "VIIRS_NOAA21_NRT_2026-12-20_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "permian",
+      "day": "2026-12-24",
+      "lon": -102.22869084107788,
+      "lat": 31.0414880491918
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 75
+}

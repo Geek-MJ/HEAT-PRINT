@@ -1,0 +1,81 @@
+{
+  "firms": {
+    "raw_rows": 20388,
+    "invalid_rows": 0,
+    "duplicate_or_overlap_rows": 91,
+    "unique_valid_rows": 20297,
+    "by_product": {
+      "standard": 20159,
+      "near_real_time": 138
+    },
+    "year_counts": {
+      "2025": 19052,
+      "2024": 1107,
+      "2026": 138
+    },
+    "year2025_days_with_detections": 350,
+    "frp_mw_quantiles": {
+      "0.0": 0.09,
+      "0.25": 0.71,
+      "0.5": 1.1,
+      "0.75": 1.96,
+      "0.9": 3.87,
+      "0.95": 5.71,
+      "0.99": 12.540800000000017,
+      "1.0": 141.18
+    },
+    "confidence": {
+      "n": 19715,
+      "l": 486,
+      "h": 96
+    },
+    "daynight": {
+      "N": 17889,
+      "D": 2408
+    },
+    "coverage_note": "Detection-only archive: no detection does not prove zero activity."
+  },
+  "gem": {
+    "rows": 7673,
+    "valid_coordinate_rows": 7055,
+    "unique_unit_ids": 7673,
+    "pilot_rows": 170,
+    "location_accuracy": {
+      "exact": "6035",
+      "approximate": "1020"
+    },
+    "note": "Registry field records may be centroids or approximate, not individual flare stacks."
+  },
+  "worldbank": {
+    "raw_rows": 383544,
+    "valid_coordinate_year_rows": 383544,
+    "unique_sites": 27364,
+    "pilot_unique_sites": 3140,
+    "pilot_positive_sites_known_before_2025": 3009,
+    "annual_volume_missing": 0,
+    "annual_volume_zero": 161269,
+    "annual_volume_negative": 0,
+    "duplicate_site_year": 448,
+    "years": [
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ]
+  },
+  "atmospheric": {
+    "copernicus_report": "reports/copernicus-raster-validation.json",
+    "cams_report": "reports/cams-forecast-validation.json",
+    "note": "Limited snapshots; not appropriate as temporal training features. Used for contextual evidence and separate regional forecast layers."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "version": "heatprint-regional-risk-v2",
+  "artifacts": {
+    "models/snpp_aux_full/temporal_residual.pt": "4e49587bb5742b335837aec1163905351ada9f1d89bffbf6308aa81421e4a1ad",
+    "models/snpp_aux_full/temporal_preprocessor.joblib": "62281cbabb5792246539f56c4396055fd3019e7ac2c622671d3f08f7e59e5350",
+    "models/snpp_aux_full/XGB_MAE_recentweighted.joblib": "50d10c5d0fad986b7316549f296895f579c795c7e7607d92d62377d9ae52f1fb",
+    "models/snpp_aux_full/selection.json": "84ae7563194c65b0c32021714d31b82cbf763c23b2dc96fe64815c6a59b86e87",
+    "models/elevated_activity/risk_bundle.joblib": "30ea83397532c43f3ef8d8809b428feee5f4b00ec4eb8ec1d478cf11355c045e",
+    "models/global_engine/global_bundle.joblib": "e7d23bce175a724219bfeb124ff4c6ba75a69347880a6a06d29ecc6d51da98af",
+    "ml/28_investigation_engine.py": "9e8207922f0dffc6f7f75f02e5b0ce4bea53e54b4451c5c153dadfead4e7469b",
+    "ml/29_frozen_track_record.py": "81c50ae5f62b38d860c9691fcc27aea20677b7bebbe03e1ffd5b86682ed9c722",
+    "ml/30_validate_investigation.py": "07407ed59551819dedbfa39d39ed80d88bc1403b579de1c1c5bd6efb70255a81",
+    "ml/31_export_replay.py": "bd56eee0c74f75810164a0a171c871d21a1342859c25960e9bb47a4fd60747ab",
+    "ml/32_ranked_investigation.py": "bee19242db04a2bd1e57d34882614fffce6062f64354786c45764213e499ade4",
+    "ml/active_risk.py": "e5f0d2d20931011be2db938e26f6aec33b9182584e3aafeb5efdbcb346e48852",
+    "models/risk_v2/selected.joblib": "f909df968b95ce5d908a46aed255dbc3e5a1645c9157a58fefe33a24e3043619",
+    "models/risk_v2/selected_noaa.joblib": "a6622f74503e91ecad990fbac30873d2cecbb74b37c1565c36bdcd9a5b1e3c7c"
+  },
+  "reports": [
+    "reports/final-holdout-benchmark.json",
+    "reports/final-risk-holdout-benchmark.json",
+    "reports/global-engine-benchmark.json",
+    "reports/frozen-ai-track-record.json",
+    "reports/investigation-validation.json",
+    "reports/risk_v2/holdout.json",
+    "reports/risk_v3/holdout.json",
+    "reports/risk_v3/verified.json"
+  ],
+  "decision": "Use the verified V2 regional ranking on eligible non-Permian NOAA rows. Select the NOAA-only V2 predictor if the region has no S-NPP readings in the last seven UTC days. Keep Permian CatBoost, existing intensity forecasts and S-NPP-only V1 outputs. Historic replay remains V1.",
+  "active_risk_models": {
+    "regional_v2_noaa": 186,
+    "unavailable": 68,
+    "permian_catboost_v1": 28
+  },
+  "computed_at_utc": "2026-12-25T05:52:21.212268+00:00"
+}

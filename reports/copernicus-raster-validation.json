@@ -1,0 +1,162 @@
+[
+  {
+    "file": "s2_historical.tif",
+    "bands": 8,
+    "dimensions": [
+      512,
+      512
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 262144,
+    "total_pixels": 262144,
+    "valid_percent": 100.0,
+    "first_band_range": [
+      0.03620000183582306,
+      0.4596000015735626
+    ]
+  },
+  {
+    "file": "s2_recent.tif",
+    "bands": 8,
+    "dimensions": [
+      512,
+      512
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 262144,
+    "total_pixels": 262144,
+    "valid_percent": 100.0,
+    "first_band_range": [
+      0.022199999541044235,
+      0.5268999934196472
+    ]
+  },
+  {
+    "file": "s5p_ch4_2024-12-24.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 1433,
+    "total_pixels": 2304,
+    "valid_percent": 62.2,
+    "first_band_range": [
+      1933.9837646484375,
+      1997.739990234375
+    ]
+  },
+  {
+    "file": "s5p_ch4_2026-12-23.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 141,
+    "total_pixels": 2304,
+    "valid_percent": 6.12,
+    "first_band_range": [
+      1933.053466796875,
+      1979.3291015625
+    ]
+  },
+  {
+    "file": "s5p_co_2024-12-24.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 1550,
+    "total_pixels": 2304,
+    "valid_percent": 67.27,
+    "first_band_range": [
+      0.02383410930633545,
+      0.031124990433454514
+    ]
+  },
+  {
+    "file": "s5p_co_2026-12-23.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 1372,
+    "total_pixels": 2304,
+    "valid_percent": 59.55,
+    "first_band_range": [
+      0.02030087262392044,
+      0.033185798674821854
+    ]
+  },
+  {
+    "file": "s5p_no2_2024-12-24.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 1918,
+    "total_pixels": 2304,
+    "valid_percent": 83.25,
+    "first_band_range": [
+      1.0782802064568386e-06,
+      9.710874292068183e-05
+    ]
+  },
+  {
+    "file": "s5p_no2_2026-12-23.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 607,
+    "total_pixels": 2304,
+    "valid_percent": 26.35,
+    "first_band_range": [
+      -1.035002787830308e-05,
+      9.440847497899085e-05
+    ]
+  },
+  {
+    "file": "s5p_so2_2024-12-24.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 2007,
+    "total_pixels": 2304,
+    "valid_percent": 87.11,
+    "first_band_range": [
+      -0.0013198747765272856,
+      0.0014166373293846846
+    ]
+  },
+  {
+    "file": "s5p_so2_2026-12-23.tif",
+    "bands": 2,
+    "dimensions": [
+      48,
+      48
+    ],
+    "crs": "EPSG:4326",
+    "valid_pixels": 811,
+    "total_pixels": 2304,
+    "valid_percent": 35.2,
+    "first_band_range": [
+      -0.0007647472084499896,
+      0.002163499826565385
+    ]
+  }
+]

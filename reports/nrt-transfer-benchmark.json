@@ -1,0 +1,39 @@
+{
+  "status": "Independent 2026 NRT transfer check, frozen 2025 standard-product models; no refitting or selection from this evaluation",
+  "paired_examples": 392,
+  "target_dates": [
+    "2026-10-28",
+    "2026-12-23"
+  ],
+  "metrics": {
+    "Persistence": {
+      "mae_mw": 0.6378316326530612,
+      "rmse_mw": 1.7482575509019584
+    },
+    "Rolling median 7": {
+      "mae_mw": 0.5566709183673468,
+      "rmse_mw": 1.3855038269856337
+    },
+    "ridge": {
+      "mae_mw": 0.5068312732454838,
+      "rmse_mw": 1.2235381617567558
+    },
+    "histgradientboosting": {
+      "mae_mw": 0.47812792318593766,
+      "rmse_mw": 1.183919069725807
+    },
+    "randomforest": {
+      "mae_mw": 0.46832203800109257,
+      "rmse_mw": 1.171014597201234
+    },
+    "gru": {
+      "mae_mw": 0.4832322895526886,
+      "rmse_mw": 1.183536410331726
+    },
+    "lstm": {
+      "mae_mw": 0.49090495705604553,
+      "rmse_mw": 1.2110916376113892
+    }
+  },
+  "limitations": "Conditional on detection both dates, sparse histories, product and time domain shift. Not gas volume or event occurrence."
+}

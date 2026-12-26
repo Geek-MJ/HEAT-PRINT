@@ -1,0 +1,171 @@
+{
+  "risk_model_version": "regional_v2_noaa",
+  "case_id": "neuquen__490_5852",
+  "region": "neuquen",
+  "cell_id": "490_5852",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": -37.4743401892693,
+  "longitude": -69.10744136002741,
+  "observation_date": "2026-12-23",
+  "generated_utc": "2026-12-24T21:45:26.464748+00:00",
+  "priority": "review_first",
+  "reason": "Persistent catalog-unmatched thermal observations",
+  "next_step": "Inspect dated optical imagery and verify source records before any field inspection.",
+  "latest_observed_mw": 1.05,
+  "prior_7_observed_median_mw": 0.815,
+  "prior_observation_days": 11,
+  "historical_max_mw": 1.27,
+  "historical_p90_mw": 1.16,
+  "recent_distinct_observed_days": 11,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": true,
+  "strong_persistent_catalog_unmatched": true,
+  "catalog_status": "unmatched_recent_pixels",
+  "latest_catalog": {
+    "distance_m": 1906.5448550407655,
+    "catalog_id": "s_257",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": null,
+    "pixel_observed_utc": "2026-12-18T05:20:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 1906.5448550407655,
+    "catalog_id": "s_257",
+    "year": 2020,
+    "pixel_observed_utc": "2026-12-18T05:20:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Aguada del Chivato Oil and Gas Field (Neuqu\u00e9n, Argentina)",
+    "id": "L100000317203",
+    "distance_km": 11.736530541732291,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": 0.019478107273162938,
+  "risk_rank_within_region_sensor": 17,
+  "risk_eligible_count": 18,
+  "forecast": {
+    "value_mw": 0.98,
+    "target_date": "2026-12-24",
+    "interval_low_mw": 0.0,
+    "interval_high_mw": 2.369494826536823,
+    "historical_interval_nominal": 0.9,
+    "pilot_holdout_empirical_coverage": null,
+    "model": "Rolling historical median with NOAA-only XGBoost/CatBoost risk blend (V2, experimental NRT transfer)",
+    "status": "retrospective_same_target_day_conditional",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [
+    "Detected on 11 distinct recent days; no annual flare-catalog location within 375 m of any recorded recent pixel."
+  ],
+  "cautions": [
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day.",
+    "An earlier observed day reached 1.27 MW, at least as high as today."
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-23",
+      "observed_median_mw": 0.39,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2026-11-30",
+      "observed_median_mw": 0.495,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.39
+    },
+    {
+      "date": "2026-12-01",
+      "observed_median_mw": 0.32,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.4425
+    },
+    {
+      "date": "2026-12-04",
+      "observed_median_mw": 0.52,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.39
+    },
+    {
+      "date": "2026-12-13",
+      "observed_median_mw": 0.7,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.4425
+    },
+    {
+      "date": "2026-12-15",
+      "observed_median_mw": 1.16,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.495
+    },
+    {
+      "date": "2026-12-18",
+      "observed_median_mw": 0.62,
+      "pixel_count": 3,
+      "prior_reference_mw": 0.5075000000000001
+    },
+    {
+      "date": "2026-12-19",
+      "observed_median_mw": 0.98,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.52
+    },
+    {
+      "date": "2026-12-20",
+      "observed_median_mw": 0.59,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.62
+    },
+    {
+      "date": "2026-12-21",
+      "observed_median_mw": 1.27,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.62
+    },
+    {
+      "date": "2026-12-22",
+      "observed_median_mw": 0.815,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.7
+    },
+    {
+      "date": "2026-12-23",
+      "observed_median_mw": 1.05,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.815
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-23T05:25:00+00:00",
+      "latitude": -37.47808,
+      "longitude": -69.10612,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp_mw": 1.05,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-19_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "neuquen",
+      "day": "2026-12-23",
+      "lon": -69.10744136002741,
+      "lat": -37.4743401892693
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 29
+}

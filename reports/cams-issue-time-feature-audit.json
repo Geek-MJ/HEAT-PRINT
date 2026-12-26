@@ -1,0 +1,40 @@
+{
+  "feature_columns": [
+    "cams_tc_ch4_0h",
+    "cams_tc_ch4_24h",
+    "cams_tcco_0h",
+    "cams_tcco_24h",
+    "cams_tcno2_0h",
+    "cams_tcno2_24h",
+    "cams_tcso2_0h",
+    "cams_tcso2_24h",
+    "cams_u10_0h",
+    "cams_u10_24h",
+    "cams_v10_0h",
+    "cams_v10_24h"
+  ],
+  "coverage": {
+    "train_recent": {
+      "pairs": 4817,
+      "matched": 4811,
+      "coverage": 0.9987544114594146
+    },
+    "dev_2025": {
+      "pairs": 834,
+      "matched": 834,
+      "coverage": 1.0
+    },
+    "dev_2026_q1": {
+      "pairs": 1109,
+      "matched": 1109,
+      "coverage": 1.0
+    },
+    "reserved_final_dates": {
+      "pairs": 2677,
+      "matched": 2677,
+      "coverage": 1.0
+    }
+  },
+  "ready_for_matched_development_experiment": true,
+  "note": "Only issue-time regional forecasts joined. No final test outcome used; coverage counts only. Retrospective EAC4, S5P and GEM/World Bank context not treated as operational causal inputs."
+}

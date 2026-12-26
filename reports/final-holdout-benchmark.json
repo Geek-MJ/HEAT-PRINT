@@ -1,0 +1,24 @@
+{
+  "tag": "snpp_aux_full",
+  "selected": "Validation_blend",
+  "baseline": "Rolling median 7",
+  "samples": 2677,
+  "cells": 334,
+  "unique_target_days": 173,
+  "target": [
+    "2026-04-01",
+    "2026-09-30"
+  ],
+  "selected_mae_mw": 0.8742574453353882,
+  "selected_rmse_mw": 1.9087210893630981,
+  "baseline_mae_mw": 0.9103128502054539,
+  "relative_mae_reduction": 0.03960777977659472,
+  "date_block_bootstrap_95pct_ci_mw": [
+    0.010993237972606365,
+    0.06176440968125167
+  ],
+  "absolute_error_p90_mw": 2.0147091712951672,
+  "historical_calibration_q90_mw": 1.430392472743988,
+  "final_empirical_coverage": 0.8584236085169966,
+  "decision": "If held-out improvement is inconclusive, retain baseline with experimental ML alongside; do not tune on final test. Conditional on satellite detections, not actual occurrence or emissions."
+}

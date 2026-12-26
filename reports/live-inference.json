@@ -1,0 +1,30 @@
+{
+  "generated_at_utc": "2026-12-24T15:32:55.975021+00:00",
+  "source": "NASA FIRMS VIIRS NOAA-20/21 NRT",
+  "files": 30,
+  "unique_recent_detections": 2480,
+  "observed_dates": [
+    "2026-10-25",
+    "2026-12-24"
+  ],
+  "observed_days": 54,
+  "current_utc_day": {
+    "date": "2026-12-24",
+    "observations": 52,
+    "cells": 33,
+    "scored": 0,
+    "priority_flags": 0,
+    "unscored": 33
+  },
+  "previous_utc_day": {
+    "date": "2026-12-23",
+    "observations": 24,
+    "cells": 15,
+    "scored": 7,
+    "priority_flags": 0,
+    "unscored": 8
+  },
+  "total_scored_cell_days": 453,
+  "top_previous_day_review_leads": [],
+  "limitations": "NRT domain shift from 2025 standard training; thresholds exploratory, not validated for live data. Partial UTC day unscored. No detection means unknown. Conditional next-day FRP estimate only, not a forecast of occurrence or emissions. No verified anomaly labels."
+}

@@ -1,0 +1,145 @@
+{
+  "risk_model_version": "permian_catboost_v1",
+  "case_id": "permian__736_3557",
+  "region": "permian",
+  "cell_id": "736_3557",
+  "source_family": "NOAA20/21 VIIRS",
+  "latitude": 32.12911441500511,
+  "longitude": -102.49300145582636,
+  "observation_date": "2026-12-23",
+  "generated_utc": "2026-12-24T21:45:26.464748+00:00",
+  "priority": "routine_observed",
+  "reason": "No escalation or priority condition met",
+  "next_step": "Continue monitoring; not a determination of safety.",
+  "latest_observed_mw": 1.39,
+  "prior_7_observed_median_mw": 0.66,
+  "prior_observation_days": 7,
+  "historical_max_mw": 1.12,
+  "historical_p90_mw": 0.9760000000000001,
+  "recent_distinct_observed_days": 2,
+  "today_pixel_count": 1,
+  "today_approx_pass_count": 1,
+  "earlier_escalated_days_30d": 0,
+  "observed_escalation": false,
+  "persistent_catalog_unmatched": false,
+  "strong_persistent_catalog_unmatched": false,
+  "catalog_status": "near_catalog",
+  "latest_catalog": {
+    "distance_m": 258.6007252004077,
+    "catalog_id": "s_17110",
+    "year": 2025,
+    "estimated_flared_volume_million_m3": 0.1441271439486,
+    "pixel_observed_utc": "2026-12-23T08:30:00+00:00",
+    "meaning": "Annual estimated flare volume, not daily measured emissions or verified source attribution."
+  },
+  "any_historical_catalog": {
+    "distance_m": 258.6007252004077,
+    "catalog_id": "s_17110",
+    "year": 2012,
+    "pixel_observed_utc": "2026-12-23T08:30:00+00:00"
+  },
+  "nearest_field": {
+    "name": "Emma (Barnett Shale) - Elevation Resources (Unconventional) Oil and Gas Asset (Texas, United States)",
+    "id": "L100000321614",
+    "distance_km": 6.5394701215992885,
+    "location_accuracy": "exact",
+    "meaning": "Nearest field centroid to cell center, not attribution."
+  },
+  "risk_probability_conditional": 0.05309470593132332,
+  "risk_rank_within_region_sensor": 5,
+  "risk_eligible_count": 12,
+  "forecast": {
+    "value_mw": 0.9098596572875977,
+    "target_date": "2026-12-24",
+    "interval_low_mw": 0,
+    "interval_high_mw": 2.340252130031586,
+    "historical_interval_nominal": 0.9,
+    "pilot_holdout_empirical_coverage": 0.8584236085169966,
+    "model": "SNPP auxiliary trained TCN-attention/XGB; CatBoost risk (Permian NOAA pilot)",
+    "status": "retrospective_same_target_day_conditional",
+    "condition": "Only if thermal activity is detected on the target day; not a forecast of detection occurrence or flaring."
+  },
+  "supports": [],
+  "cautions": [
+    "A 2012\u20132025 catalog flare estimate is within 259 m of at least one recent recorded pixel; source attribution is unverified.",
+    "Latest cell reading rests on a single detected pixel; it is not corroborated within that day."
+  ],
+  "timeline": [
+    {
+      "date": "2023-05-27",
+      "observed_median_mw": 0.38,
+      "pixel_count": 1,
+      "prior_reference_mw": null
+    },
+    {
+      "date": "2023-06-09",
+      "observed_median_mw": 0.33,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.38
+    },
+    {
+      "date": "2023-06-11",
+      "observed_median_mw": 1.12,
+      "pixel_count": 2,
+      "prior_reference_mw": 0.355
+    },
+    {
+      "date": "2023-06-12",
+      "observed_median_mw": 0.66,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.38
+    },
+    {
+      "date": "2024-09-29",
+      "observed_median_mw": 0.37,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.52
+    },
+    {
+      "date": "2024-10-04",
+      "observed_median_mw": 0.86,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.38
+    },
+    {
+      "date": "2026-12-22",
+      "observed_median_mw": 0.88,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.52
+    },
+    {
+      "date": "2026-12-23",
+      "observed_median_mw": 1.39,
+      "pixel_count": 1,
+      "prior_reference_mw": 0.66
+    }
+  ],
+  "latest_pixels": [
+    {
+      "observed_utc": "2026-12-23T08:30:00+00:00",
+      "latitude": 32.13216,
+      "longitude": -102.49367,
+      "satellite": "N20",
+      "confidence": "n",
+      "frp_mw": 1.39,
+      "source_file": "VIIRS_NOAA20_NRT_2026-12-19_5d.csv"
+    }
+  ],
+  "satellite_context": {
+    "status": "not_requested",
+    "request": {
+      "region": "permian",
+      "day": "2026-12-23",
+      "lon": -102.49300145582636,
+      "lat": 32.12911441500511
+    }
+  },
+  "limits": [
+    "No detection does not mean zero thermal activity.",
+    "A cell or nearest catalog record does not identify a source or prove a violation.",
+    "Risk is elevated observed thermal activity, not illegal activity or emissions.",
+    "Recent NRT may be revised; generated during target UTC day, not an earlier issued forecast.",
+    "Registry and annual catalog are incomplete snapshots; not contemporaneous historical ground truth."
+  ],
+  "queue_rank": 123
+}

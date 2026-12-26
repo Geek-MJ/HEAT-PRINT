@@ -1,0 +1,159 @@
+{
+  "selected": "rolling",
+  "dev_geography": "kazakhstan",
+  "development": {
+    "rolling": {
+      "pairs": 144,
+      "mae_mw": 0.6959375,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": 0.0
+    },
+    "direct": {
+      "pairs": 144,
+      "mae_mw": 0.719122508664926,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": -0.033314785688263626
+    },
+    "residual": {
+      "pairs": 144,
+      "mae_mw": 0.704255810938216,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": -0.011952669511581249
+    },
+    "blend": {
+      "pairs": 144,
+      "mae_mw": 0.7091679559700848,
+      "baseline_mae_mw": 0.6959375,
+      "improvement": -0.019010982983507452
+    }
+  },
+  "train_pairs": 41054,
+  "calibration_pairs": 4567,
+  "train_regions": {
+    "permian": 27073,
+    "kuwait": 7951,
+    "algeria_hassi": 5209,
+    "oman": 481,
+    "eagle_ford": 340
+  },
+  "interval_q90_relative": 0.7017650639074864,
+  "test": {
+    "neuquen": {
+      "0": {
+        "pairs": 243,
+        "mae_mw": 1.8786111111111112,
+        "baseline_mae_mw": 1.8786111111111112,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8724279835390947,
+        "risk_prevalence": 0.11934156378600823,
+        "risk_top10_precision": 0.44,
+        "risk_ap": 0.5034299199940637,
+        "risk_auroc": 0.8253303254914599,
+        "risk_brier": 0.08697307854890823
+      },
+      "1": {
+        "pairs": 148,
+        "mae_mw": 1.4701351351351353,
+        "baseline_mae_mw": 1.4701351351351353,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8851351351351351,
+        "risk_prevalence": 0.12837837837837837,
+        "risk_top10_precision": 0.4,
+        "risk_ap": 0.3732213274858265,
+        "risk_auroc": 0.7164422684618523,
+        "risk_brier": 0.0998968705534935
+      }
+    },
+    "libya": {
+      "0": {
+        "pairs": 457,
+        "mae_mw": 4.572822757111597,
+        "baseline_mae_mw": 4.572822757111597,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8730853391684902,
+        "risk_prevalence": 0.06783369803063458,
+        "risk_top10_precision": 0.2391304347826087,
+        "risk_ap": 0.254548950919927,
+        "risk_auroc": 0.7740421020748145,
+        "risk_brier": 0.057165052741765976
+      },
+      "1": {
+        "pairs": 332,
+        "mae_mw": 5.518750000000001,
+        "baseline_mae_mw": 5.518750000000001,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8042168674698795,
+        "risk_prevalence": 0.13253012048192772,
+        "risk_top10_precision": 0.4411764705882353,
+        "risk_ap": 0.39205993989004684,
+        "risk_auroc": 0.7245107323232323,
+        "risk_brier": 0.10201731324195862
+      }
+    },
+    "saudi_east": {
+      "0": {
+        "pairs": 321,
+        "mae_mw": 2.2670638629283486,
+        "baseline_mae_mw": 2.2670638629283486,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8442367601246106,
+        "risk_prevalence": 0.13707165109034267,
+        "risk_top10_precision": 0.45454545454545453,
+        "risk_ap": 0.4243329473805617,
+        "risk_auroc": 0.7169346898588775,
+        "risk_brier": 0.1032848209142685
+      },
+      "1": {
+        "pairs": 202,
+        "mae_mw": 2.957772277227723,
+        "baseline_mae_mw": 2.957772277227723,
+        "improvement": 0.0,
+        "coverage_empirical_90": 0.8564356435643564,
+        "risk_prevalence": 0.1188118811881188,
+        "risk_top10_precision": 0.42857142857142855,
+        "risk_ap": 0.47718779460041905,
+        "risk_auroc": 0.7617041198501873,
+        "risk_brier": 0.08674999326467514
+      }
+    }
+  },
+  "prior_transfer_diagnostics": {
+    "bakken": {
+      "pairs": 134,
+      "mae_mw": 0.31929104477611936,
+      "baseline_mae_mw": 0.31929104477611936,
+      "improvement": 0.0,
+      "coverage_empirical_90": 0.9701492537313433,
+      "risk_prevalence": 0.03731343283582089,
+      "risk_top10_precision": 0.14285714285714285,
+      "risk_ap": 0.09377275994355372,
+      "risk_auroc": 0.5689922480620155,
+      "risk_brier": 0.03661433607339859
+    },
+    "basra": {
+      "pairs": 3216,
+      "mae_mw": 4.602004819651741,
+      "baseline_mae_mw": 4.602004819651741,
+      "improvement": 0.0,
+      "coverage_empirical_90": 0.8526119402985075,
+      "risk_prevalence": 0.10074626865671642,
+      "risk_top10_precision": 0.2950310559006211,
+      "risk_ap": 0.2602795941856053,
+      "risk_auroc": 0.719217978928675,
+      "risk_brier": 0.08452171832323074
+    },
+    "niger_delta": {
+      "pairs": 45,
+      "mae_mw": 1.7447777777777778,
+      "baseline_mae_mw": 1.7447777777777778,
+      "improvement": 0.0,
+      "coverage_empirical_90": 0.8,
+      "risk_prevalence": 0.17777777777777778,
+      "risk_top10_precision": 0.6,
+      "risk_ap": 0.5500819459557533,
+      "risk_auroc": 0.8412162162162162,
+      "risk_brier": 0.12633270025253296
+    }
+  },
+  "scope": "Regional geographic tests; no claim of worldwide validated site-level generalization. Prior Basra diagnostic overlaps Kuwait training bbox; not a new geographic holdout."
+}

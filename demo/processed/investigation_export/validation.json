@@ -1,0 +1,25 @@
+{
+  "checks_passed": 17,
+  "checks_total": 17,
+  "cases_validated": 194,
+  "checks": {
+    "all observed records exported": true,
+    "unique case ids": true,
+    "queue ranks contiguous": true,
+    "latest pixel median matches observation": true,
+    "timeline excludes future readings": true,
+    "prior-only rolling reference": true,
+    "probabilities bounded": true,
+    "no forecast with insufficient history": true,
+    "valid intervals and target date": true,
+    "review-first has persistent or corroborated evidence": true,
+    "unmatched review uses conservative 1km sensitivity": true,
+    "map includes all observed cases": true,
+    "caveats present": true,
+    "downgraded single-pixel catalog case": true,
+    "persistent demo robust to 1km catalog screen": true,
+    "corroborated demo has multiple passes": true,
+    "demo context verified": true
+  },
+  "interpretation": "Contract/integrity checks, not scientific accuracy or evidence of violations."
+}

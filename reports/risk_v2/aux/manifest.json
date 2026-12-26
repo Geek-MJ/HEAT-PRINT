@@ -1,0 +1,1054 @@
+{
+  "checked_at": "2026-12-24T22:34:05.275551+00:00",
+  "expected": 261,
+  "processed": 261,
+  "failures": [],
+  "files": [
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-04-01_5d.csv",
+      "sha256": "e8fa262cdf5a78f93a58cfdbcb567765d0e877bc3aa10bc971daa308cf05ca97"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-04-06_5d.csv",
+      "sha256": "3afb790756d9400040a45b71f9977167df58eb105d2b6b5e59f44d7e1ba83910"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-04-11_5d.csv",
+      "sha256": "d19ac744bf8128b014bb0fe86ea75b8c16a28385e51aa1a420ed9603cec907b6"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-04-16_5d.csv",
+      "sha256": "73bfb15e9a790aa7c363b252600ffa31345fdd277ffd14b278cfbef04c8f1cd3"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-04-21_5d.csv",
+      "sha256": "7fa3f5e64fa5b37098ae74eb5564144acc79c93412c07203fafafdafe0da7b14"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-04-26_5d.csv",
+      "sha256": "5c7f03f9b66b5d504dfb9e7fadbaf818a7e6f1e774ca4269c82fcbed2ade984c"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-05-01_5d.csv",
+      "sha256": "3b637e06ed3501c3636417f32d15d53496ea163e6cfd2a0afa9cbe888880f0f1"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-05-06_5d.csv",
+      "sha256": "abae6c12e19b822c54f8c72cf669b4650b479651a3f4334306b1dabc30418902"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-05-11_5d.csv",
+      "sha256": "75f26a3842ef9f08c3f277de5bfcca857aee4eee1683623bcbd065529c104315"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-05-16_5d.csv",
+      "sha256": "4f6b7c4ffbd9b06a7fa39484c820bd8937c93d0741f652b7e2f39afd85d492e7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-05-21_5d.csv",
+      "sha256": "93cae6aed77d7ba9da56aff7b5f632b1f056d37ef81e88e378ab43a36733645f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-05-26_5d.csv",
+      "sha256": "66f0a6f9f3c6826dbf096ecfae8fe1fdd8052e3eebcc797e90cc5ab47d5a458d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-05-31_5d.csv",
+      "sha256": "c2a297fb971a93df4795aa1e2ccb53bbc570961ef992e5c9c478ec715c02c233"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-06-05_5d.csv",
+      "sha256": "4b48f5846027011253e8327b3b6761db8b674662130219772b43dba3ab39d433"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-06-10_5d.csv",
+      "sha256": "f474cc35885d1963e20f054b7c110f6f2f40252f90971776cd9e1cc936fe4ada"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-06-15_5d.csv",
+      "sha256": "111b434914ab8ff02e6a5636efef87208e1e9409abc4eed2676f6309179554cb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-06-20_5d.csv",
+      "sha256": "3875b9fc2e96536f856488555b875c346735f81b23d9804e149f1b4e651003df"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-06-25_5d.csv",
+      "sha256": "27c62265524b707b1d3d781bdcde9efc1752c03f2d5905f7ab81cb7cefb1db51"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-06-30_5d.csv",
+      "sha256": "118e3e2e807597a765379b278e0592342ba73861f56b1674c09f04bc299fad4a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-07-05_5d.csv",
+      "sha256": "65c47ed706a2dfcf47bc550e3f7031f93b56bf5f911907e3430345d91be3735d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-07-10_5d.csv",
+      "sha256": "b1d067626bed46f81aa63104b23fd44f9ec764bab8e3f800768eb924fbbd9310"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-07-15_5d.csv",
+      "sha256": "a5eaf64146cd7311b0703d3245f21e3d4ce84a620b5c162ceb3cafbab0f597bc"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-07-20_5d.csv",
+      "sha256": "a555c241ebb8dbaea79d847ab99703e9a46ce3016d181878ed19652ef2de6409"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-07-25_5d.csv",
+      "sha256": "f1281bb67bb7566d3b351bdcebe59645088f9b871c0c3faeb490671052f4e3f4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-07-30_5d.csv",
+      "sha256": "73d99ee63d3b2576c0c783c8ef1880da7058ceee3827efb55a9712724218a671"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-08-04_5d.csv",
+      "sha256": "9e36d544b2852d4b51529ee07010c872d928a5f2699a5af97265588945cdfef9"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-08-09_5d.csv",
+      "sha256": "67ebf150bc93c7d8257107fc08b296580c4a3c090b9852ec32cb79fd2c9bc72d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-08-14_5d.csv",
+      "sha256": "34848ba7d700002797d61192cd7cbef550d60ca87fd9335b9ac01b415b8c86d8"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-08-19_5d.csv",
+      "sha256": "355cd7bc7df2be5a90e1204bd100e8b47257f38b8fc340fb614d395f43d52e89"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-08-24_5d.csv",
+      "sha256": "69fbae45dc990a43d84ef00cf2a33ee1c8f080954520453e1fccc79f3758e668"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-08-29_5d.csv",
+      "sha256": "6f28998e7fd14e4d4532592cee4f5f8e7ff4c2b2b6366d02705cc8ee11652bd9"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-09-03_5d.csv",
+      "sha256": "f4a7d94965a92b030322bf2ff004153d196b7c3b65c6e3bc568e54a9fe4e3e39"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-09-08_5d.csv",
+      "sha256": "7e18a6a11f4a48411f4c29f885dcb72f4bfb65aef0829f06bbcd04c8bf63cfdb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-09-13_5d.csv",
+      "sha256": "6b5587945f7dd8ccd6e48786b97fc09202a0041260389c6ff0958e190809962b"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-09-18_5d.csv",
+      "sha256": "9b3eab054c901a84027ae8186418724381bf4d70a42084963d7496eba4f935fb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-09-23_5d.csv",
+      "sha256": "eb909f50cf50881c858d126f712e6e85418a4cf8434ab98ac47e3595aca4b387"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-09-28_5d.csv",
+      "sha256": "ab3c206d1b9022304efedf1906a93c20d76e64641d166c4deaeeddd4652715de"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-10-03_5d.csv",
+      "sha256": "2890142f1e6c93c24c6eed73bc8ffa1d520a4b70450c0f640d167c8151ea4941"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-10-08_5d.csv",
+      "sha256": "9b5cdda16e3ffa7fced4914f1b806b64cc3f7788e692664366aa05efe32be12d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-10-13_5d.csv",
+      "sha256": "b5c57f16b52a2d3762a2d30ab8e4a1bde62af56fab8bc84f83b3df3efc753fdf"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-10-18_5d.csv",
+      "sha256": "0853f8a4fe1ccc409156441adcb1aab7c14da14dde4b397acb2f54bb2594356d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-10-23_5d.csv",
+      "sha256": "ed4f1498db1c22b4a1dc6b046e534c03aa374d0a26434d3885735c5e6779c914"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-10-28_5d.csv",
+      "sha256": "a5c509cec853c937d1f0643503617cb7b9cc935f03f8dfc2a997b3e3f2f18610"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-11-02_5d.csv",
+      "sha256": "131edc43179769ca2385e0a35bc66efa213a286d30a0de84f60bd119ad988a2b"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-11-07_5d.csv",
+      "sha256": "70b375228147c5e4e7b90a65c67901ca2addece6ef7c51b0bb8b0dba3d92a75e"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-11-12_5d.csv",
+      "sha256": "f9b16292ccf4cd56179e817847aa3fa914e5e8c9475fa9f3625fc6862b5e3b9a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-11-17_5d.csv",
+      "sha256": "702c6c2717eb2b808f6c3289415a2bf5dfb581fc78f685e40c92305c24849083"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-11-22_5d.csv",
+      "sha256": "b0e1c4c11024b22d68f54e9a87f69153fc234b8a60878716756e21d94d73fb0d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/uae/VIIRS_SNPP_SP_2025-11-27_4d.csv",
+      "sha256": "b097e09651a342f4b6d900a4f32c5a26ccf99b0e4a7c2329e95ff53efadb94c4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-07-01_5d.csv",
+      "sha256": "948dffcc1daf1e3971afffc703072e767296262cb8f9c1c5095709cd1a48acee"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-07-06_5d.csv",
+      "sha256": "1cb5ed6e74a4d98bc063891c91fa518c55ef1f5b6355dbf4161d2b85a614ec84"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-07-11_5d.csv",
+      "sha256": "1b2494691e62d852725ba0b2849af18ab7bd775ee417837ee59bd47a8839815d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-07-16_5d.csv",
+      "sha256": "5806889203fe127d64347e111c1cdea13bfdeb09ec9898516924bf21c829394a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-07-21_5d.csv",
+      "sha256": "1846a7ece6d6855a749a360a6c5197edbdcbf793d6a3e4897403aa119b3bb0ac"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-07-26_5d.csv",
+      "sha256": "070aacaefa98f910cb29f492f31066da736cc090dd099f15d528efbae0627232"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-07-31_5d.csv",
+      "sha256": "824f496bc63640f5cc47587d75f949520b6f2033a528cefb8c39c5c023e52fca"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-08-05_5d.csv",
+      "sha256": "23e4a787d2e60cef98a6ecb65a27b17bc5e12c0a92a118e2e921cbcec6d93bae"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-08-10_5d.csv",
+      "sha256": "5b89832ec7431dfcecb7b83daed567e89b63f3f858a6ca69e14747accbbe2542"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-08-15_5d.csv",
+      "sha256": "8b950fc6f41da4af7f885684418544a8baff5563fa658540f38f0eaffba297b7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-08-20_5d.csv",
+      "sha256": "30f945c19a9d7348edf80deba2810b02fefa81f35a1f5aee9694b47197846a0d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-08-25_5d.csv",
+      "sha256": "a14c7cadb8c229b0c3cfb270ee9668e9138dece3d5e19394b62685a18b1fc794"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-08-30_5d.csv",
+      "sha256": "5bd25ed25276447e18d15cfb34d09bbea27d8bfb59fdcf827d759dfe19ff614c"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-09-04_5d.csv",
+      "sha256": "6d344d427b073fd48bc5ae5442db5846441c51cfe751b7fd0b7e13d093a5e6ba"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-09-09_5d.csv",
+      "sha256": "7a4325147633ab4d8941a3d4e6a7dc1b5380080194eee204017598f5830941a8"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-09-14_5d.csv",
+      "sha256": "30fe919cc192613b03ad613a8207e61ef620303daeb2ea1b34decdc794ca2ea0"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-09-19_5d.csv",
+      "sha256": "7ef8db6f35cc165f2238b038d33e223b94cb99bf11662dece8a53b61409c7e70"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-09-24_5d.csv",
+      "sha256": "e5f1fdde8e6a0802263ecc68dbd16b9d5728ee3dcea1b1ec301ea83de51c176a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-09-29_5d.csv",
+      "sha256": "716fa1120a937ee6e05476d3bdbdc3cad56e7eeacdd886fae5bbd91f8ce2d194"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-10-04_5d.csv",
+      "sha256": "1db0d80b6e47e638a911422f6fe53718f85fea57f57806fe4b336908aab94b1b"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-10-09_5d.csv",
+      "sha256": "3aaae78fefa3a5d0e2894c5a52afd96b5a60a5be5d4eec74b1cc5ced51ca0b86"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-10-14_5d.csv",
+      "sha256": "41a2ffa8177db568585e402e077f10e2f6684a4f5fa7043fdcac58b143ddf917"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-10-19_5d.csv",
+      "sha256": "77f108e2d1736874944ba33765aed9065e38361dc9a946625764d027a676647f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-10-24_5d.csv",
+      "sha256": "e27a34d229819602ecb9f923491bb9ebea5fac7b8e43af811692961d368209d5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-10-29_5d.csv",
+      "sha256": "7a475684fd9f53a3e569457cc8ffd9253791312e6ba8c3edc7e1814095e18399"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-11-03_5d.csv",
+      "sha256": "c315fa777f508e5a5f48b7a24c2718972f92975119ea70a3c80297d9a33ecd82"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-11-08_5d.csv",
+      "sha256": "2d483bf63336ffa411f674674c209bdb89ee7f0ded7da1ee81304f7159e365d5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-11-13_5d.csv",
+      "sha256": "a2473daa8a02e2348a499233114874565445e14e48efd1a20bc54f8b9e038757"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-11-18_5d.csv",
+      "sha256": "efca4c1ad6312f6a7bbacfb3cc53cc7e1a94de07b9399ec9b87e243c8ba53ed7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-11-23_5d.csv",
+      "sha256": "b09154464a3f4d863c631ad7cb0f136dd33d9e9747f0a5dd843d9916d6ab9910"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kuwait/VIIRS_SNPP_SP_2025-11-28_3d.csv",
+      "sha256": "53361f4f917a33ad94d1722f87bdffd7b3986d502cafa019935772a8eb87e8d5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-07-01_5d.csv",
+      "sha256": "ba0e3ae6ee6f79791c4ad11edbfc6001da1b90a438014b56d8d589f82ffade04"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-07-06_5d.csv",
+      "sha256": "d2bf269986c8857524c6c7d9c2f088ad0f3b32a852713b52ffa88ab102c4b758"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-07-11_5d.csv",
+      "sha256": "b95630999c5e62226fcb7c0d71ae20eae8e5eba9d760f79035dc641cbb284ca4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-07-16_5d.csv",
+      "sha256": "317ab33b5b30fda70806c08df5618b68b80acb18cc86eff1f88f9780007ddedc"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-07-21_5d.csv",
+      "sha256": "efeb9333fb60a948f1a3972b9da29a9b97cd29beca7d08a6de57e11cc2ee19a8"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-07-26_5d.csv",
+      "sha256": "9c8c75ae8902479c92531bb8eff5d33c9de9d81b2436f966863ca5d97a7a6108"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-07-31_5d.csv",
+      "sha256": "ee0b56ffe1ca79535a7993fe2f21c0108127b86d63ec02c6e6edde81f860b820"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-08-05_5d.csv",
+      "sha256": "a9d4e7f0208f0171766fa8e45501eb0e94dff0de989d1f0f8151a70f29cbd7bc"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-08-10_5d.csv",
+      "sha256": "02d3e6e8f450d39e37cb69e448d440ae8f06d0dc707aec8d8ad4565c85c091f1"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-08-15_5d.csv",
+      "sha256": "c24364edd2ec5c295cad8598d8c6ce29f0ebabca1f08ee29299030322198a5ee"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-08-20_5d.csv",
+      "sha256": "28a56dd18dbeafc313260dfba962de5e79efa1d8cb59311a9b03cdd951654a40"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-08-25_5d.csv",
+      "sha256": "1e33858c4feb855798fcebde751dd2409ccd41825100e9970d5391c3cbd99030"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-08-30_5d.csv",
+      "sha256": "c3a9a429720bae301516d6bb5e0694dfb5d44801af37bf83a62ae9d83fa7df2f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-09-04_5d.csv",
+      "sha256": "98127aeee618d427225f7b7760b3ba09ccc46f9dc95b069214e3f0caf92e5936"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-09-09_5d.csv",
+      "sha256": "43fd57b31bf6572605d000b6e58cce297cac5e0beaab3febe39d248269f789f7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-09-14_5d.csv",
+      "sha256": "aa109f4bd12161cb6e495cb96d2bb8cfb3dd6b68ac6b3ff81da7882affd43613"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-09-19_5d.csv",
+      "sha256": "bc430144158c0c982e3507da14bac923af64c6de8a86297ef19c57a7135ff7fe"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-09-24_5d.csv",
+      "sha256": "1f51c6dd342062e44a1fb936cfb52ac3840cfbe2a715469f9aa6e6f1b6738fbe"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-09-29_5d.csv",
+      "sha256": "a12f5ccc50c94f74108041bd69c555315a205c62abcd689f0e83a69c77e24121"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-10-04_5d.csv",
+      "sha256": "2b1eef1e34ed59f643e2453b3b5d9712c933ca42791dd9aba48bca5b1592a1f1"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-10-09_5d.csv",
+      "sha256": "25e9b231018109076630d6550352864d8a02c024445e2ebd556f722ace33cd0a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-10-14_5d.csv",
+      "sha256": "dd0c477ce706708cc3dcbfa5e534d27f7b307a88f2430d6828909c4d12f7c819"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-10-19_5d.csv",
+      "sha256": "862b68e42161a88cd1ce6b7728e45813715ba3ff20537ac5d2ece9336cf7a354"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-10-24_5d.csv",
+      "sha256": "7adafdc79b90715ee7a34c01537a945e22d4efd1aa457e7d75def5aa9a1efffe"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-10-29_5d.csv",
+      "sha256": "55731a1ad2ec086c3587af00b6fb82adb63980fb0ed9e07dc0db1fdbdb10aae7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-11-03_5d.csv",
+      "sha256": "720168207aaf398d629eca750d9505ac8006eaa1cf51dc0de6d612a3d2884d49"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-11-08_5d.csv",
+      "sha256": "d99aa91c1242e656cb3972efa86e46c27415a640031f63169e14a3916cd92b6c"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-11-13_5d.csv",
+      "sha256": "309c25a2c87c6673f78e28f2430ccfdede5bcb32ca11c2743d834e08bbb217f5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-11-18_5d.csv",
+      "sha256": "9c89dac5d029488b60a629b603757010cfe8143aa9ab7dac4e1a91d07489e3ff"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-11-23_5d.csv",
+      "sha256": "7c43e06e4a10e64d414c3b0c97b56a88ec772a0a35ed0e7b3ea5cf634e8e70ae"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/algeria_hassi/VIIRS_SNPP_SP_2025-11-28_3d.csv",
+      "sha256": "0035b7ee18e6586dbed381f3614ed3d10b992aeae6f3106061a6365d1fb4275f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-01_5d.csv",
+      "sha256": "e8cab97cbc87f30f4512891e5c280c02ff4cb2ee9a0e278e4900a114fb28abac"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-06_5d.csv",
+      "sha256": "9b8963cd41f8174a7b0679acb64739729654bac391d5f8684540059edc5aa908"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-11_5d.csv",
+      "sha256": "1f0c0abb3f1f0ee947174b29b330b7b563a2cb81f62867780e330062d589dbd4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-16_5d.csv",
+      "sha256": "27736eca8464ec09293029b6d91972e7cfdb94e92fd5969a7abf0f2e0f72fdde"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-21_5d.csv",
+      "sha256": "709b01f94d6a78c39cf8aaf84b9103ff1ffa39687c9ae3de67184611a8b92e89"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-26_5d.csv",
+      "sha256": "9e3cac18849612784cf5c177fe94a2c0a6ad26446396d1e786868ec530664e80"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2025-12-31_5d.csv",
+      "sha256": "4884341dfdee2bb824643fffbf9a78e625ffe768743b5b48dcc7a045aeee0037"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-05_5d.csv",
+      "sha256": "3367d509d1eb96a0c417e6ea5d61886ee260b27f2e9460c6867e13fd538541cc"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-10_5d.csv",
+      "sha256": "5d6f0dee33f901611ac2d44546a77d6a27e7a4d515c4be6cb568869d3b490385"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-15_5d.csv",
+      "sha256": "e4ffedc621c76fd6949145fb4a9b7ef0ca7bef2b6acd599f9c0dec8914f1eed3"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-20_5d.csv",
+      "sha256": "3c2b22d8935941d5bd6f73ff25958da5e1111a157095aaa0160c0bb56e23162a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-25_5d.csv",
+      "sha256": "39de4fe8f38bbff22aecd349c4cd06667653fc3f32f87932164056c61f24a263"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-01-30_5d.csv",
+      "sha256": "69d5e5abd72b60df211c7a065ae78cc3bb1297b6d62a4491e11bef07d83b4365"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-04_5d.csv",
+      "sha256": "1fc391d90c5d58796e94436579e95679b76fc86f8c617a44c52ed42eaddd4672"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-09_5d.csv",
+      "sha256": "6f122707e69dfa9b76730e3550b5e79b00cbcef61fb0807d6cc6bf6fff84a168"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-14_5d.csv",
+      "sha256": "87e92595b6773e6eea8212230339aca335e415845fe8056470b455943bf309bb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-19_5d.csv",
+      "sha256": "d8375dada34583795f749291c9d8d4e2b6624061eba6fd0bf60ad47298a7ba06"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-02-24_5d.csv",
+      "sha256": "2b6cb85a0da518af6465e5bd169c5bbef90c0a1c4511ebea2c44fd864406cad6"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-01_5d.csv",
+      "sha256": "7bd1afb2065f67893e986ceda32bb8a997e8145307cd16da1531d295a02e4d7d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-06_5d.csv",
+      "sha256": "46cb9a8d96d5053b4f8b9d5683932ee4209aba3f208dabf8bcd6ba0ce37233aa"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-11_5d.csv",
+      "sha256": "98a05aaeca82568d3ddd57b1f4d7204fae241eca41d18baf6726cf789578e599"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-16_5d.csv",
+      "sha256": "8af9146ae491b46acae0b45d38356f34eeda6924b814c71d2b737f5e27e781d8"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-21_5d.csv",
+      "sha256": "a06e91016ade64aae6cb95e45f7bc7dfa1ffa8bc54ec8f9b7c6149b2c5c542d4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-26_5d.csv",
+      "sha256": "0c318088d8a36772bd23d3c4e216b2ddfc8235e00bc772652f218fd44734f048"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/kirkuk/VIIRS_SNPP_SP_2026-03-31_1d.csv",
+      "sha256": "7d1e9d8f70faec4911b60e8478a0d10d4f544b541add96b033ca6022032657e4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-01_5d.csv",
+      "sha256": "cda0f060dfabf7baf6b379afd9ddc3bd5035730540b3868fb241ec9770554b47"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-06_5d.csv",
+      "sha256": "090faaca5eaac4cc54cc48dd1c7444cb39278fa97b0bf73d97335f3a83baa97e"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-11_5d.csv",
+      "sha256": "b1339af593fb46435f0d91bb6e41632c979ebaaf15c726df90a073921b7e36af"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-16_5d.csv",
+      "sha256": "a0557efe7044a1c66552cb8952a3e52b866f1cad22c517f288cce326de9fe5b4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-21_5d.csv",
+      "sha256": "9d7148f34e791a41342be0bf76376e953960e8db5afc9a3cdd66a56678cb641a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-26_5d.csv",
+      "sha256": "2ac2c249c532467ee7f9fd61f44c4c672b8e34a83f3caf70f3ce79df2f326150"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2025-12-31_5d.csv",
+      "sha256": "26ba976d63150fb54411f378e2b012f5774b4f4fe8d2b0fa6decf6df200dbf9c"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-05_5d.csv",
+      "sha256": "9967d52e8454937592d6772aee6598ba4c68fb0ac7025ba5d35b924c99c947c5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-10_5d.csv",
+      "sha256": "415b8592f308acfcadd36871457db14c2444709da5b4dba7142eba7228152d03"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-15_5d.csv",
+      "sha256": "49d02ddb34df4d0dd75b765111272cd7ff2eb4c02074709433f059edda302a7e"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-20_5d.csv",
+      "sha256": "cf41de026ec5cbaae84f926465b3abab2256b7384146a80d0ba99a21cf0ebfb5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-25_5d.csv",
+      "sha256": "a9d95758709c423c2ab7e1e67e397f0f40f43172894b92d0c2c983dfe2f09da4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-01-30_5d.csv",
+      "sha256": "c5e725d812c52b7c84c4e422275ea65d5fd61029c81d69eae849fb75bf3b6875"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-04_5d.csv",
+      "sha256": "28d3c43c62de850f8bdfaab75c1a74cffef9d576ca72122536bf290b74bbd38e"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-09_5d.csv",
+      "sha256": "e8cddeacc6b5c73b180f9d33d92f9806ad13b194db35b6227c61ab30c0ebdf15"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-14_5d.csv",
+      "sha256": "71a4b04ecbc274e4dc2e4336faa3ba5c0ddefc957325a9ec0916f4bea3a337bb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-19_5d.csv",
+      "sha256": "705017c7885714d5139d055b2a0087ca3ddce3d16bba62c29244942becf761ae"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-02-24_5d.csv",
+      "sha256": "53e3643e59c708418fb757a42b769671afebfe36dce369728602c9f4cec32046"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-01_5d.csv",
+      "sha256": "5c366132af33a55ac1f9661ce2eae979fdf6d3fbfbf75ca271557ca6f8b396fb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-06_5d.csv",
+      "sha256": "85ce8ddd8d36b318989ea18b18c04a068614f38146a2bedc147aff589e102e74"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-11_5d.csv",
+      "sha256": "1eb930b96ec1be23b77db8c2eb4219633ff0c05de3a71d8b8b24d6917c5ad3af"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-16_5d.csv",
+      "sha256": "0a91ce804e5f7c8d714592668f1f61587625485e53670fd3110d521369bd461c"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-21_5d.csv",
+      "sha256": "e6355671ebd0f76d884162258420ad7e2780336ebff0b33e1077fc2b586cf30b"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-26_5d.csv",
+      "sha256": "284ea5421428c988dc3c29ab19356a89254aa6ce3b264178c239de9831e24ed0"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/suez/VIIRS_SNPP_SP_2026-03-31_1d.csv",
+      "sha256": "001c2cd17b541e926acd5e5a82da84e01740c0a3bc21fbf6392c614cbdd80db0"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "3a38bb75371dc4d505b59c9dae51f0f7784ce25276c8e32becad12e6dc0e3573"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "7da931f88507a613b11b138ba5202ad938b8722a65fb2d2445a569d0389f3034"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "e8f34be0f30b6406279faf1022facd341f7ac4a6cffd3f24355d0127185dadc4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "e93f696a713a6f21c3fa47ed192bbb26ca07ef8f2b3ab7bcd589cd0e8b5efa73"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "ea6fb58aa01a5f9f54675b2454411d3edd4030e80569ce2c34eefece8bc1c7fa"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "af26ee48c543ae230ca3a809d680e2e5b86c79573dbccba5cc3b5cad51c2912a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "5e078711e366dd5e1d81daaec2849947f6f196c7ab2c8a7414dad4a4286af9e5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "2f40caebaf187a023f8793ee92d627206f7ed2ca38541db94bb2495b6496cf0f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "541c10bb8054ce32cb2387aa96c37d481d525c11175339f1dc699ff618232a13"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "26e16e961678b48d512836623ca50268ff51a77b650b4e7c272ad83f2e100552"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "386765d64660f87362448e8c1165f7b9a31d313367ed8ecd5fd3846f12957313"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "7b7b0954c0d0bd0a8a364fd287b54d96aa935df4978ffe5d69577ae59496ba46"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "5316e180c341a75c39c3ca216703dc9a2231763c2d287c34b432050cfd422ea1"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "59df7d8ae0f19abfbff0baa85282ba89db46886800518b60cd12b572f03b9a3b"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "cf2de4b5b725fe7fe345ba8602216998fefab4fa909e7c87f151c84c005f879c"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "6117110a5d97bc4702c785c788287ae94703ca4ab58b70c268afe479e8cc190f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "74b4639f4336f0468ae358c8a3c197cb2da5b9c52a16b65428b7740b98fa0688"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "4c95d3bfcb5795bfb87b16985a5c431ba12796d6cbae98e4a596c7de4457a318"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "09f37a6ba38f87ecffb8fae54bc9fc6fbe3e529b579278f2b770437f58eb677b"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "2193ccac9229967d49b370466eb0cb32c7f9c430992c0d2eb0802ed9fea5ded9"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "5ec73d6c458e8597ced87c45d58a70e9985caaf4a22f0ab5a180082ebbe9fb57"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "f3a99ef982c78e346795bc5e69040047435a984e1c4777b43507ae1b85b49c0c"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "943569f79de904840b54f3e8b1ba4ccf56616ab32f9a309422847ffb9769870e"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/campeche/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "98ed3aedb455fa24b1383e76e612bd40f7aebf74029960cf2c8fd9c625c6c65d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "9a2f8a8235060f09a0d702fd1c96f6636623ee662372723572c227fb8d45ad82"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "77bc565bab21730f20a48302d62b6807744d323d0ec6aeb06db3a0fd86e6dadd"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "f32475a42153bb2041a1c8453e7eef6c2109acb6d4272c7072dfb9aa4b02b358"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "9faed6b4c8e3e771e8074a038a08751863d674c567e8b7190c018fe533c612ac"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "0ec282b03e14897ace45533d74550e0ab78ead771fdc6ebf2292ad67baff7544"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "8b5110a73289d1ab7d2ded66ff08705a2a2faf72b03e023ad469afd0fd5ad265"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "4d7ec1eac9887657dd94d29fd3599e39eb98af9369ee3db8f402d2c3d98a1bc1"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "f78e62d60a810e156446cc9ddd828972389cbc2fc71eee4dcb625e9f82841699"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "2fb32c8d95592660fef6f454e2bde1b7aa66e9b8172aeeb2a11142e8e043458e"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "611a56d59c2cc7faab2218e5f2a5ee7da10d6837eba111c5ffd44860bff0bfb7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "4aabce4056672dd90a498b3997555e2fabfd0ca18871479bc245dadfb1296fb0"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "db0e0a7359ca311ecd7d46a21689807f356c1218b97327b7fde75c2cb09bd772"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "d56f42f8fe19fc4a593deb05a3a1826e15151b0fe2661bc62fb77417e363fbeb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "f5506fdc4b0cb723680c00dd7651d5c9ae3f7d088ea074d528ea4056c9972fea"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "daf07296d308c33e9777ad8fa7955ca65b04601594257abe8d5c508d168c07a2"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "fba2a475f6d4e9e77ad43fa34dadfd72d5ae3fe7fc9052c3f3db3300229594b4"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "4a9e0c78f26c12d7f79599b5da90f11d92d3a66d3a0c172e8f932fb7daeb5457"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "c90c8ae3aaba3ba53d2efa9eca5b3f6435160d14545edd701f8bdd8fbd21521b"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "f5282131a64a5f39322a9d9c50e2ee50423066197558ce80e2c72b66e4dc2180"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "c3bb3b0c7f329b79022d0895d866735d4e4d4d4c955f462d455f45192f6b4d1d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "37a7872aabe20721d1ef0d9166060e473fb2fec52ff5cea25cc3972ce1f908cb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "46193a76df842d7bb3ab3563f7df8575b1f9883878a2efa98798a20ecb70b90f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "0f7b0b9247de367cfe442d7d445c2980305d2b76daa6859ef74491a2682ce93d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/monagas/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "de9aa71a472ad387e40f924b0b8cd3d7344380b5069c9deee1c8d98e597eea02"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "2b91d9820af1f26a18ca483ab84b121b31144ef59bba0bb300bb4453166f8ab6"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "e5a4ac0969d3e683234aea16f9206c8a7a52ce4ee726cfa4eb59528d47706bba"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "5f1a29ac1aaaa26936638e61df2925c55b78556b71dc5cbc4f33fbcdf8870657"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "51f553d62d8bd76957800b54926630f683d17bcbc2e5422de621ebee93e5cbb1"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "e5ce00868d18eebff8bd603de82c1dab0bfcdf098140f2fbc3d4c636ae525af7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "3eae8a6891aeb9c6e93f5c8df4e737fb7629f5fc48a3ae6b79b7e64b74470e31"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "9b02a9cd50abcdb9d3703939ed95cfa6d97e13c0dc59a050e4f97f30f0030d0a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "aef85d6d8e69a6a2840a2abcced2d9f2840a75d599c9d856dfe698d780404d35"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "e5e2e716be089adb354a75cac4e0e1bc790d3c4dcb786962bde5e71d3098b4a9"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "da59597542a467768825f4a6173b62a862c6a28d92e3a6c220cffe28240cce95"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "ac3b34e0f036eb2cc0d2fd776f50a392593438092b860c43dad7df7572992d95"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "0baf03f42463ef8b6f034696730c18267d12d5dcd8c8851cbc983fab5a2e4de9"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "466124c1fae68a4dd3c0dd94ddc0733342ad3efd078e2894e8bb2d903072c024"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "f08f22a1c17598f93273c6480be30f099e3a79f1ffc079db64cabe7bcea12911"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "49331ad54ad82682ab234d63d893a149127ba7fddf4cd65b03de0d82491fbc74"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "6e6a01c084166cd00cb824e9709b23065afe0a3e39de420093b86cb4418fb76a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "e45e632a85e48308f33a240a49900e4a871a631344b4839be18978e4835ec467"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "dbc5e20e08612161c8088d928eddac879ceeaf9d48507b0d0aa6a766b2ef6888"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "ae9ba0854d74958ef8bc873c9c115e63d5804ce4d2c300ee8146eb81164c12cb"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "4ec8a7e684f0ce39257266d6062e6130853039a1e792c7d8101f619d5b3fc6b9"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "faed17b13b3d513ff29994c4fc24b928baf06beb082f114c396cc76b97a50828"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "508d27c0ce09d6593478603f0f0a74a95187be0ad3e7e1e52a563f101c727808"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "b306d9e58c06be1ca439da924c2b133c108044c033ef952393ae1df360283357"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/khuzestan/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "7b711d40844af18a0f561beb0488bfd70292629b242a1fb6f5c5a0b963bf6113"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-06-01_5d.csv",
+      "sha256": "fa3e33066b8586f2ac70df09d580380d2bd4fae7d2a79500d6cb0e24dff3aa30"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-06-06_5d.csv",
+      "sha256": "1b016b4f3951f2c442bc27d9f5c94eddf9efc9fb6d01f9f11bad1ed7fdb94531"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-06-11_5d.csv",
+      "sha256": "e9e633d5c71919503387e0c8991da5e9bb99fadad937e9383da509b90ecd488e"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-06-16_5d.csv",
+      "sha256": "b241bcee006e9eecf9920c974589fa6a36442ed75fa2e78996120bd5cc1768a5"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-06-21_5d.csv",
+      "sha256": "5b8b8c27737a66a984c0e195cb8a704bc75200984a866b312e7f001059f5cf56"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-06-26_5d.csv",
+      "sha256": "4d753ce64490935521d5910b7a48ed9dec59e304f93fa28eb36bef9981eeab39"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-07-01_5d.csv",
+      "sha256": "afb2e8417c14dc12b868facc3a08d7e547ff46727e9f30fb8ac76fb35a275a7a"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-07-06_5d.csv",
+      "sha256": "15cb92e1404c4a579d00e9e6d486a2f1346eafd46bcd36a899a05adafa542210"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-07-11_5d.csv",
+      "sha256": "3505bc30679b4672e35048d886860827f74a34968ca654b30a18b6ab231990fd"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-07-16_5d.csv",
+      "sha256": "b5275cbdcc16467fb47c5ba869ddf3964fb59f8405d213d17786b157594e6679"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-07-21_5d.csv",
+      "sha256": "5e6095d8b29f0e7ea9083deb13ee084244e659229aea83391a9c479e15b84059"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-07-26_5d.csv",
+      "sha256": "fe3f61816e25f9616c4d49c9a0a3bbad57ec76c758f9f1770f041f9cb9f12f2d"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-07-31_5d.csv",
+      "sha256": "4a322b3244aff542b9c62c390429e4854b8e4414feda353f00c2967829bee5b8"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-08-05_5d.csv",
+      "sha256": "60bb4ff94df9400fd81833fa5319e2c9cee78b551d8cad2c14138dfc82114134"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-08-10_5d.csv",
+      "sha256": "c074bb0495c57c9c0e401319c97c6c2ab4981963af830fdd26dfb5ab606cfd62"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-08-15_5d.csv",
+      "sha256": "96e161db206a1f1ac0a521964e8ac73c6acad3a791e40324d74ed22dd0e47489"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-08-20_5d.csv",
+      "sha256": "5bde8f7c4bdf3f02b317a59ebdcfcea370ca2476fdf51fa9fcd579c267b1e5bc"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-08-25_5d.csv",
+      "sha256": "93c256df3e2c1eff2028a290e3e5df0b27fe7ef7769463b1d03841788713a2d7"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-08-30_5d.csv",
+      "sha256": "f799b6f53a8d18142031ee1eef34592d047aebd908c7c5e63f4c4b32324d8bfd"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-09-04_5d.csv",
+      "sha256": "6f2aeb16fa5990c925add4cfa53df1fcb9be32c64df75f0ada4714e35897683f"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-09-09_5d.csv",
+      "sha256": "926a757cbd13e0c5ca7f64dcc4c8d384be0f273489e561890b12e998093450c0"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-09-14_5d.csv",
+      "sha256": "4ad7153ec810af17bc1bea1d909124deb1ba0bb5c70ffe985b93710fe49e59a6"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-09-19_5d.csv",
+      "sha256": "b51dc5302d032768930c352178d03bee98c2eeca05e0e70329d23d4755cbbecd"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-09-24_5d.csv",
+      "sha256": "91f2c23969047cb80361932d394104c15636ff62734fafd0c87975c5831728a6"
+    },
+    {
+      "path": "data/raw/risk_v2_aux/west_siberia/VIIRS_SNPP_SP_2026-09-29_2d.csv",
+      "sha256": "be418cd4f2d3adcaea2f1acdf9bfb7f10fd43decd8e882af02b09bfe8ad5ce6a"
+    }
+  ],
+  "provider": "https://firms.modaps.eosdis.nasa.gov",
+  "protocol_sha256": "0ed71f67777ba0e581dc9c953d9beee6f5bd364645f483e511ffcf39212266a6"
+}
