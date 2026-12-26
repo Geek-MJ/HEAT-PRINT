@@ -38,7 +38,7 @@ Open [localhost:10000](http://127.0.0.1:10000). The [Dockerfile](../Dockerfile) 
 
 ## Working with new observations
 
-The public release includes precomputed scores. To recompute them, you need a separate research environment using [the ML lockfile](../ml/requirements.lock), frozen weights, the raw source tables and your own credentials. The weights and raw archives are excluded from Git. See [data access](data-sources.md) and [.env.example](../.env.example). Keep credentials out of commits.
+The public release includes precomputed scores. To recompute them, you need a separate research environment using [the ML lockfile](../ml/requirements.lock), frozen weights, the raw source tables and your own credentials. The weights and raw archives are excluded from Git. See [data access](data-sources.md) and [.env.example](.env.example). Keep credentials out of commits.
 
 | Script | Purpose |
 | --- | --- |

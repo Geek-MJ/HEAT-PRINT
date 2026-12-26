@@ -1,4 +1,6 @@
-# Phase 1 — Data access
+# Data sources and usage terms
+
+The first table records early access checks. See [snapshot credits](../demo/ATTRIBUTION.md) for the data included in the running demo.
 
 | Source | Purpose | Status |
 |---|---|---|
