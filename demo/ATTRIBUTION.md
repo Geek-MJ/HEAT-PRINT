@@ -10,7 +10,7 @@ This folder is a stored copy of real data, so the app runs without an account or
 | `processed/app_cache/cams.json` | Copernicus Atmosphere Monitoring Service forecast | Free reuse with notice | Regional subset |
 | `processed/map_industrial_fields.geojson` and nearest fields | Global Energy Monitor, Global Oil and Gas Extraction Tracker, March 2026 release | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Seven columns kept, rows without coordinates removed |
 | Nearest flare record in each case file | World Bank Global Flaring and Methane Reduction Partnership | No explicit licence on the page. Single records quoted with credit | Nearest record per place only, with distances computed from it |
-| `processed/app_cache/ink` | AWS Terrain Tiles (SRTM, GMTED2010, ETOPO1 and others, see the [full list](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)) | Attribution | Redrawn as ink shading |
+| `processed/app_cache/ink.zip` | AWS Terrain Tiles (SRTM, GMTED2010, ETOPO1 and others, see the [full list](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)) | Attribution | Redrawn as ink shading |
 
 Required notices:
 
