@@ -57,8 +57,8 @@ The Python command cross-checks saved results without model weights. Open [local
 
 | Explore | Start here |
 | --- | --- |
-| Application | [React map and pages](web/src) · [FastAPI and reports](server) · [Snapshot](demo) |
+| Application | [React map and pages](web/src) · [FastAPI and reports](server) · [Snapshot](demo/ATTRIBUTION.md) |
 | Research | [Models](ml) · [Experiments](experiments) · [Results](reports) |
-| Verification | [Tests](tests) · [Scripts](scripts) · [Documentation](docs) |
+| Verification | [Tests](tests) · [Benchmark check](scripts/verify_results.py) · [Documentation](docs) |
 
 **Mahij Gosai & Preeti Gorial** · ForgeHacks December 2026 · AI for Social Good · [MIT](LICENSE)
