@@ -1,5 +1,5 @@
 # Render Blueprint for a public, read-only copy. Needs no secrets.
-# The free plan sleeps after 15 minutes, so the first visit after a pause is slow. Nothing is stored about visitors.
+# Deploy manually after the snapshot and API checks pass on main.
 services:
   - type: web
     name: heatprint
