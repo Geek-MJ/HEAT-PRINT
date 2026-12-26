@@ -1,20 +1,47 @@
-# Architecture
+# System architecture
+
+[Open HEATPRINT](https://heatprint.onrender.com/) · [Evaluation](evaluation.md) · [Setup](setup.md)
+
+The research pipeline produces a dated set of cases. The public website serves that set through FastAPI. Opening a page does not retrain the models or refresh the observations.
 
 ```mermaid
-flowchart LR
-  F[NASA FIRMS<br/>observations] --> R[refresh_snapshot.py<br/>240 requests, isolated copy]
-  R --> D[1 Detection<br/>historical comparison]
-  D --> P[2 Prediction<br/>frozen models]
-  P --> I[3 Investigation<br/>rules, records, limitations]
-  W[World Bank flares<br/>GEM fields] --> I
-  I --> V{20 integrity checks}
-  V -- all pass --> S[(Active dataset)]
-  V -- any fail --> K[Keep last valid dataset]
-  C[Copernicus<br/>Sentinel-2 and 5P] --> E[fetch_evidence.py<br/>dated imagery] --> S
-  S --> A[FastAPI] --> U[React app]
-  O[check_outcomes.py<br/>next-day result] --> S
-  A --> B[Evidence report<br/>page, PDF, Markdown]
+flowchart TB
+  subgraph local["Research environment"]
+    direction TB
+    A["NASA FIRMS · VIIRS heat readings"] --> B["Detect changes against local history"]
+    B --> C["Forecast next-day heat and rank risk"]
+    B --> D["Apply priority rules"]
+    C --> D
+    E["Flare catalogue and oil field records"] --> D
+    D --> F{"20 integrity checks pass?"}
+    F -->|No| G["Retain the previous snapshot"]
+  end
+  F -->|Yes| H[("Validated case snapshot")]
+  I["Sentinel imagery and atmospheric context"] --> H
+  J["Next-day observations"] --> H
+  subgraph publicSite["Public demo on Render"]
+    K["FastAPI · read-only service"]
+    K --> L["React and MapLibre · explore and investigate"]
+    K --> M["Report · PDF and Markdown"]
+  end
+  H -->|Packaged with the release| K
+  classDef detect fill:#FFDCCF,stroke:#14151B,color:#14151B
+  classDef forecast fill:#E2D8F7,stroke:#14151B,color:#14151B
+  classDef investigate fill:#FFD43D,stroke:#14151B,color:#14151B
+  classDef base fill:#FFFDF7,stroke:#14151B,color:#14151B
+  classDef stored fill:#C7ECE3,stroke:#14151B,color:#14151B
+  style local fill:#F7F1E5,stroke:#14151B,color:#14151B
+  style publicSite fill:#F7F1E5,stroke:#14151B,color:#14151B
+  class A,E,G,I,J,K,L,M base
+  class H,F stored
+  class B detect
+  class C forecast
+  class D investigate
 ```
+
+## Why Abadan appeared first
+
+In the [Abadan case](https://heatprint.onrender.com/cases/kuwait__815_3362), satellites recorded heat on 10 of the previous 30 days including the observation date. The nearest catalogued flare was 6.3 km away. The persistence rule alone qualified the case for **Investigate first**. Its rank of 1 in 73 describes a different question, the chance of elevated heat if detected the next day.
 
 ## Processing stages
 
@@ -24,10 +51,10 @@ flowchart LR
 | 2. Prediction | At least five earlier observed days | Rank by risk of elevated activity, and thermal power, **conditional on a further detection** | Does not predict whether a detection will occur, or its cause |
 | 3. Investigation | Stages 1 and 2, flare catalogue, field registry, imagery | Priority, supporting and conflicting evidence, recommended next step | Fixed rules, not a trained model. A model score alone never assigns the highest priority |
 
-A case is listed as Investigate first on one of two grounds:
+Two rules can assign the highest priority.
 
-- **Rule-based priority:** at least 7 observed days in the last 30, with every recent pixel more than 1 km from any catalogued flare. The model is not used.
-- **Corroborated increase and model ranking:** at least twice the earlier median and 1 MW higher, supported by a further pass or an earlier elevated day, and ranked in the top 10% of the region by the model.
+- **Persistence.** At least seven observed days in the last 30, with every recent pixel more than 1 km from any catalogued flare. The model is not used.
+- **Corroborated increase and model ranking.** At least twice the earlier median and 1 MW higher, supported by a further pass or an earlier elevated day, and ranked in the top 10% of the region by the model.
 
 ## Components
 

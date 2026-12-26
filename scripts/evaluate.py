@@ -4,7 +4,7 @@
 
 Rebuilds every feature from the raw NASA files, checks for leakage, scores, and writes reports/evaluation/evaluation.json and two charts.
 Nothing is trained except one baseline, a logistic regression, which is fitted on training data only. The frozen model is only read.
-Needs the research environment (requirements.lock), the raw files and the model files. Takes about two minutes.
+Needs the research environment (ml/requirements.lock), the raw files and the model files. Takes about two minutes.
 """
 from datetime import datetime, timezone
 from pathlib import Path
