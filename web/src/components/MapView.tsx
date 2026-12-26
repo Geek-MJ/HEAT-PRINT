@@ -29,13 +29,14 @@ const empty = { type: 'FeatureCollection' as const, features: [] }
 const fc = (features: GeoJSON.Feature[]) => ({ type: 'FeatureCollection' as const, features })
 const src = (name: string) => ({ type: 'geojson' as const, data: `/basemap/${name}.json` })
 const zoomed = (...stops: number[]): ExpressionSpecification => ['interpolate', ['linear'], ['zoom'], ...stops] as unknown as ExpressionSpecification
+const reliefTileUrl = location.origin + '/api/ink/{z}/{x}/{y}.webp'
 const style = (): StyleSpecification => ({
   version: 8,
   sources: {
     land: src('land'), lakes: src('lakes'), borders: src('borders'), rivers: src('rivers'), roads: src('roads_regional'), rivers2: src('rivers_regional'), places: src('places'), countries: src('countries'),
     satellite: { type: 'raster', tiles: ['https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2025_3857/default/g/{z}/{y}/{x}.jpg'], tileSize: 256, minzoom: 0, maxzoom: 14 },
-    ink: { type: 'raster', tiles: [location.origin + '/api/ink/{z}/{x}/{y}.webp'], tileSize: 128, minzoom: 1, maxzoom: 5 },
-    ink2: { type: 'raster', tiles: [location.origin + '/api/ink/{z}/{x}/{y}.webp'], tileSize: 128, minzoom: 7, maxzoom: 10 },
+    ink: { type: 'raster', tiles: [reliefTileUrl], tileSize: 128, minzoom: 1, maxzoom: 5 },
+    ink2: { type: 'raster', tiles: [reliefTileUrl], tileSize: 128, minzoom: 7, maxzoom: 10 },
     regions: { type: 'geojson', data: empty }, fields: { type: 'geojson', data: empty }, flares: { type: 'geojson', data: empty }, detail: { type: 'geojson', data: empty },
     cases: { type: 'geojson', data: empty, cluster: true, clusterRadius: 27, clusterMaxZoom: 6 },
   },
