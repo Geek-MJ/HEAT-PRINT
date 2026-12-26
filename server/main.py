@@ -1,5 +1,6 @@
 """HEATPRINT API. Serves validated fields from local exports; no downloads, inference or credentials at request time."""
 from pathlib import Path
+from zipfile import ZipFile
 from typing import Literal
 import base64, json, os, re, subprocess
 from datetime import datetime, timedelta, timezone
@@ -337,13 +338,26 @@ def cams():
 
 
 # --- static files ---------------------------------------------------------------------------------------------------
+# Index the bundled relief once. Local research exports can still use loose tiles.
+TILE_ARCHIVE = CACHE / 'ink.zip'
+TILES = ZipFile(TILE_ARCHIVE) if TILE_ARCHIVE.is_file() else None
+
+
 @app.get('/api/ink/{z}/{x}/{y}.webp')
 def ink_tile(z: int, x: int, y: int):
-    p = CACHE / f'ink/{z}/{x}/{y}.webp'
-    if not p.exists():
-        # Blank relief is normal over sea and flat ground.
-        return Response(BLANK, media_type='image/png', headers={'Cache-Control': 'public, max-age=86400'})
-    return FileResponse(p, headers={'Cache-Control': 'public, max-age=86400'})
+    name = f'{z}/{x}/{y}.webp'
+    headers = {'Cache-Control': 'public, max-age=86400'}
+    if TILES is not None:
+        try:
+            return Response(TILES.read(name), media_type='image/webp', headers=headers)
+        except KeyError:
+            pass
+    else:
+        tile = CACHE / 'ink' / name
+        if tile.is_file():
+            return FileResponse(tile, headers=headers)
+    # Blank relief is normal over sea and flat ground.
+    return Response(BLANK, media_type='image/png', headers=headers)
 
 
 @app.api_route('/api/{rest:path}', methods=['GET', 'POST', 'PUT', 'DELETE'], include_in_schema=False)
