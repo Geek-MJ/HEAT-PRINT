@@ -12,6 +12,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HEATPRINT_PUBLIC=1 HEATPRINT_DA
 COPY server/ server/
 RUN pip install --no-cache-dir -r server/requirements.lock
 COPY demo/ demo/
+COPY scripts/verify_demo.py scripts/
+RUN python scripts/verify_demo.py
 COPY reports/ranking_comparison/ reports/ranking_comparison/
 COPY reports/evaluation/ reports/evaluation/
 COPY scripts/global_regions.json scripts/fetch_flare_layer.py scripts/
