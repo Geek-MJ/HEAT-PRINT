@@ -53,4 +53,5 @@ assert not d.duplicated(['cell_id','date']).any()
 counts={'train':int(l.target_date.lt('2025-09-01').sum()),'validation':int(l.target_date.between('2025-09-01','2025-10-31').sum()),'retrospective_2025':int(l.target_date.between('2025-11-01','2025-12-31').sum()),'independent_2026':int(l.target_date.between('2026-01-01','2026-03-31').sum())}
 d.to_parquet(P/(a.tag+'_daily_features.parquet'),index=False)
 report={'raw_rows':raw,'valid_unique':len(f),'files':len(paths),'range':[str(f.date.min().date()),str(f.date.max().date())],'daily_rows':len(d),'cells':d.cell_id.nunique(),'by_year':f.date.dt.year.value_counts().sort_index().to_dict(),'target_pairs':counts,'rows_by_sensor_family':d.sensor_family.value_counts().to_dict(),'features':'Current and prior observed cell data; same completed day neighbor summaries. No gas/registry variables used, no interpolated no-detection labels. Next-day target requires detections both days.'}
-(R/(a.tag+'-feature-audit.json')).write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))
+(R/'feature_audits').mkdir(parents=True, exist_ok=True)
+(R/'feature_audits'/(a.tag+'-feature-audit.json')).write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

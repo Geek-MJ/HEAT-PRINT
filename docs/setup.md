@@ -14,12 +14,14 @@ Open [localhost:8000](http://127.0.0.1:8000). If that port is in use, run `PORT=
 
 ## Verify the release
 
-After the first run, open another terminal at the repository root.
+To cross-check the published numbers from the repository root, run `python3 scripts/verify_results.py`. It uses only the Python standard library. It checks the stored model identifiers, region splits, counts and review budgets across reports. It does not retrain the model or rerun predictions. See [evaluation](evaluation.md) for the full research procedure.
+
+For the application checks, run the demo first and open another terminal at the repository root.
 
 ```bash
 .venv-app/bin/python scripts/verify_demo.py
 .venv-app/bin/python scripts/check_release.py
-.venv-app/bin/python -m pytest server -q -p no:cacheprovider
+.venv-app/bin/python -m pytest tests -q -p no:cacheprovider
 (cd web && npm run build)
 ```
 

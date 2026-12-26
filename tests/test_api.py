@@ -1,4 +1,4 @@
-"""Contract checks against the bundled 23 December export, in a temporary app folder. Run: .venv-app/bin/python -m pytest server -q"""
+"""Contract checks against the bundled 23 December export, in a temporary app folder. Run: .venv-app/bin/python -m pytest tests -q"""
 import json, os, re, shutil, subprocess, sys, tempfile
 from collections import Counter
 
@@ -339,7 +339,7 @@ def test_ranking_comparison_is_served_as_measured():
 
 def test_rewording_keeps_every_number_and_covers_every_exported_sentence():
     """The reader sees clearer sentences. The stored exports, their numbers and their caveats stay as they were."""
-    from .wording import RULES, reword
+    from server.wording import RULES, reword
     numbers = lambda t: re.findall(r'\d+(?:\.\d+)?', t)
     exports = [snapmod.EXPORT, *(d / 'export' for d in sorted((snapmod.DEMO / 'snapshots').glob('*')))]
     seen = set()

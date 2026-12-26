@@ -10,12 +10,6 @@
 | Understand which models ran | [Regional ranking](research/active-risk-v2.md) · [Permian pilot](research/model-card.md) |
 | Trace the observations | [Source notes](data-sources.md) · [Snapshot credits](../demo/ATTRIBUTION.md) · [Checksums](../demo/files.json) |
 
-## What a case looks like
-
-[![Near Abadan, the investigator can compare natural colour and shortwave infrared imagery, review the historical baseline and check the forecast.](images/abadan.jpg)](https://heatprint.onrender.com/cases/kuwait__815_3362)
-
-Drag the divider to compare two views of the same Sentinel-2 scene. The square marks the grid cell. Select **History and forecast** to check the outcome, then **Evidence** to see reasons for caution. The [report](https://heatprint.onrender.com/cases/kuwait__815_3362/report) exports the same findings.
-
 ## Credits and scope
 
 Mahij Gosai and Preeti Gorial built HEATPRINT for ForgeHacks December 2026. Development and review tools included Cursor, Grok Build, ChatGPT and Claude. The public release imports local revision `8a5fa58`. The orbital artwork is illustrative. The banner uses Natural Earth outlines and the project's Anton and Source Sans 3 lettering.
