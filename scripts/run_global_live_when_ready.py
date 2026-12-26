@@ -9,5 +9,5 @@ while True:
  if d.get('state')=='incomplete' or s.get('stage','').startswith('blocked'):raise SystemExit('Blocked by incomplete acquisition')
  time.sleep(60)
 for name in ['permian',*cfg['train'],*cfg['fresh_holdout']]:
- subprocess.run([sys.executable,'ml/23_global_features.py','--group','live','--region',name],cwd=ROOT,check=True)
-subprocess.run([sys.executable,'ml/26_global_live.py'],cwd=ROOT,check=True)
+ subprocess.run([sys.executable,'ml/global_features.py','--group','live','--region',name],cwd=ROOT,check=True)
+subprocess.run([sys.executable,'ml/global_live.py'],cwd=ROOT,check=True)

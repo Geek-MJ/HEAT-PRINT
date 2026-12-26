@@ -11,7 +11,7 @@ while True:
 for group in ['train','fresh_holdout']:
  for name in cfg[group]:
   update('building_features',region=name)
-  subprocess.run([sys.executable,'ml/23_global_features.py','--group',group,'--region',name],cwd=ROOT,check=True)
+  subprocess.run([sys.executable,'ml/global_features.py','--group',group,'--region',name],cwd=ROOT,check=True)
 update('training_and_locked_evaluation')
-subprocess.run([sys.executable,'ml/24_global_model.py'],cwd=ROOT,check=True)
+subprocess.run([sys.executable,'ml/global_model.py'],cwd=ROOT,check=True)
 update('complete')

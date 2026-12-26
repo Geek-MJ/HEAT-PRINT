@@ -4,7 +4,7 @@ import json,time,sys,subprocess
 ROOT=Path(__file__).resolve().parents[1];R=ROOT/'reports';state=R/'full-model-workflow-status.json'
 def update(stage,**kw):
  state.write_text(json.dumps({'stage':stage,**kw},indent=2)+'\n');print(stage,kw,flush=True)
-steps=[('build_noaa_features',['ml/08_long_features.py','--tag','noaa_full']),('train_full_noaa',['ml/10_robust_selection.py','--tag','noaa_full','--dataset','noaa_full_daily_features.parquet','--train-start','2018-04-01']),('train_recent_noaa',['ml/10_robust_selection.py','--tag','noaa_recent','--dataset','noaa_full_daily_features.parquet','--train-start','2024-01-01']),('wait_for_snpp',[]),('build_snpp_aux_features',['ml/08_long_features.py','--tag','snpp_aux_full','--snpp-aux']),('train_snpp_aux',['ml/10_robust_selection.py','--tag','snpp_aux_full','--dataset','snpp_aux_full_daily_features.parquet','--train-start','2012-01-20']),('lock_and_evaluate_final',['ml/11_final_holdout.py'])]
+steps=[('build_noaa_features',['ml/long_features.py','--tag','noaa_full']),('train_full_noaa',['ml/robust_selection.py','--tag','noaa_full','--dataset','noaa_full_daily_features.parquet','--train-start','2018-04-01']),('train_recent_noaa',['ml/robust_selection.py','--tag','noaa_recent','--dataset','noaa_full_daily_features.parquet','--train-start','2024-01-01']),('wait_for_snpp',[]),('build_snpp_aux_features',['ml/long_features.py','--tag','snpp_aux_full','--snpp-aux']),('train_snpp_aux',['ml/robust_selection.py','--tag','snpp_aux_full','--dataset','snpp_aux_full_daily_features.parquet','--train-start','2012-01-20']),('lock_and_evaluate_final',['ml/final_holdout.py'])]
 for stage,cmd in steps:
  if stage=='wait_for_snpp':
   while True:

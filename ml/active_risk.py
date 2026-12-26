@@ -112,7 +112,7 @@ def metadata(out,summary):
     from datetime import datetime,timezone
     b=json.loads((ROOT/'reports/ai-model-freeze.json').read_text())
     b['version']='heatprint-regional-risk-v2'
-    for name in ['ml/32_ranked_investigation.py','ml/active_risk.py',
+    for name in ['ml/ranked_investigation.py','ml/active_risk.py',
                  'models/risk_v2/selected.joblib','models/risk_v2/selected_noaa.joblib']:
         b['artifacts'][name]=sha(ROOT/name)
     b['decision']='Use the verified V2 regional ranking on eligible non-Permian NOAA rows. Select the NOAA-only V2 predictor if the region has no S-NPP readings in the last seven UTC days. Keep Permian CatBoost, existing intensity forecasts and S-NPP-only V1 outputs. Historic replay remains V1.'

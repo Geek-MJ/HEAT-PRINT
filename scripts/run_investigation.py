@@ -10,9 +10,9 @@ if a.refresh:
  run('scripts/fetch_global_live.py')
  run('scripts/run_global_live_when_ready.py')
  run('scripts/fetch_firms.py','--days','3')
- run('ml/21_live_feature_build.py','--tag','live_intelligence')
- run('ml/22_live_intelligence.py')
-run('ml/32_ranked_investigation.py')
+ run('ml/live_feature_build.py','--tag','live_intelligence')
+ run('ml/live_intelligence.py')
+run('ml/ranked_investigation.py')
 leads=json.loads((OUT/'leads.json').read_text())
 selected=[]
 for item in leads:
@@ -22,8 +22,8 @@ for item in leads:
 for c in selected:
  print('Retrieving bounded context for',c['case_id'],flush=True)
  run('scripts/fetch_region_context.py','--region',c['region'],'--day',c['observation_date'],'--lon',str(c['longitude']),'--lat',str(c['latitude']),check=False)
-if selected:run('ml/32_ranked_investigation.py')
+if selected:run('ml/ranked_investigation.py')
 # This validator includes three specific Dec 23 historical demonstration cases.
 if json.loads((OUT/'summary.json').read_text())['origin_date']=='2026-12-23':
- run('ml/30_validate_investigation.py')
+ run('ml/validate_investigation.py')
 print('Map, ranked queue and case files:',OUT)

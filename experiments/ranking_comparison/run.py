@@ -32,7 +32,7 @@ def passes(g):
 
 
 def replay_rule(x, f, tree):
-    """The production priority rule (ml/32_ranked_investigation.py) for every origin, from data up to that day."""
+    """The production priority rule (ml/ranked_investigation.py) for every origin, from data up to that day."""
     f = f.copy()
     f['utc'] = f.date + pd.to_timedelta((f.hour * 60).round(), unit='min')
     f['dist'] = tree.query(np.radians(f[['latitude', 'longitude']].to_numpy()), k=1)[0][:, 0] * EARTH_M

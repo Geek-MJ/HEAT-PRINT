@@ -222,14 +222,14 @@ def refresh(a):
     with (APP / 'refresh.log').open('w') as log:
         state(stage='Building daily observation history')
         for region in boxes(ROOT):
-            run(WORK, log, 'ml/23_global_features.py', '--group', 'live', '--region', region)
+            run(WORK, log, 'ml/global_features.py', '--group', 'live', '--region', region)
         state(stage='Scoring regions with the frozen models')
-        run(WORK, log, 'ml/26_global_live.py')
+        run(WORK, log, 'ml/global_live.py')
         state(stage='Scoring the Permian pilot')
-        run(WORK, log, 'ml/21_live_feature_build.py', '--tag', 'live_intelligence')
-        run(WORK, log, 'ml/22_live_intelligence.py')
+        run(WORK, log, 'ml/live_feature_build.py', '--tag', 'live_intelligence')
+        run(WORK, log, 'ml/live_intelligence.py')
         state(stage='Assembling evidence')
-        run(WORK, log, 'ml/32_ranked_investigation.py')
+        run(WORK, log, 'ml/ranked_investigation.py')
         export = WORK / 'data/processed/investigation_export'
         write(export / 'demo_cases.json', {})
         run(WORK, log, 'scripts/app_build_assets.py', 'geometry')
