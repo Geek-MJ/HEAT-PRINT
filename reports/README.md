@@ -1,5 +1,7 @@
 # Evaluation results
 
+**296 of 957** model picks showed elevated heat the next day, compared with **99 of 957** when ranked by current heat. Both methods used the same 9,563 observed pairs.
+
 The [evaluation guide](../docs/evaluation.md) explains the target, geographic splits, confidence intervals and limitations.
 
 | Output | How to use it |
