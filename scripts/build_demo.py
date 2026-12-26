@@ -6,6 +6,7 @@ Left out: raw NASA files, raw Copernicus arrays, model weights, and the World Ba
     .venv-app/bin/python scripts/build_demo.py
 """
 from pathlib import Path
+from zipfile import ZipFile, ZipInfo
 import hashlib, json, os, re, shutil, sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,6 +28,16 @@ def dump(p, d):
     p.parent.mkdir(parents=True, exist_ok=True); p.write_text(json.dumps(d, indent=1) + '\n')
 
 
+def pack_tiles(source, archive):
+    """Store deterministic paths and timestamps. WebP is already compressed."""
+    with ZipFile(archive, "x") as tiles:
+        for tile in sorted(source.glob("*/*/*.webp")):
+            name = tile.relative_to(source).as_posix()
+            tiles.writestr(ZipInfo(name), tile.read_bytes())
+        if not tiles.namelist():
+            raise ValueError("No map tiles found")
+
+
 def main():
     if S.IS_DEMO:
         sys.exit('There is no working data on this machine to copy.')
@@ -36,8 +47,9 @@ def main():
     boxes = {k: v['bbox'] for k, v in snap.regions.items()}
     P = OUT / 'processed'
     copy(S.EXPORT, P / 'investigation_export')
-    for n in ('context', 'context.json', 'geometry.json', 'cams.json', 'ink'):
+    for n in ('context', 'context.json', 'geometry.json', 'cams.json'):
         copy(S.CACHE / n, P / 'app_cache' / n)
+    pack_tiles(S.CACHE / 'ink', P / 'app_cache/ink.zip')
     copy(S.PROCESSED / 'map_industrial_fields.geojson', P / 'map_industrial_fields.geojson')
     dump(P / 'app_cache/coverage.json', coverage(S.BUNDLED_RAW, boxes))
     dump(P / 'app_cache/retrieval.json', {'retrieved_utc': S.load('bundled').retrieval['retrieved_utc']})
