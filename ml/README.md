@@ -5,6 +5,7 @@ The public site reads previously computed forecasts and rankings. You can trace 
 | Question | Entry point |
 | --- | --- |
 | Which model scores a location? | [Routing logic](active_risk.py) · [Regional selection](../docs/research/active-risk-v2.md) |
+| Which data trained the regional model? | [Training and calibration splits](../reports/risk_v2/checks.json) · [Selected ensemble](../reports/risk_v3/noaa.json) |
 | What did the pilot test? | [Permian model card](../docs/research/model-card.md) |
 | How are changes detected? | [Anomaly analysis](anomaly.py) · [Investigation rules](investigation_engine.py) |
 | How does a case reach the site? | [Investigation export](ranked_investigation.py) · [Snapshot refresh](../scripts/refresh_snapshot.py) |
