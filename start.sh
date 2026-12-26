@@ -4,7 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 PORT="${PORT:-8000}"
 if [ ! -f data/processed/investigation_export/summary.json ] && [ ! -f demo/active.json ]; then
-  echo "No observations found. HEATPRINT needs the demo/ folder (stored observations) or your own data in data/processed/. See README.md, Getting started."
+  echo "No observations found. HEATPRINT needs the demo/ folder (stored observations) or your own data in data/processed/. See docs/setup.md."
   exit 1
 fi
 [ -x .venv-app/bin/python ] || python3 -m venv .venv-app
@@ -17,7 +17,7 @@ if [ ! -f web/dist/index.html ] || [ -n "$(find web/src web/public web/index.htm
   (cd web && npm run build)
 fi
 if [ ! -f data/processed/investigation_export/summary.json ]; then
-  echo "Using the stored demo data in demo/ (real observations, not live)."
+  echo "Using the stored satellite snapshot in demo/."
   [ -f demo/processed/map_annual_flare_latest.geojson ] || .venv-app/bin/python scripts/fetch_flare_layer.py || echo "The World Bank flare layer could not be downloaded. The app runs without it."
 fi
 echo "HEATPRINT is starting at http://127.0.0.1:${PORT}"
