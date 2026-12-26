@@ -24,7 +24,8 @@ jobs:
         run: |
           python scripts/check_release.py
           python scripts/verify_demo.py
-          python scripts/verify_results.py
+      - name: Cross-check benchmark reports
+        run: python scripts/verify_results.py
       - name: Build and type-check the frontend
         working-directory: web
         run: |
