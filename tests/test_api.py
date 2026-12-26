@@ -406,3 +406,18 @@ def test_country_comes_from_the_coordinates_not_the_monitored_area():
     assert country_of('permian', 31.8, -103.0) == 'United States' and country_of('nowhere', 0, 0) is None
     for c in store.current.cases.values():
         assert c['place_name'] and 'in_country' in c
+
+
+def test_relief_tiles_and_blank_fallback(monkeypatch):
+    from zipfile import ZipFile
+    from server.main import BLANK
+
+    with ZipFile(snapmod.DEMO / 'processed/app_cache/ink.zip') as archive:
+        monkeypatch.setattr('server.main.TILES', archive)
+        tile = archive.namelist()[0]
+        response = api.get('/api/ink/' + tile)
+        assert response.headers['content-type'] == 'image/webp'
+        assert response.content == archive.read(tile)
+        missing = api.get('/api/ink/0/99999/99999.webp')
+        assert missing.headers['content-type'] == 'image/png'
+        assert missing.content == BLANK
