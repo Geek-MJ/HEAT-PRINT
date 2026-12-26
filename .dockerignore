@@ -4,6 +4,7 @@ web/node_modules
 web/dist
 !server
 !demo
+demo/processed/app_cache/ink/
 !reports/ranking_comparison
 !reports/evaluation
 !scripts/global_regions.json
