@@ -2,59 +2,40 @@
 
 [Open HEATPRINT](https://heatprint.onrender.com/) · [Evaluation](evaluation.md) · [Setup](setup.md)
 
-The research pipeline produces a dated set of cases. The public website serves that set through FastAPI. Opening a page does not retrain the models or refresh the observations.
+HEATPRINT prepares the cases offline. The public website reads a dated snapshot, so opening the map never triggers model training or a new forecast.
 
-```mermaid
-flowchart TB
-  subgraph local["Research environment"]
-    direction TB
-    A["NASA FIRMS · VIIRS heat readings"] --> B["Detect changes against local history"]
-    B --> C["Forecast next-day heat and rank risk"]
-    B --> D["Apply priority rules"]
-    C --> D
-    E["Flare catalogue and oil field records"] --> D
-    D --> F{"20 integrity checks pass?"}
-    F -->|No| G["Retain the previous snapshot"]
-  end
-  F -->|Yes| H[("Validated case snapshot")]
-  I["Sentinel imagery and atmospheric context"] --> H
-  J["Next-day observations"] --> H
-  subgraph publicSite["Public demo on Render"]
-    K["FastAPI · read-only service"]
-    K --> L["React and MapLibre · explore and investigate"]
-    K --> M["Report · PDF and Markdown"]
-  end
-  H -->|Packaged with the release| K
-  classDef detect fill:#FFDCCF,stroke:#14151B,color:#14151B
-  classDef forecast fill:#E2D8F7,stroke:#14151B,color:#14151B
-  classDef investigate fill:#FFD43D,stroke:#14151B,color:#14151B
-  classDef base fill:#FFFDF7,stroke:#14151B,color:#14151B
-  classDef stored fill:#C7ECE3,stroke:#14151B,color:#14151B
-  style local fill:#F7F1E5,stroke:#14151B,color:#14151B
-  style publicSite fill:#F7F1E5,stroke:#14151B,color:#14151B
-  class A,E,G,I,J,K,L,M base
-  class H,F stored
-  class B detect
-  class C forecast
-  class D investigate
-```
+![VIIRS satellite readings feed detection and forecasting. Investigation rules combine heat history, flare records and model rank. FastAPI serves a checked snapshot for the map, evidence and reports.](images/architecture.svg)
 
-## Why Abadan appeared first
+## How the three engines work
 
-In the [Abadan case](https://heatprint.onrender.com/cases/kuwait__815_3362), satellites recorded heat on 10 of the previous 30 days including the observation date. The nearest catalogued flare was 6.3 km away. The persistence rule alone qualified the case for **Investigate first**. Its rank of 1 in 73 describes a different question, the chance of elevated heat if detected the next day.
+| Engine | Question | How it works |
+| --- | --- | --- |
+| [Detect](../ml/ranked_investigation.py) | Is today's heat unusual here? | Group NASA FIRMS VIIRS readings into 1 km cells. Compare daily median fire radiative power with the median of up to seven previous observed days. An increase must reach both 2× the baseline and 1 MW above it. |
+| [Forecast](../ml/active_risk.py) | If the satellite detects heat tomorrow, how likely is it to be elevated? | Rank eligible cells within each region and sensor family. A separate estimate gives expected power in MW. A day without a detection has an unknown outcome. |
+| [Investigate](../ml/ranked_investigation.py) | Which cases should an analyst review first? | Fixed rules combine persistence, distance to catalogued flares, corroborating observations and the forecast rank. The case file shows evidence for and against follow-up. |
 
-## Processing stages
+## Which model runs where?
 
-| Stage | Input | Output | Limitation |
-|---|---|---|---|
-| 1. Detection | Daily observations per 1 km grid cell, 35 days | Change relative to the earlier median, observed days, satellite passes | No detection means unknown, not zero |
-| 2. Prediction | At least five earlier observed days | Rank by risk of elevated activity, and thermal power, **conditional on a further detection** | Does not predict whether a detection will occur, or its cause |
-| 3. Investigation | Stages 1 and 2, flare catalogue, field registry, imagery | Priority, supporting and conflicting evidence, recommended next step | Fixed rules, not a trained model. A model score alone never assigns the highest priority |
+The [24 December 2026 snapshot](../demo/snapshots/2026-12-24_20261225T055011Z/export/summary.json) contains 282 locations. These are the [model routes used in that release](../demo/snapshots/2026-12-24_20261225T055011Z/export/model_version.json).
 
-Two rules can assign the highest priority.
+| Location group | Next-day risk rank | Power estimate | Locations |
+| --- | --- | --- | ---: |
+| Regional NOAA observations | [Four equally weighted models](../reports/risk_v3/noaa.json) · two CatBoost and two XGBoost | [Rolling median](../reports/global-engine-benchmark.json) | 186 |
+| Permian Basin pilot | [CatBoost](../ml/live_intelligence.py) | [Temporal convolutional network with attention and XGBoost](../ml/snpp_inference.py) | 28 |
+| Fewer than five earlier observed days | No rank | No estimate | 68 |
 
-- **Persistence.** At least seven observed days in the last 30, with every recent pixel more than 1 km from any catalogued flare. The model is not used.
-- **Corroborated increase and model ranking.** At least twice the earlier median and 1 MW higher, supported by a further pass or an earlier elevated day, and ranked in the top 10% of the region by the model.
+The [regional router](../ml/active_risk.py) can use a separate blend when recent Suomi NPP observations are available. The [regional benchmark](evaluation.md) evaluates the NOAA-only risk ranking. It measures neither the accuracy of the MW estimate nor the value of a field inspection.
+
+## Two ways to reach “Investigate first”
+
+- **Persistent heat · [Abadan, Iran](https://heatprint.onrender.com/cases/kuwait__815_3362).** Heat appeared on 10 of 30 days. The nearest catalogued flare was 6.3 km away. The rule requires at least seven days and every recent detection more than 1 km from a listed flare. That alone qualified this case. A catalogue gap cannot establish the source.
+- **Corroborated rise · [Eastern Province, Saudi Arabia](https://heatprint.onrender.com/cases/saudi_east__331_2785).** The reading rose from a 1.09 MW baseline to 3.75 MW. A second pass supported the increase and the model ranked it first of 34. This route requires both corroboration and a top 10% rank in a group of at least ten. An earlier elevated day can also corroborate a rise.
+
+## From scores to a published case
+
+1. **Check the evidence.** World Bank flare records provide distances. Global Energy Monitor field records, Sentinel-2 imagery, Sentinel-5P observations and CAMS forecasts provide context where available. [Sources and coverage](../demo/ATTRIBUTION.md)
+2. **Validate the snapshot.** The pipeline runs [20 integrity checks](../demo/snapshots/2026-12-24_20261225T055011Z/export/validation.json) before activation. A failed refresh leaves the previous snapshot in place. [Next-day observations](../scripts/check_outcomes.py) let analysts check a past forecast.
+3. **Serve the results.** FastAPI on Render serves stored cases to the React and MapLibre interface. Analysts can compare imagery, inspect the history and export the same evidence as PDF or Markdown.
 
 ## Components
 

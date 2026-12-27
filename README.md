@@ -25,7 +25,13 @@ On 24 December 2026, **19.23 MW** was routine at one site. Near Abadan, Iran, **
 
 The demo uses a **dated snapshot of 282 locations**. Heat alone cannot identify a source or measure emissions.
 
-## 296 vs 99 elevated readings with the same review budget
+## How HEATPRINT works
+
+[![VIIRS satellite readings feed detection and forecasting. Investigation rules combine heat history, flare records and model rank. FastAPI serves a checked snapshot for the map, evidence and reports.](docs/images/architecture.svg)](docs/architecture.md)
+
+[Which model runs where?](docs/architecture.md#which-model-runs-where) · [See a case where the model changed the priority](https://heatprint.onrender.com/cases/saudi_east__331_2785)
+
+## How well did the forecast rank next-day heat?
 
 We trained a four-model CatBoost and XGBoost ensemble on [30,970 observation pairs from eight regions](reports/risk_v2/checks.json) and used 9,712 separate pairs for calibration.
 
@@ -33,12 +39,13 @@ We tested on 9,563 historical observation pairs from **six regions excluded from
 
 | Ranking method | Elevated among 957 picks | Precision |
 | --- | ---: | ---: |
-| **HEATPRINT forecast** | **296** | **30.9%** |
+| **HEATPRINT forecast model** | **296** | **30.9%** |
 | Logistic regression | 215 | 22.5% |
 | Heat relative to the site's median | 201 | 21.0% |
+| Investigation queue | 112 | 11.7% |
 | Current thermal power | 99 | 10.3% |
 
-The forecast found **nearly 3× as many** elevated readings as sorting by heat alone. The test only covers locations detected on both days. The app's investigation queue also considers persistent heat and nearby flare records.
+The forecast found **nearly 3× as many** elevated readings as sorting by heat alone. The test only covers locations detected on both days. The queue also flags persistent heat far from catalogued flares. Its usefulness in field investigations remains untested.
 
 [All six methods and limitations](docs/evaluation.md) · [Published results](reports/evaluation/evaluation.json) · [Data sources](docs/data-sources.md)
 
