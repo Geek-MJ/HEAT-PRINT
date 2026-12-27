@@ -1,6 +1,6 @@
 [![HEATPRINT — Satellite heat investigations](docs/images/heatprint.svg)](https://heatprint.onrender.com/)
 
-**[Open HEATPRINT](https://heatprint.onrender.com/) · [Watch the demo (2:46)](https://youtu.be/6WF5NScTi00) · [Explore the map](https://heatprint.onrender.com/map) · [Check the results](docs/evaluation.md) · [See the architecture](docs/architecture.md)**
+**[Open HEATPRINT](https://heatprint.onrender.com/) · [Watch the demo (2:46)](https://youtu.be/6WF5NScTi00) · [Explore the map](https://heatprint.onrender.com/map) · [See the architecture](docs/architecture.md)**
 
 HEATPRINT helps environmental analysts decide which satellite heat signals near oil and gas operations to investigate first. It compares each location with its own history and shows what could explain a change.
 
